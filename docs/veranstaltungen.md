@@ -162,7 +162,13 @@ Richte alles in Ruhe vorher ein und spiele im Testmodus einen Durchgang durch: e
 Bei der Registrierung fragen wir keine Steuer- oder Rechnungsdaten ab. Erst wenn du eine Veranstaltung freischaltest, braucht der Dialog ein paar Angaben zu deiner Organisation – fehlen sie, steht dort *Noch ein Schritt vor dem Bezahlen*, und **Weiter** öffnet ein kurzes Formular:
 
 - den **offiziellen Namen** (z. B. *Musikverein Harmonie e.V.*) und die **Rechnungsanschrift**,
-- in Deutschland mit [Cloud-TSE](./integrationen/cloud-tse.md) zusätzlich die **Steuernummer** oder **USt-IdNr.** – eine der beiden genügt.
+- in Deutschland mit [Cloud-TSE](./integrationen/cloud-tse.md) zusätzlich die Angaben für die [Mitteilung ans Finanzamt](./integrationen/cloud-tse.md#mitteilung):
+  - die **Steuernummer** – die USt-IdNr. ersetzt sie nicht. Im Länderformat (wie auf dem Steuerbescheid) wählst du das **Bundesland** dazu, beim 13-stelligen ELSTER-Format ergibt es sich selbst,
+  - optional die **W-IdNr.** (`DE123456789-00001`),
+  - *Findet das Fest an der Vereinsanschrift statt?* – **Ja** oder **Nein, an: …** mit Name und Anschrift des Festorts,
+  - das Häkchen für den **Auftrag zur Übermittlung**: *OpenEOS übermittelt die Mitteilung über elektronische Aufzeichnungssysteme (§ 146a Abs. 4 AO) in unserem Auftrag an das Finanzamt. Die Verantwortung für die Angaben bleibt beim Verein.* Hast du den Auftrag früher widerrufen, fragt der Dialog ihn nicht erneut ab.
+
+Organisationen, die schon gekauft haben, fragt der Dialog beim nächsten Kauf mit Cloud-TSE nur nach dem, was noch fehlt.
 
 **Speichern und weiter** legt die Angaben bei deiner Organisation ab, danach geht es zur Zahlung. Beim nächsten Kauf ist alles schon da. Ändern kannst du die Angaben unter **Einstellungen → Organisation** ([Steuerangaben](./organisation.md#steuerangaben)).
 

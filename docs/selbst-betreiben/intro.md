@@ -47,7 +47,10 @@ Online-Shop, Webhooks sowie API-Zugänge und KI-Agenten.
 **Optional, mit eigenem Zugang:** der [Assistent](./assistent.md) mit einem
 Schlüssel für einen KI-Anbieter und die Cloud-TSE mit einem eigenen
 Swissbit-Zugang (`TSE_PROVIDER=swissbit`, siehe README der API, Abschnitt
-„Cloud-TSE“).
+„Cloud-TSE“). Wie viele Monate eine TSE bis zur nächsten Veranstaltung
+aktiv bleibt, statt abgemeldet zu werden, legst du mit
+`TSE_KEEP_WINDOW_MONTHS` fest (Standard `3`, siehe
+[Cloud-TSE: Laufzeit](../integrationen/cloud-tse.md#laufzeit)).
 
 **Nicht enthalten**, weil es zum gehosteten Angebot gehört:
 

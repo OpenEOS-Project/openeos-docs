@@ -34,7 +34,7 @@ Auf einer [eigenen Installation](../selbst-betreiben/intro.md) ohne Vertrag mit 
 - eine Organisation in **Deutschland**,
 - eine **bezahlte Veranstaltung**: Eine TSE kostet für jeden Monat, in dem sie läuft. OpenEOS legt sie deshalb erst an, wenn eine bezahlte Veranstaltung ansteht – frühestens im **Kalendermonat ihres Beginns** – und meldet sie zum Monatsende wieder ab (siehe [Laufzeit](#laufzeit)),
 - **Internet** an den Kassen. Fällt die TSE einmal aus, kassierst du trotzdem weiter (siehe [Ausfall](#ausfall)),
-- **Steuernummer** oder **USt-IdNr.** und die **Anschrift** deiner Organisation ([Steuerangaben](../organisation.md#steuerangaben)). Sie gehören in jeden Kassenabschluss. Bei der Registrierung fragen wir sie nicht ab: Fehlen sie, fragt der **Bezahldialog** sie beim Kauf der Veranstaltung ab (siehe [Angaben beim ersten Kauf](../veranstaltungen.md#pflichtangaben)), sonst die Seite Cloud-TSE vor dem Einrichten.
+- die **Steuernummer** und die **Anschrift** deiner Organisation ([Steuerangaben](../organisation.md#steuerangaben)). Sie gehören in jeden Kassenabschluss und in die [Mitteilung ans Finanzamt](#mitteilung). Die USt-IdNr. ersetzt die Steuernummer dafür nicht. Bei der Registrierung fragen wir sie nicht ab: Fehlen sie, fragt der **Bezahldialog** sie beim Kauf der Veranstaltung ab (siehe [Angaben beim ersten Kauf](../veranstaltungen.md#pflichtangaben)), sonst die Seite Cloud-TSE vor dem Einrichten.
 
 ## Beim Kauf einer Veranstaltung dazunehmen {/* #automatisch */}
 
@@ -54,12 +54,18 @@ Die Cloud-TSE nimmst du beim Kauf einer Veranstaltung ausdrücklich dazu: In der
 - Am **letzten Tag des Monats um 20:00 Uhr** meldet OpenEOS die TSE ab. Vorher holt es den Abschlussexport ab und schließt die abgelaufenen Geschäftstage ab (Kassenabschluss). Den Rest exportiert die TSE beim Abmelden selbst; OpenEOS holt ihn ab und archiviert ihn.
 - Die Seite **Cloud-TSE** zeigt den Termin unter **Automatische Abmeldung**. Die Admins bekommen nach dem Abmelden eine E-Mail.
 - Danach nehmen deine Kassen in Deutschland **kein Bargeld** an, bis die nächste bezahlte Veranstaltung beginnt. Für sie richtet OpenEOS automatisch eine **neue TSE** mit neuer Seriennummer ein. Bons und Exporte der alten TSE bleiben abrufbar.
-- **Folgemonat schon gebucht:** Hast du für den nächsten Monat schon eine **bezahlte Veranstaltung** (bezahlt oder auf Rechnung freigeschaltet), bleibt die TSE einfach aktiv, statt abgemeldet und neu eingerichtet zu werden. Das spart die neue Einrichtung und eine weitere Mitteilung ans Finanzamt; Seriennummer und Kasse bleiben gleich. Zum Ende dieses Monats prüft OpenEOS dasselbe wieder. Auf der Seite steht dann zum Beispiel *Bleibt im Dezember aktiv, weil „Weihnachtsmarkt“ schon gebucht ist* und darüber der neue Termin (*am 31. Dezember 2026, 20:00 Uhr*).
-  - Entschieden wird am Monatsletzten um 20:00 Uhr. Buchst du die Veranstaltung erst an diesem Tag, zählt sie noch, wenn sie bis dahin bezahlt bzw. freigeschaltet ist.
-  - Stornierst du die Veranstaltung im Folgemonat (oder wird sie erstattet), bevor der Monat wechselt, meldet OpenEOS die TSE wie gewohnt zum Monatsende ab.
+- **Nächste Veranstaltung in den nächsten 3 Monaten:** Beginnt deine nächste **bezahlte Veranstaltung** (bezahlt oder auf Rechnung freigeschaltet) in einem der **nächsten drei Kalendermonate**, bleibt die TSE einfach aktiv, statt abgemeldet und neu eingerichtet zu werden. Seriennummer und Kasse bleiben gleich, und es braucht keine weitere Mitteilung ans Finanzamt.
+  - **Warum:** Eine neue TSE kostet bei unserem Anbieter einmalig 10 € Aktivierung, jeder aktive Monat 3,90 €. Ein oder zwei Monate ohne Veranstaltung zu überbrücken ist damit günstiger als eine neue TSE. Diese Leermonate trägt OpenEOS – **dir wird dafür nichts berechnet**.
+  - **Beispiele** (Fest im November): nächste Veranstaltung im Dezember, Januar oder Februar → die TSE bleibt bis dahin aktiv. Nächste Veranstaltung erst im März → die TSE wird Ende November abgemeldet, für März richtet OpenEOS eine neue ein.
+  - Entschieden wird **jeden Monat neu** am Monatsletzten um 20:00 Uhr. Buchst du die Veranstaltung erst an diesem Tag, zählt sie noch, wenn sie bis dahin bezahlt bzw. freigeschaltet ist.
+  - Stornierst du die Veranstaltung (oder wird sie erstattet), bevor der Monat wechselt, meldet OpenEOS die TSE wie gewohnt zum Monatsende ab – außer es steht noch eine andere bezahlte Veranstaltung in den nächsten drei Monaten an.
+  - Auf der Seite **Cloud-TSE** steht dann zum Beispiel *Bleibt im Dezember aktiv, weil „Weihnachtsmarkt“ schon gebucht ist* oder *Bleibt bis zum Fest „Fasching“ im Februar aktiv – günstiger als eine neue TSE.* und darüber der neue Termin der Abmeldung.
   - Kassenabschlüsse laufen wie immer, die Exporte holt OpenEOS weiter jede Nacht ab. Ein Abschlussexport ist nicht nötig, weil die TSE weiterläuft.
-  - Nur der direkt folgende Monat zählt: Liegt dazwischen ein Monat ohne Veranstaltung, wird die TSE abgemeldet und für die spätere Veranstaltung neu eingerichtet.
 - **Ausnahme:** Läuft zum Abmeldetermin gerade eine bezahlte Veranstaltung – auch nur ihr Geschäftstag (6 bis 6 Uhr), etwa ein Fest am Monatsletzten oder über den Monatswechsel –, bleibt die TSE bis zum Ende des **nächsten** Monats. Den zusätzlichen Monat trägt OpenEOS, dir wird dafür nichts berechnet; auf der Seite steht dann *Verschoben, weil „…“ über das Monatsende läuft*.
+
+:::note[Eigene Installation]
+Auf einer [eigenen Installation](../selbst-betreiben/intro.md) legt der Betreiber das Fenster mit `TSE_KEEP_WINDOW_MONTHS` fest: Standard `3`, erlaubt `0` bis `12`. `1` heißt: nur eine Veranstaltung im direkt folgenden Monat hält die TSE, `0`: nie (nur die Ausnahme unten gilt).
+:::
 
 ## 1. Integration selbst aktivieren
 
@@ -153,6 +159,63 @@ Manchmal hat die TSE einen Vorgang doch signiert, die Antwort kam aber erst nach
 - Ein Nachdruck zeigt den Ausfallvermerk und darunter „Signatur nach Belegausgabe“ mit Transaktionsnummer, Signaturzähler und Ende – **ohne QR-Code**, damit er nicht mit einem regulär signierten Bon verwechselt wird.
 
 Halte in deiner [Verfahrensdokumentation](../verfahrensdokumentation.md#ausfall) fest, wie ihr mit Ausfällen umgeht; das Ausfallprotokoll auf dieser Seite liefert die Zeiträume dafür.
+
+## Mitteilung ans Finanzamt {/* #mitteilung */}
+
+Wer eine elektronische Kasse mit TSE einsetzt, teilt das dem Finanzamt mit (§ 146a Abs. 4 AO) – je **Betriebsstätte** eine Mitteilung, mit der **Steuernummer** als Ordnungsbegriff (AEAO zu § 146a Nr. 1.16.2). Dazu gehören auch jeder TSE-Wechsel und die Außerbetriebnahme. Damit das möglichst wenig Arbeit macht, fragt OpenEOS beim [Kauf einer Veranstaltung mit Cloud-TSE](../veranstaltungen.md#pflichtangaben) alles Nötige ab.
+
+Dass OpenEOS die Mitteilung künftig selbst elektronisch über die ELSTER-Schnittstelle (ERiC) übermittelt, ist **geplant**. Bis dahin trägst du die Angaben selbst in „Mein ELSTER“ ein – die Seite **Angaben für die Finanzamt-Meldung** hat dafür alle Werte zum Kopieren (siehe unten).
+
+### Was OpenEOS abfragt {/* #mitteilung-angaben */}
+
+- **Steuernummer** (Pflicht). Die **USt-IdNr. ersetzt sie nicht.** Du kannst sie so eintragen, wie sie auf deinem Steuerbescheid steht (Länderformat, 10 oder 11 Ziffern, z. B. `12/345/67890`) – dann brauchen wir zusätzlich das **Bundesland**, weil dieselbe Ziffernfolge in mehreren Ländern vorkommt. Oder du trägst sie im **13-stelligen ELSTER-Format** ein (z. B. `2812034567890`); dann ergibt sich das Bundesland von selbst. OpenEOS rechnet das Länderformat ins ELSTER-Format um (siehe [Steuernummer-Formate](#steuernummer-formate)).
+- **W-IdNr.** (optional): die Wirtschafts-Identifikationsnummer nach § 139c AO, Format `DE123456789-00001`. Hast du schon eine, trag sie ein – sie wird mit übermittelt, sobald sie vorliegt.
+- **Betriebsstätte:** Standard ist die **Anschrift deiner Organisation**. Findet ein Fest woanders statt, fragt der Kaufdialog *Findet das Fest an der Vereinsanschrift statt?* – mit **Nein, an einem anderen Ort** trägst du **Name und Anschrift des Festorts** ein. Ändern kannst du den Festort später in den Einstellungen der Veranstaltung. OpenEOS ordnet nur nach Anschrift zu; ob ein Festort steuerlich eine eigene Betriebsstätte ist, entscheidet nicht OpenEOS. Bist du unsicher, frag deine Steuerberatung oder dein Finanzamt.
+- **Auftrag zur Übermittlung:** Beim ersten Kauf mit Cloud-TSE bestätigst du mit einem Häkchen:
+
+  > OpenEOS übermittelt die Mitteilung über elektronische Aufzeichnungssysteme (§ 146a Abs. 4 AO) in unserem Auftrag an das Finanzamt. Die Verantwortung für die Angaben bleibt beim Verein.
+
+  OpenEOS speichert dazu, wer den Auftrag wann erteilt hat, IP-Adresse, Browser und die Fassung des Textes. Widerrufen kannst du ihn jederzeit unter **Einstellungen → Organisation → Steuerangaben**. Danach übermittelt OpenEOS nichts für deinen Verein – die Mitteilung machst du dann selbst. Nach einem Widerruf fragt der Kaufdialog den Auftrag nicht erneut ab.
+
+**Bestehende Organisationen** müssen nichts nachtragen: Fehlt etwas (etwa das Bundesland oder der Auftrag), fragt der Dialog es beim nächsten Kauf mit Cloud-TSE ab.
+
+### Angaben für die Finanzamt-Meldung {/* #angaben-finanzamt */}
+
+Unter **Rechtliches → Angaben für die Finanzamt-Meldung** (nur für Admins, siehe [Rechtliches](../einstellungen.md#rechtliches)) siehst du:
+
+- Software, Hersteller, Version und Seriennummer der Kasse (`OEOS-…`),
+- die Steuernummer, auch im 13-stelligen ELSTER-Format mit Bundesland und Finanzamtsnummer, und die W-IdNr.,
+- die **Betriebsstätten**: die Anschrift deiner Organisation und jeden abweichenden Festort, jeweils mit den Veranstaltungen und den TSEs, die dabei aktiv waren,
+- je TSE Seriennummer, Zertifizierungs-ID, Inbetriebnahme und Außerbetriebnahme,
+- den Stand des **Auftrags zur Übermittlung**,
+- was **noch fehlt** – mit Link zu der Stelle, wo du es nachträgst.
+
+Jeder Wert hat einen Kopierknopf, damit du ihn bei Bedarf selbst in „Mein ELSTER“ eintragen kannst.
+
+### Steuernummer-Formate {/* #steuernummer-formate */}
+
+F = Finanzamt, B = Bezirk, U = Unterscheidungsnummer, P = Prüfziffer. Das ELSTER-Format beginnt mit der vierstelligen Finanzamtsnummer, danach folgt eine `0`.
+
+| Bundesland | Länderformat | ELSTER-Format (13 Ziffern) |
+| --- | --- | --- |
+| Baden-Württemberg | FF/BBB/UUUUP | 28FF0BBBUUUUP |
+| Bayern | FFF/BBB/UUUUP | 9FFF0BBBUUUUP |
+| Berlin | FF/BBB/UUUUP | 11FF0BBBUUUUP |
+| Brandenburg | 0FF/BBB/UUUUP | 30FF0BBBUUUUP |
+| Bremen | FF/BBB/UUUUP | 24FF0BBBUUUUP |
+| Hamburg | FF/BBB/UUUUP | 22FF0BBBUUUUP |
+| Hessen | 0FF/BBB/UUUUP | 26FF0BBBUUUUP |
+| Mecklenburg-Vorpommern | 0FF/BBB/UUUUP | 40FF0BBBUUUUP |
+| Niedersachsen | FF/BBB/UUUUP | 23FF0BBBUUUUP |
+| Nordrhein-Westfalen | FFF/BBBB/UUUP | 5FFF0BBBBUUUP |
+| Rheinland-Pfalz | FF/BBB/UUUUP | 27FF0BBBUUUUP |
+| Saarland | 0FF/BBB/UUUUP (auch FF/BBB/UUUUP) | 10FF0BBBUUUUP |
+| Sachsen | 2FF/BBB/UUUUP | 32FF0BBBUUUUP |
+| Sachsen-Anhalt | 1FF/BBB/UUUUP | 31FF0BBBUUUUP |
+| Schleswig-Holstein | FF/BBB/UUUUP | 21FF0BBBUUUUP |
+| Thüringen | 1FF/BBB/UUUUP | 41FF0BBBUUUUP |
+
+Die Prüfziffer prüft OpenEOS nicht – das macht ELSTER bei der Übermittlung.
 
 ## Exporte und Kassen-Nachschau {/* #export */}
 

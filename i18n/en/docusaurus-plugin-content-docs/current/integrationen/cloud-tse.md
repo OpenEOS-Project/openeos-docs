@@ -34,7 +34,7 @@ On a [self-hosted installation](../selbst-betreiben/intro.md) without a contract
 - an organization in **Germany**,
 - a **paid event**: a TSE costs a fee for every month it runs. OpenEOS therefore only creates it when a paid event is coming up – at the earliest in the **calendar month the event starts** – and deactivates it again at the end of the month (see [Lifetime](#laufzeit)),
 - **internet** at the tills. If the TSE fails, you keep selling (see [Outage](#ausfall)),
-- the German **tax number** or **VAT ID** and the **address** of your organization ([tax details](../organisation.md#steuerangaben)). They go into every cash point closing. We do not ask for them when you register: if they are missing, the **payment dialog** asks for them when you buy the event (see [Details at your first purchase](../veranstaltungen.md#pflichtangaben)), otherwise the Cloud TSE page before setup.
+- the German **tax number** (Steuernummer) and the **address** of your organization ([tax details](../organisation.md#steuerangaben)). They go into every cash point closing and into the [notification to the tax office](#mitteilung); the VAT ID does not replace the tax number for this. We do not ask for them when you register: if they are missing, the **payment dialog** asks for them when you buy the event (see [Details at your first purchase](../veranstaltungen.md#pflichtangaben)), otherwise the Cloud TSE page before setup.
 
 ## Add it when you buy an event {/* #automatisch */}
 
@@ -54,12 +54,18 @@ You add the cloud TSE explicitly when you buy an event: in the operating mode **
 - On the **last day of the month at 8 pm** (German time) OpenEOS deactivates the TSE. Before that it collects the final export and closes the finished business days (cash point closing). The TSE exports the rest itself on deactivation; OpenEOS collects and archives it.
 - The **Cloud TSE** page shows the date under **Automatic deactivation**. The admins get an e-mail after the deactivation.
 - Afterwards your tills in Germany accept **no cash** until the next paid event starts. For it, OpenEOS automatically sets up a **new TSE** with a new serial number. Receipts and exports of the old TSE stay available.
-- **Next month already booked:** if you already have a **paid event** next month (paid or unlocked on invoice), the TSE simply stays active instead of being deactivated and set up again. That saves the new setup and another notice to the tax office; serial number and till stay the same. At the end of that month OpenEOS checks the same again. The page then says, for example, *Stays active in December because “Christmas market” is already booked*, with the new date above it (*on 31 December 2026, 20:00*).
-  - The decision is made on the last day of the month at 8 pm. An event booked on that day still counts if it is paid or unlocked by then.
-  - If the event next month is cancelled (or refunded) before the month changes, OpenEOS deactivates the TSE at the end of the month as usual.
+- **Next event within the next 3 months:** if your next **paid event** (paid or unlocked on invoice) starts in one of the **next three calendar months**, the TSE simply stays active instead of being deactivated and set up again. Serial number and till stay the same, and no further notification to the tax office is needed.
+  - **Why:** a new TSE costs a one-time 10 € activation with our provider, every active month 3.90 €. Bridging one or two months without an event is cheaper than a new TSE. OpenEOS bears these idle months – **you are not charged for them**.
+  - **Examples** (event in November): next event in December, January or February → the TSE stays active until then. Next event only in March → the TSE is deactivated at the end of November, and OpenEOS sets up a new one for March.
+  - The decision is made **again every month** on the last day of the month at 8 pm. An event booked on that day still counts if it is paid or unlocked by then.
+  - If the event is cancelled (or refunded) before the month changes, OpenEOS deactivates the TSE at the end of the month as usual – unless another paid event is coming up within the next three months.
+  - The **Cloud TSE** page then says, for example, *Stays active in December because “Christmas market” is already booked* or *Stays active until the event “Carnival” in February – cheaper than a new TSE.*, with the new deactivation date above it.
   - Cash point closings run as always, and OpenEOS keeps collecting the exports every night. No final export is needed because the TSE keeps running.
-  - Only the directly following month counts: if there is a month without an event in between, the TSE is deactivated and set up again for the later event.
 - **Exception:** if a paid event is running at the deactivation time – even just its business day (6 am to 6 am), for example a party on the last day of the month or across the month change – the TSE stays until the end of the **next** month. OpenEOS bears the extra month, you are not charged for it; the page then says *Postponed because “…” runs past the end of the month*.
+
+:::note[Self-hosted]
+On a [self-hosted installation](../selbst-betreiben/intro.md) the operator sets the window with `TSE_KEEP_WINDOW_MONTHS`: default `3`, allowed `0` to `12`. `1` means only an event in the directly following month keeps the TSE, `0` means never (only the exception below applies).
+:::
 
 ## 1. Activate the integration yourself
 
@@ -153,6 +159,63 @@ Sometimes the TSE did sign a transaction but the answer only arrived after print
 - A reprint shows the outage note and below it „Signatur nach Belegausgabe“ with transaction number, signature counter and end time – **without a QR code**, so it cannot be mistaken for a regularly signed receipt.
 
 Record in your [procedure documentation](../verfahrensdokumentation.md#ausfall) how you handle outages; the outage log on this page provides the periods.
+
+## Notification to the tax office {/* #mitteilung */}
+
+Anyone using an electronic till with a TSE has to notify the tax office (section 146a (4) AO) – one notification per **business premises** (Betriebsstätte), with the **tax number** as the key (AEAO on section 146a no. 1.16.2). Every TSE change and the decommissioning belong to it as well. To keep this as little work as possible, OpenEOS asks for everything needed when you [buy an event with the cloud TSE](../veranstaltungen.md#pflichtangaben).
+
+It is **planned** that OpenEOS will submit the notification electronically itself via the ELSTER interface (ERiC). Until then you enter the details yourself in "Mein ELSTER" – the **Details for the tax office notification** page has all values ready to copy (see below).
+
+### What OpenEOS asks for {/* #mitteilung-angaben */}
+
+- **Tax number** (required). **The VAT ID does not replace it.** You can enter it as it appears on your tax assessment (regional format, 10 or 11 digits, e.g. `12/345/67890`) – then we also need the **federal state**, because the same digits exist in several states. Or you enter it in the **13-digit ELSTER format** (e.g. `2812034567890`); the state then follows from the number. OpenEOS converts the regional format into the ELSTER format (see [Tax number formats](#steuernummer-formate)).
+- **W-IdNr.** (optional): the business identification number under section 139c AO, format `DE123456789-00001`. If you already have one, enter it – it is transmitted once available.
+- **Business premises:** by default the **address of your organization**. If an event takes place elsewhere, the purchase dialog asks *Does the event take place at the club's address?* – with **No, somewhere else** you enter the **name and address of the venue**. You can change the venue later in the event settings. OpenEOS only groups by address; whether a venue is a separate business premises for tax purposes is not decided by OpenEOS. If unsure, ask your tax advisor or tax office.
+- **Mandate to submit:** at the first purchase with the cloud TSE you confirm with a checkbox (shown in German):
+
+  > OpenEOS übermittelt die Mitteilung über elektronische Aufzeichnungssysteme (§ 146a Abs. 4 AO) in unserem Auftrag an das Finanzamt. Die Verantwortung für die Angaben bleibt beim Verein.
+
+  (OpenEOS submits the notification on electronic recording systems on our behalf to the tax office. The club remains responsible for the details.) OpenEOS stores who granted the mandate and when, IP address, browser and the version of the text. You can revoke it at any time under **Settings → Organization → Tax details**. After that OpenEOS submits nothing for your club – you make the notification yourself. After a revocation the purchase dialog does not ask for the mandate again.
+
+**Existing organizations** do not have to add anything right away: if something is missing (such as the federal state or the mandate), the dialog asks for it at the next purchase with the cloud TSE.
+
+### Details for the tax office notification {/* #angaben-finanzamt */}
+
+Under **Legal → Details for the tax office notification** (admins only, see [Legal](../einstellungen.md#rechtliches)) you see:
+
+- software, manufacturer, version and the till's serial number (`OEOS-…`),
+- the tax number, also in the 13-digit ELSTER format with federal state and tax office number, and the W-IdNr.,
+- the **business premises**: your organization's address and every different venue, each with the events and the TSEs active during them,
+- per TSE the serial number, certification ID, commissioning and decommissioning,
+- the status of the **mandate to submit**,
+- what is **still missing** – with a link to where you add it.
+
+Every value has a copy button so you can enter it in "Mein ELSTER" yourself if needed.
+
+### Tax number formats {/* #steuernummer-formate */}
+
+F = tax office, B = district, U = distinguishing number, P = check digit. The ELSTER format starts with the four-digit tax office number, followed by a `0`.
+
+| State | Regional format | ELSTER format (13 digits) |
+| --- | --- | --- |
+| Baden-Württemberg | FF/BBB/UUUUP | 28FF0BBBUUUUP |
+| Bavaria | FFF/BBB/UUUUP | 9FFF0BBBUUUUP |
+| Berlin | FF/BBB/UUUUP | 11FF0BBBUUUUP |
+| Brandenburg | 0FF/BBB/UUUUP | 30FF0BBBUUUUP |
+| Bremen | FF/BBB/UUUUP | 24FF0BBBUUUUP |
+| Hamburg | FF/BBB/UUUUP | 22FF0BBBUUUUP |
+| Hesse | 0FF/BBB/UUUUP | 26FF0BBBUUUUP |
+| Mecklenburg-Western Pomerania | 0FF/BBB/UUUUP | 40FF0BBBUUUUP |
+| Lower Saxony | FF/BBB/UUUUP | 23FF0BBBUUUUP |
+| North Rhine-Westphalia | FFF/BBBB/UUUP | 5FFF0BBBBUUUP |
+| Rhineland-Palatinate | FF/BBB/UUUUP | 27FF0BBBUUUUP |
+| Saarland | 0FF/BBB/UUUUP (also FF/BBB/UUUUP) | 10FF0BBBUUUUP |
+| Saxony | 2FF/BBB/UUUUP | 32FF0BBBUUUUP |
+| Saxony-Anhalt | 1FF/BBB/UUUUP | 31FF0BBBUUUUP |
+| Schleswig-Holstein | FF/BBB/UUUUP | 21FF0BBBUUUUP |
+| Thuringia | 1FF/BBB/UUUUP | 41FF0BBBUUUUP |
+
+OpenEOS does not verify the check digit – ELSTER does that on submission.
 
 ## Exports and cash register inspection {/* #export */}
 

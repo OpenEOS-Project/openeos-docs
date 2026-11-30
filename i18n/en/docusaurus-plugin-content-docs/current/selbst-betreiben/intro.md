@@ -47,6 +47,9 @@ webhooks, and API access and AI agents.
 **Optional, with your own access:** the [assistant](./assistent.md) with a
 key for an AI provider, and the Cloud TSE with your own Swissbit access
 (`TSE_PROVIDER=swissbit`, see the API README, section "Cloud-TSE").
+How many months a TSE stays active until the next event, instead of being
+deactivated, is set with `TSE_KEEP_WINDOW_MONTHS` (default `3`, see
+[Cloud TSE: duration](../integrationen/cloud-tse.md#laufzeit)).
 
 **Not included**, because it belongs to the hosted service:
 

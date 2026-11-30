@@ -162,7 +162,13 @@ Set everything up calmly beforehand and play one round through in test mode: tak
 We do not ask for tax or billing details when you register. Only when you activate an event does the dialog need a few details about your organization – if they are missing, it says *One more step before you pay*, and **Continue** opens a short form:
 
 - the **legal name** (e.g. *Musikverein Harmonie e.V.*) and the **billing address**,
-- in Germany with the [cloud TSE](./integrationen/cloud-tse.md), also the **tax number** or **VAT ID** – one of the two is enough.
+- in Germany with the [cloud TSE](./integrationen/cloud-tse.md), also the details for the [notification to the tax office](./integrationen/cloud-tse.md#mitteilung):
+  - the **tax number** – the VAT ID does not replace it. In the regional format (as on your tax assessment) you choose the **federal state** as well; with the 13-digit ELSTER format it follows from the number,
+  - optionally the **W-IdNr.** (`DE123456789-00001`),
+  - *Does the event take place at the club's address?* – **Yes** or **No, at: …** with name and address of the venue,
+  - the checkbox for the **mandate to submit** the notification (*OpenEOS übermittelt die Mitteilung über elektronische Aufzeichnungssysteme (§ 146a Abs. 4 AO) in unserem Auftrag an das Finanzamt. Die Verantwortung für die Angaben bleibt beim Verein.*). If you revoked the mandate earlier, the dialog does not ask again.
+
+Organizations that have bought before are only asked for what is still missing at their next purchase with the cloud TSE.
 
 **Save and continue** stores the details with your organization, then you go on to payment. Next time everything is already there. You can change the details under **Settings → Organization** ([tax details](./organisation.md#steuerangaben)).
 

@@ -202,9 +202,9 @@ F = Finanzamt, B = Bezirk, U = Unterscheidungsnummer, P = Prüfziffer. Das ELSTE
 | Bayern | FFF/BBB/UUUUP | 9FFF0BBBUUUUP |
 | Berlin | FF/BBB/UUUUP | 11FF0BBBUUUUP |
 | Brandenburg | 0FF/BBB/UUUUP | 30FF0BBBUUUUP |
-| Bremen | FF BBB UUUUP | 24FF0BBBUUUUP |
+| Bremen | FF/BBB/UUUUP | 24FF0BBBUUUUP |
 | Hamburg | FF/BBB/UUUUP | 22FF0BBBUUUUP |
-| Hessen | 0FF BBB UUUUP | 26FF0BBBUUUUP |
+| Hessen | 0FF/BBB/UUUUP | 26FF0BBBUUUUP |
 | Mecklenburg-Vorpommern | 0FF/BBB/UUUUP | 40FF0BBBUUUUP |
 | Niedersachsen | FF/BBB/UUUUP | 23FF0BBBUUUUP |
 | Nordrhein-Westfalen | FFF/BBBB/UUUP | 5FFF0BBBBUUUP |
@@ -212,7 +212,7 @@ F = Finanzamt, B = Bezirk, U = Unterscheidungsnummer, P = Prüfziffer. Das ELSTE
 | Saarland | 0FF/BBB/UUUUP (auch FF/BBB/UUUUP) | 10FF0BBBUUUUP |
 | Sachsen | 2FF/BBB/UUUUP | 32FF0BBBUUUUP |
 | Sachsen-Anhalt | 1FF/BBB/UUUUP | 31FF0BBBUUUUP |
-| Schleswig-Holstein | FF BBB UUUUP | 21FF0BBBUUUUP |
+| Schleswig-Holstein | FF/BBB/UUUUP | 21FF0BBBUUUUP |
 | Thüringen | 1FF/BBB/UUUUP | 41FF0BBBUUUUP |
 
 Die Prüfziffer prüft OpenEOS nicht – das macht ELSTER bei der Übermittlung.

@@ -164,13 +164,13 @@ Record in your [procedure documentation](../verfahrensdokumentation.md#ausfall) 
 
 Anyone using an electronic till with a TSE has to notify the tax office (section 146a (4) AO) – one notification per **business premises** (Betriebsstätte), with the **tax number** as the key (AEAO on section 146a no. 1.16.2). Every TSE change and the decommissioning belong to it as well. To keep this as little work as possible, OpenEOS asks for everything needed when you [buy an event with the cloud TSE](../veranstaltungen.md#pflichtangaben).
 
-It is **planned** that OpenEOS will submit the notification electronically itself via the ELSTER interface (ERiC). Until then you enter the details yourself in "Mein ELSTER" – the **Details for the tax office** page has all values ready to copy (see below).
+It is **planned** that OpenEOS will submit the notification electronically itself via the ELSTER interface (ERiC). Until then you enter the details yourself in "Mein ELSTER" – the **Details for the tax office notification** page has all values ready to copy (see below).
 
 ### What OpenEOS asks for {/* #mitteilung-angaben */}
 
 - **Tax number** (required). **The VAT ID does not replace it.** You can enter it as it appears on your tax assessment (regional format, 10 or 11 digits, e.g. `12/345/67890`) – then we also need the **federal state**, because the same digits exist in several states. Or you enter it in the **13-digit ELSTER format** (e.g. `2812034567890`); the state then follows from the number. OpenEOS converts the regional format into the ELSTER format (see [Tax number formats](#steuernummer-formate)).
 - **W-IdNr.** (optional): the business identification number under section 139c AO, format `DE123456789-00001`. If you already have one, enter it – it is transmitted once available.
-- **Business premises:** by default the **address of your organization**. If an event takes place elsewhere, the purchase dialog asks *Does the event take place at the club's address?* – with **No, at: …** you enter the **name and address of the venue**. You can change the venue later in the event settings. OpenEOS only groups by address; whether a venue is a separate business premises for tax purposes is not decided by OpenEOS. If unsure, ask your tax advisor or tax office.
+- **Business premises:** by default the **address of your organization**. If an event takes place elsewhere, the purchase dialog asks *Does the event take place at the club's address?* – with **No, somewhere else** you enter the **name and address of the venue**. You can change the venue later in the event settings. OpenEOS only groups by address; whether a venue is a separate business premises for tax purposes is not decided by OpenEOS. If unsure, ask your tax advisor or tax office.
 - **Mandate to submit:** at the first purchase with the cloud TSE you confirm with a checkbox (shown in German):
 
   > OpenEOS übermittelt die Mitteilung über elektronische Aufzeichnungssysteme (§ 146a Abs. 4 AO) in unserem Auftrag an das Finanzamt. Die Verantwortung für die Angaben bleibt beim Verein.
@@ -179,9 +179,9 @@ It is **planned** that OpenEOS will submit the notification electronically itsel
 
 **Existing organizations** do not have to add anything right away: if something is missing (such as the federal state or the mandate), the dialog asks for it at the next purchase with the cloud TSE.
 
-### Details for the tax office {/* #angaben-finanzamt */}
+### Details for the tax office notification {/* #angaben-finanzamt */}
 
-Under **Legal → Details for the tax office** (admins only, see [Legal](../einstellungen.md#rechtliches)) you see:
+Under **Legal → Details for the tax office notification** (admins only, see [Legal](../einstellungen.md#rechtliches)) you see:
 
 - software, manufacturer, version and the till's serial number (`OEOS-…`),
 - the tax number, also in the 13-digit ELSTER format with federal state and tax office number, and the W-IdNr.,

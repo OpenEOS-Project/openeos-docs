@@ -164,13 +164,13 @@ Halte in deiner [Verfahrensdokumentation](../verfahrensdokumentation.md#ausfall)
 
 Wer eine elektronische Kasse mit TSE einsetzt, teilt das dem Finanzamt mit (§ 146a Abs. 4 AO) – je **Betriebsstätte** eine Mitteilung, mit der **Steuernummer** als Ordnungsbegriff (AEAO zu § 146a Nr. 1.16.2). Dazu gehören auch jeder TSE-Wechsel und die Außerbetriebnahme. Damit das möglichst wenig Arbeit macht, fragt OpenEOS beim [Kauf einer Veranstaltung mit Cloud-TSE](../veranstaltungen.md#pflichtangaben) alles Nötige ab.
 
-Dass OpenEOS die Mitteilung künftig selbst elektronisch über die ELSTER-Schnittstelle (ERiC) übermittelt, ist **geplant**. Bis dahin trägst du die Angaben selbst in „Mein ELSTER“ ein – die Seite **Angaben fürs Finanzamt** hat dafür alle Werte zum Kopieren (siehe unten).
+Dass OpenEOS die Mitteilung künftig selbst elektronisch über die ELSTER-Schnittstelle (ERiC) übermittelt, ist **geplant**. Bis dahin trägst du die Angaben selbst in „Mein ELSTER“ ein – die Seite **Angaben für die Finanzamt-Meldung** hat dafür alle Werte zum Kopieren (siehe unten).
 
 ### Was OpenEOS abfragt {/* #mitteilung-angaben */}
 
 - **Steuernummer** (Pflicht). Die **USt-IdNr. ersetzt sie nicht.** Du kannst sie so eintragen, wie sie auf deinem Steuerbescheid steht (Länderformat, 10 oder 11 Ziffern, z. B. `12/345/67890`) – dann brauchen wir zusätzlich das **Bundesland**, weil dieselbe Ziffernfolge in mehreren Ländern vorkommt. Oder du trägst sie im **13-stelligen ELSTER-Format** ein (z. B. `2812034567890`); dann ergibt sich das Bundesland von selbst. OpenEOS rechnet das Länderformat ins ELSTER-Format um (siehe [Steuernummer-Formate](#steuernummer-formate)).
 - **W-IdNr.** (optional): die Wirtschafts-Identifikationsnummer nach § 139c AO, Format `DE123456789-00001`. Hast du schon eine, trag sie ein – sie wird mit übermittelt, sobald sie vorliegt.
-- **Betriebsstätte:** Standard ist die **Anschrift deiner Organisation**. Findet ein Fest woanders statt, fragt der Kaufdialog *Findet das Fest an der Vereinsanschrift statt?* – mit **Nein, an: …** trägst du **Name und Anschrift des Festorts** ein. Ändern kannst du den Festort später in den Einstellungen der Veranstaltung. OpenEOS ordnet nur nach Anschrift zu; ob ein Festort steuerlich eine eigene Betriebsstätte ist, entscheidet nicht OpenEOS. Bist du unsicher, frag deine Steuerberatung oder dein Finanzamt.
+- **Betriebsstätte:** Standard ist die **Anschrift deiner Organisation**. Findet ein Fest woanders statt, fragt der Kaufdialog *Findet das Fest an der Vereinsanschrift statt?* – mit **Nein, an einem anderen Ort** trägst du **Name und Anschrift des Festorts** ein. Ändern kannst du den Festort später in den Einstellungen der Veranstaltung. OpenEOS ordnet nur nach Anschrift zu; ob ein Festort steuerlich eine eigene Betriebsstätte ist, entscheidet nicht OpenEOS. Bist du unsicher, frag deine Steuerberatung oder dein Finanzamt.
 - **Auftrag zur Übermittlung:** Beim ersten Kauf mit Cloud-TSE bestätigst du mit einem Häkchen:
 
   > OpenEOS übermittelt die Mitteilung über elektronische Aufzeichnungssysteme (§ 146a Abs. 4 AO) in unserem Auftrag an das Finanzamt. Die Verantwortung für die Angaben bleibt beim Verein.
@@ -179,9 +179,9 @@ Dass OpenEOS die Mitteilung künftig selbst elektronisch über die ELSTER-Schnit
 
 **Bestehende Organisationen** müssen nichts nachtragen: Fehlt etwas (etwa das Bundesland oder der Auftrag), fragt der Dialog es beim nächsten Kauf mit Cloud-TSE ab.
 
-### Angaben fürs Finanzamt {/* #angaben-finanzamt */}
+### Angaben für die Finanzamt-Meldung {/* #angaben-finanzamt */}
 
-Unter **Rechtliches → Angaben fürs Finanzamt** (nur für Admins, siehe [Rechtliches](../einstellungen.md#rechtliches)) siehst du:
+Unter **Rechtliches → Angaben für die Finanzamt-Meldung** (nur für Admins, siehe [Rechtliches](../einstellungen.md#rechtliches)) siehst du:
 
 - Software, Hersteller, Version und Seriennummer der Kasse (`OEOS-…`),
 - die Steuernummer, auch im 13-stelligen ELSTER-Format mit Bundesland und Finanzamtsnummer, und die W-IdNr.,

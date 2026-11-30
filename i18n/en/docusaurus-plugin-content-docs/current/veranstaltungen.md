@@ -165,7 +165,7 @@ We do not ask for tax or billing details when you register. Only when you activa
 - in Germany with the [cloud TSE](./integrationen/cloud-tse.md), also the details for the [notification to the tax office](./integrationen/cloud-tse.md#mitteilung):
   - the **tax number** – the VAT ID does not replace it. In the regional format (as on your tax assessment) you choose the **federal state** as well; with the 13-digit ELSTER format it follows from the number,
   - optionally the **W-IdNr.** (`DE123456789-00001`),
-  - *Does the event take place at the club's address?* – **Yes** or **No, at: …** with name and address of the venue,
+  - *Does the event take place at the club's address?* – **Yes** or **No, somewhere else** with name and address of the venue,
   - the checkbox for the **mandate to submit** the notification (*OpenEOS übermittelt die Mitteilung über elektronische Aufzeichnungssysteme (§ 146a Abs. 4 AO) in unserem Auftrag an das Finanzamt. Die Verantwortung für die Angaben bleibt beim Verein.*). If you revoked the mandate earlier, the dialog does not ask again.
 
 Organizations that have bought before are only asked for what is still missing at their next purchase with the cloud TSE.

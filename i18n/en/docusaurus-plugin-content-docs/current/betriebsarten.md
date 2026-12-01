@@ -260,7 +260,7 @@ Many countries have their own rules for tills (e.g. Italy, France, Poland, Czech
 
 ## Self-hosted {/* #selbst-betreiben */}
 
-If you run OpenEOS [yourself](./selbst-betreiben/intro.md), you are the operator of the system. New organizations start there as “All features (existing)” as before. The manufacturer's certificate does not exist there.
+If you run OpenEOS [yourself](./selbst-betreiben/intro.md), you are the operator of the system. Since December 2026 new organizations start there like hosted ones in **All features**: in Germany the till accepts no cash without an active TSE. The OpenEOS cloud TSE is not available there – without your own TSE, use **Cashless** or **Orders only**. Organizations created before keep running as “All features (existing)”, but now see the TSE notice. Only the operator can deliberately allow cash without a TSE with `ALLOW_CASH_WITHOUT_TSE=true` – which violates § 146a AO in Germany (see [Cash and TSE](./selbst-betreiben/gehostet-oder-selbst.md#bargeld-und-tse)). The manufacturer's certificate does not exist there.
 
 ## See also
 

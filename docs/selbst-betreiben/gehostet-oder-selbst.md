@@ -1,0 +1,97 @@
+---
+sidebar_position: 2
+title: Gehostet oder selbst betreiben
+description: Was die gehostete Version auf app.openeos.de kann und was eine eigene Installation – vor allem bei Cloud-TSE, Kassenmeldung und Bargeld.
+---
+
+# Gehostet oder selbst betreiben
+
+Eine eigene Installation hat **alle Funktionen der Software – ohne Cloud-TSE
+und ohne automatische Kassenmeldung ans Finanzamt**. Assistent, SumUp und
+E-Mail laufen dort mit deinen eigenen Zugangsdaten.
+
+## Der Vergleich
+
+| | Gehostet ([app.openeos.de](https://app.openeos.de)) | Eigene Installation |
+|---|---|---|
+| **Kasse, Bestellungen, Küche, Shop, Displays, Auswertungen, Webhooks, API** | ✓ | ✓ |
+| **Kosten** | je Veranstaltung | kostenlos (eigener Server) |
+| **Cloud-TSE (Swissbit)** | ✓ über den Vertrag von OpenEOS | – nicht enthalten, siehe [unten](#cloud-tse) |
+| **Bargeld in Deutschland** | mit aktiver Cloud-TSE | nur mit TSE – siehe [Bargeld und TSE](#bargeld-und-tse) |
+| **Kassenmeldung ans Finanzamt (ELSTER)** | automatisch mit deinem Auftrag | von Hand in Mein ELSTER – oder mit eigener Hersteller-ID, siehe [unten](#kassenmeldung) |
+| **Assistent (KI)** | ✓ eingerichtet | mit eigenem Schlüssel für einen KI-Anbieter ([Assistent einrichten](./assistent.md)) |
+| **SumUp (Karte, online)** | ✓ mit deinem SumUp-Konto | ✓ mit deinem SumUp-Konto |
+| **E-Mail** | ✓ eingerichtet | mit eigenem Mailserver (SMTP), sonst ohne Mails ([Benutzer anlegen](./benutzer.md)) |
+| **Herstellerbescheinigung (Betriebsarten)** | ✓ | – du bist selbst Betreiber |
+| **Mehrere Organisationen, Support-Chat, Notfall-Support** | ✓ | – |
+| **Updates, Sicherung, Betrieb** | machen wir | machst du ([Betrieb](./betrieb.md)) |
+
+## Cloud-TSE {/* #cloud-tse */}
+
+Die Cloud-TSE von Swissbit gibt es nur in der gehosteten Version: OpenEOS
+bezieht sie über einen eigenen Vertrag mit Swissbit und gibt sie **nicht** an
+eigene Installationen weiter. Auf einer eigenen Installation steht die
+Integration deshalb als **Nicht verfügbar** im Katalog.
+
+Technisch kann die API auch mit einem eigenen Swissbit-Vertrag arbeiten
+(`TSE_PROVIDER=swissbit`, siehe README der API, Abschnitt „Cloud-TSE“). Den
+Vertrag schließt du dann selbst mit Swissbit ab; wir vermitteln ihn nicht.
+
+## Kassenmeldung ans Finanzamt {/* #kassenmeldung */}
+
+Die automatische Mitteilung nach § 146a Abs. 4 AO läuft über die
+ELSTER-Schnittstelle (ERiC). ERiC darf laut Lizenz nicht weitergegeben werden.
+Auf einer eigenen Installation meldet OpenEOS deshalb nur automatisch, wenn
+der Betreiber **selbst bei ELSTER als Softwarehersteller registriert** ist
+und eine eigene Hersteller-ID einrichtet.
+
+Sonst meldest du von Hand in [Mein ELSTER](https://www.elster.de/eportal/start):
+Die Werte dafür stehen in OpenEOS auf der Seite **Angaben für die
+Finanzamt-Meldung (ELSTER)** – mit Kopierknopf je Wert (siehe
+[Selbst in Mein ELSTER melden](../integrationen/cloud-tse.md#mitteilung-manuell)).
+
+## Bargeld und TSE {/* #bargeld-und-tse */}
+
+In Deutschland braucht eine Kasse, mit der sich Bargeld erfassen lässt, eine
+zertifizierte TSE (§ 146a AO). Ohne TSE nutzt du **Bargeldlos** (Karte und
+online) oder **Nur Bons** (ohne Preise und Zahlungen), siehe
+[Betriebsarten](../betriebsarten.md). Verantwortlich dafür ist der Betreiber
+bzw. dein Verein. Das ist keine Steuerberatung.
+
+**Neue Organisationen** starten auf einer eigenen Installation wie gehostet in
+**Alle Funktionen**: In Deutschland nimmt die Kasse ohne aktive TSE kein
+Bargeld an; Karte, Online-Zahlung und im Testmodus die Testzahlungen gehen.
+
+**Bestehende Organisationen**, die vor Dezember 2026 auf einer eigenen
+Installation angelegt wurden, laufen als **Alle Funktionen (Bestand)** weiter –
+mit Bargeld, auch ohne TSE. Dashboard und Betriebsart weisen Admins aber
+darauf hin, dass Bargeld in Deutschland eine TSE braucht. Wählst du eine
+Betriebsart, endet der Bestand.
+
+### Bargeld ohne TSE bewusst freigeben {/* #allow-cash-without-tse */}
+
+Als Betreiber kannst du Bargeld ohne TSE auf deiner Installation ausdrücklich
+freigeben:
+
+```bash
+# .env der API – nur zusammen mit DEPLOYMENT_MODE=selfhosted
+ALLOW_CASH_WITHOUT_TSE=true
+```
+
+Dann nimmt die Kasse in **Alle Funktionen** auch in Deutschland Bargeld ohne
+TSE an. Admins sehen im Dashboard und unter **Einstellungen → Organisation →
+Betriebsart** dauerhaft eine Warnung.
+
+:::danger[Verstoß gegen § 146a AO]
+Eine Kasse, die in Deutschland Bargeld ohne zertifizierte TSE erfasst,
+verstößt gegen § 146a AO. Die Verantwortung liegt beim Betreiber bzw. Verein.
+Das ist keine Steuerberatung – im Zweifel frag deine Steuerberatung.
+:::
+
+- Standard ist `false`. Auf der gehosteten Version (`DEPLOYMENT_MODE=saas`)
+  startet die API mit `true` gar nicht.
+- [Wertmarken](../wertmarken.md) bleiben in Deutschland an eine aktive TSE
+  gebunden – auch mit dieser Freigabe.
+- Eine Herstellerbescheinigung gibt es auf eigenen Installationen nicht: Du
+  steuerst Server, Einstellungen und Code selbst, OpenEOS kann dort nicht
+  bestätigen, dass kein Bargeld erfasst wird.

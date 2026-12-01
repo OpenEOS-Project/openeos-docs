@@ -1,0 +1,96 @@
+---
+sidebar_position: 2
+title: Hosted or self-hosted
+description: What the hosted version on app.openeos.de offers and what your own installation offers – especially for the cloud TSE, the tax office notification and cash.
+---
+
+# Hosted or self-hosted
+
+Your own installation has **all features of the software – without the cloud
+TSE and without the automatic till notification to the tax office**. The
+assistant, SumUp and email work there with your own credentials.
+
+## Comparison
+
+| | Hosted ([app.openeos.de](https://app.openeos.de)) | Own installation |
+|---|---|---|
+| **Till, orders, kitchen, shop, displays, reports, webhooks, API** | ✓ | ✓ |
+| **Cost** | per event | free (your own server) |
+| **Cloud TSE (Swissbit)** | ✓ via the OpenEOS contract | – not included, see [below](#cloud-tse) |
+| **Cash in Germany** | with an active cloud TSE | only with a TSE – see [Cash and TSE](#bargeld-und-tse) |
+| **Till notification to the tax office (ELSTER)** | automatic with your mandate | manually in Mein ELSTER – or with your own manufacturer ID, see [below](#kassenmeldung) |
+| **Assistant (AI)** | ✓ set up | with your own key for an AI provider ([Setting up the assistant](./assistent.md)) |
+| **SumUp (card, online)** | ✓ with your SumUp account | ✓ with your SumUp account |
+| **Email** | ✓ set up | with your own mail server (SMTP), otherwise without emails ([Creating users](./benutzer.md)) |
+| **Manufacturer's certificate (operating modes)** | ✓ | – you are the operator yourself |
+| **Several organizations, support chat, emergency support** | ✓ | – |
+| **Updates, backups, operation** | done by us | done by you ([Operation](./betrieb.md)) |
+
+## Cloud TSE {/* #cloud-tse */}
+
+The Swissbit cloud TSE is only available in the hosted version: OpenEOS
+obtains it through its own contract with Swissbit and does **not** pass it on
+to self-hosted installations. On your own installation the integration is
+therefore listed as **Not available** in the catalog.
+
+Technically the API can also work with your own Swissbit contract
+(`TSE_PROVIDER=swissbit`, see the API README, section "Cloud-TSE"). You then
+conclude that contract with Swissbit yourself; we do not broker it.
+
+## Till notification to the tax office {/* #kassenmeldung */}
+
+The automatic notification under § 146a (4) AO runs via the ELSTER interface
+(ERiC). Its licence does not allow passing ERiC on. On your own installation
+OpenEOS therefore only notifies automatically if the operator is **registered
+with ELSTER as a software manufacturer** and sets up their own manufacturer
+ID.
+
+Otherwise you report manually in [Mein ELSTER](https://www.elster.de/eportal/start):
+OpenEOS shows the values on the page **Details for the tax office
+notification (ELSTER)**, each with a copy button (see
+[Reporting in Mein ELSTER yourself](../integrationen/cloud-tse.md#mitteilung-manuell)).
+
+## Cash and TSE {/* #bargeld-und-tse */}
+
+In Germany a till that can record cash needs a certified TSE (§ 146a AO).
+Without a TSE, use **Cashless** (card and online) or **Orders only** (no
+prices and payments), see [Operating modes](../betriebsarten.md). The operator
+or your club is responsible for this. This is not tax advice.
+
+**New organizations** on your own installation start like hosted ones in
+**All features**: in Germany the till accepts no cash without an active TSE;
+card, online payment and, in test mode, test payments work.
+
+**Existing organizations** created on a self-hosted installation before
+December 2026 keep running as **All features (existing)** – with cash, even
+without a TSE. The dashboard and the operating mode settings now remind
+admins that cash in Germany needs a TSE. Once you choose an operating mode,
+the existing status ends.
+
+### Deliberately allowing cash without a TSE {/* #allow-cash-without-tse */}
+
+As the operator you can explicitly allow cash without a TSE on your
+installation:
+
+```bash
+# API .env – only together with DEPLOYMENT_MODE=selfhosted
+ALLOW_CASH_WITHOUT_TSE=true
+```
+
+The till then accepts cash without a TSE in **All features**, also in
+Germany. Admins see a permanent warning on the dashboard and under
+**Settings → Organization → Operating mode**.
+
+:::danger[Violation of § 146a AO]
+A till that records cash in Germany without a certified TSE violates
+§ 146a AO. The operator or club is responsible. This is not tax advice – if
+in doubt, ask your tax advisor.
+:::
+
+- The default is `false`. On the hosted version (`DEPLOYMENT_MODE=saas`) the
+  API refuses to start with `true`.
+- [Tokens](../wertmarken.md) in Germany still require an active TSE – even
+  with this setting.
+- There is no manufacturer's certificate on self-hosted installations: you
+  control the server, the settings and the code yourself, so OpenEOS cannot
+  confirm there that no cash is recorded.

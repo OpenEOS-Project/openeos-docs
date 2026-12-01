@@ -38,6 +38,9 @@ umask 077
 cat > .env <<EOF
 # Deployment mode — this is the decisive switch
 DEPLOYMENT_MODE=selfhosted
+# Cash without a TSE: only set to true deliberately – violates § 146a AO
+# in Germany (see "Hosted or self-hosted")
+ALLOW_CASH_WITHOUT_TSE=false
 
 # Addresses at which the dashboard and server can be reached.
 # On a local network enter the server's IP, otherwise the domain name.
@@ -127,6 +130,8 @@ services:
       PIN_PEPPER: ${PIN_PEPPER:-}
       # Empty = code in the API log (first-run setup)
       SETUP_TOKEN: ${SETUP_TOKEN:-}
+      # Cash without a TSE (§ 146a AO!), default false – see "Cash and TSE"
+      ALLOW_CASH_WITHOUT_TSE: ${ALLOW_CASH_WITHOUT_TSE:-false}
       # The dashboard must be allowed to call the server
       CORS_ORIGINS: ${APP_URL}
       EMAIL_ENABLED: 'false'

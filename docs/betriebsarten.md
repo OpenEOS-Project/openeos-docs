@@ -258,7 +258,7 @@ Viele Länder haben eigene Kassenvorschriften (z. B. Italien, Frankreich, Polen,
 
 ## Eigene Installation {/* #selbst-betreiben */}
 
-Betreibst du OpenEOS [selbst](./selbst-betreiben/intro.md), bist du selbst Betreiber des Systems. Neue Organisationen starten dort wie bisher als „Alle Funktionen (Bestand)“. Die Herstellerbescheinigung gibt es dort nicht.
+Betreibst du OpenEOS [selbst](./selbst-betreiben/intro.md), bist du selbst Betreiber des Systems. Neue Organisationen starten dort seit Dezember 2026 wie gehostet in **Alle Funktionen**: In Deutschland nimmt die Kasse ohne aktive TSE kein Bargeld an. Die Cloud-TSE von OpenEOS gibt es dort nicht – ohne eigene TSE nutzt du **Bargeldlos** oder **Nur Bons**. Organisationen, die vorher angelegt wurden, laufen als „Alle Funktionen (Bestand)“ weiter, bekommen aber den Hinweis auf die TSE. Nur der Betreiber kann Bargeld ohne TSE mit `ALLOW_CASH_WITHOUT_TSE=true` bewusst freigeben – das verstößt in Deutschland gegen § 146a AO (siehe [Bargeld und TSE](./selbst-betreiben/gehostet-oder-selbst.md#bargeld-und-tse)). Die Herstellerbescheinigung gibt es dort nicht.
 
 ## Siehe auch
 

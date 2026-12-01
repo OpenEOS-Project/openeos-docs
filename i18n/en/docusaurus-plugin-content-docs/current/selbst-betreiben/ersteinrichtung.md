@@ -77,19 +77,22 @@ with **Unlock** directly at the address `/users`, e.g.
 
 ## Country and operating mode
 
-The organization starts as **All features (existing)**: with cash, card and
-online payment. In the dashboard OpenEOS asks you to set your
+The organization starts in **All features**: with card and online payment,
+cash depending on the country. In the dashboard OpenEOS asks you to set your
 organization's country:
 
 1. In the **Country of your organization** notice, choose your country.
 2. Click **Set country** and confirm with **Set**.
 
 You set the country only once. You choose the operating mode under
-**Settings → Organization → Operating mode**. As the operator of your own
-installation, you are responsible for whether your till may record cash
-without a TSE in Germany. If you pick an operating mode in Germany without a
-configured Cloud TSE, the existing status ends: you can still choose **All
-features**, but the till then only accepts cash with a Cloud TSE. More under [Operating modes](../betriebsarten.md#selbst-betreiben).
+**Settings → Organization → Operating mode**. In Germany the till only
+accepts cash with an active TSE (§ 146a AO); the OpenEOS cloud TSE is not
+available on your own installation. Without a TSE you take card and online
+payments or work in **Orders only**. Only the operator can deliberately allow
+cash without a TSE with `ALLOW_CASH_WITHOUT_TSE=true` – which violates
+§ 146a AO; the operator or club is responsible. More under
+[Cash and TSE](./gehostet-oder-selbst.md#bargeld-und-tse) and
+[Operating modes](../betriebsarten.md#selbst-betreiben).
 
 ## The first event
 

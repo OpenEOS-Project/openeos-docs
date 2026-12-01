@@ -39,6 +39,9 @@ umask 077
 cat > .env <<EOF
 # Betriebsart — das ist der entscheidende Schalter
 DEPLOYMENT_MODE=selfhosted
+# Bargeld ohne TSE: nur bewusst auf true setzen – verstößt in Deutschland
+# gegen § 146a AO (siehe „Gehostet oder selbst betreiben“)
+ALLOW_CASH_WITHOUT_TSE=false
 
 # Adressen, unter denen Dashboard und Server erreichbar sind.
 # Im lokalen Netz die IP des Servers eintragen, sonst den Domainnamen.
@@ -128,6 +131,8 @@ services:
       PIN_PEPPER: ${PIN_PEPPER:-}
       # Leer = Code im Protokoll der API (Ersteinrichtung)
       SETUP_TOKEN: ${SETUP_TOKEN:-}
+      # Bargeld ohne TSE (§ 146a AO!), Standard false – siehe „Bargeld und TSE“
+      ALLOW_CASH_WITHOUT_TSE: ${ALLOW_CASH_WITHOUT_TSE:-false}
       # Das Dashboard muss den Server aufrufen dürfen
       CORS_ORIGINS: ${APP_URL}
       EMAIL_ENABLED: 'false'

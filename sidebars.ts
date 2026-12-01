@@ -64,6 +64,7 @@ const sidebars: SidebarsConfig = {
       collapsed: true,
       items: [
         'selbst-betreiben/intro',
+        'selbst-betreiben/gehostet-oder-selbst',
         'selbst-betreiben/installation',
         'selbst-betreiben/ersteinrichtung',
         'selbst-betreiben/benutzer',

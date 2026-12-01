@@ -104,7 +104,7 @@ The **Export as CSV** icon downloads all products of the active event as a file 
 
 ## Taking products over from an event {/* #aus-veranstaltung */}
 
-**Take over from event** brings products from another event of your organization into the active one. You need the **Events** permission.
+**Take over from event** brings products from another event of your organization into the active one. You only need the **Products** permission – the **Events** permission is not required. Duplicating a whole event or taking over a template when creating one still needs the **Events** permission (see [Events](./veranstaltungen.md)).
 
 ![Take over from event](/img/screens/en/products-copy-from.png)
 

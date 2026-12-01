@@ -104,7 +104,7 @@ Das Symbol **Als CSV exportieren** lädt alle Produkte der aktiven Veranstaltung
 
 ## Aus Veranstaltung übernehmen {/* #aus-veranstaltung */}
 
-Mit **Aus Veranstaltung übernehmen** holst du Produkte aus einer anderen Veranstaltung deiner Organisation in die aktive. Du brauchst dafür das Recht **Veranstaltungen**.
+Mit **Aus Veranstaltung übernehmen** holst du Produkte aus einer anderen Veranstaltung deiner Organisation in die aktive. Du brauchst dafür nur das Recht **Produkte** – das Recht **Veranstaltungen** ist nicht nötig. Eine ganze Veranstaltung duplizieren oder beim Anlegen eine Vorlage übernehmen braucht dagegen weiter das Recht **Veranstaltungen** (siehe [Veranstaltungen](./veranstaltungen.md)).
 
 ![Aus Veranstaltung übernehmen](/img/screens/de/products-copy-from.png)
 

@@ -55,7 +55,7 @@ Die Cloud-TSE nimmst du beim Kauf einer Veranstaltung ausdrücklich dazu: In der
 - Am **letzten Tag des Monats um 20:00 Uhr** meldet OpenEOS die TSE ab. Vorher holt es den Abschlussexport ab und schließt die abgelaufenen Geschäftstage ab (Kassenabschluss). Den Rest exportiert die TSE beim Abmelden selbst; OpenEOS holt ihn ab und archiviert ihn.
 - Die Seite **Cloud-TSE** zeigt den Termin unter **Automatische Abmeldung**. Die Admins bekommen nach dem Abmelden eine E-Mail.
 - Danach nehmen deine Kassen in Deutschland **kein Bargeld** an, bis die nächste bezahlte Veranstaltung beginnt. Für sie richtet OpenEOS automatisch eine **neue TSE** mit neuer Seriennummer ein. Bons und Exporte der alten TSE bleiben abrufbar.
-- **Nächste Veranstaltung in den nächsten 3 Monaten:** Beginnt deine nächste **bezahlte Veranstaltung** (bezahlt oder auf Rechnung freigeschaltet) in einem der **nächsten drei Kalendermonate**, bleibt die TSE einfach aktiv, statt abgemeldet und neu eingerichtet zu werden. Seriennummer und Kasse bleiben gleich, und es braucht keine weitere Mitteilung ans Finanzamt.
+- **Nächste Veranstaltung in den nächsten 3 Monaten:** Beginnt deine nächste **bezahlte Veranstaltung** (bezahlt oder auf Rechnung freigeschaltet) in einem der **nächsten drei Kalendermonate**, bleibt die TSE einfach aktiv, statt abgemeldet und neu eingerichtet zu werden. Seriennummer und Kasse bleiben gleich.
   - **Warum:** Eine neue TSE kostet bei unserem Anbieter einmalig 10 € Aktivierung, jeder aktive Monat 3,90 €. Ein oder zwei Monate ohne Veranstaltung zu überbrücken ist damit günstiger als eine neue TSE. Diese Leermonate trägt OpenEOS – **dir wird dafür nichts berechnet**.
   - **Beispiele** (Fest im November): nächste Veranstaltung im Dezember, Januar oder Februar → die TSE bleibt bis dahin aktiv. Nächste Veranstaltung erst im März → die TSE wird Ende November abgemeldet, für März richtet OpenEOS eine neue ein.
   - Entschieden wird **jeden Monat neu** am Monatsletzten um 20:00 Uhr. Buchst du die Veranstaltung erst an diesem Tag, zählt sie noch, wenn sie bis dahin bezahlt bzw. freigeschaltet ist.
@@ -163,7 +163,7 @@ Halte in deiner [Verfahrensdokumentation](../verfahrensdokumentation.md#ausfall)
 
 ## Mitteilung ans Finanzamt {/* #mitteilung */}
 
-Wer eine elektronische Kasse mit TSE einsetzt, teilt das dem Finanzamt mit (§ 146a Abs. 4 AO) – je **Betriebsstätte** eine Mitteilung, mit der **Steuernummer** als Ordnungsbegriff (AEAO zu § 146a Nr. 1.16.2). Dazu gehören auch jeder TSE-Wechsel und die Außerbetriebnahme. Damit das möglichst wenig Arbeit macht, fragt OpenEOS beim [Kauf einer Veranstaltung mit Cloud-TSE](../veranstaltungen.md#pflichtangaben) alles Nötige ab.
+Wer eine elektronische Kasse mit TSE einsetzt, teilt das dem Finanzamt mit (§ 146a Abs. 4 AO) – je **Betriebsstätte** eine Mitteilung, mit der **Steuernummer** als Ordnungsbegriff (AEAO zu § 146a Nr. 1.16.2). Auch die Außerbetriebnahme wird mitgeteilt. Damit das möglichst wenig Arbeit macht, fragt OpenEOS beim [Kauf einer Veranstaltung mit Cloud-TSE](../veranstaltungen.md#pflichtangaben) alles Nötige ab.
 
 Die Mitteilung übermittelt OpenEOS **automatisch** über die offizielle ELSTER-Schnittstelle (ERiC) – im Auftrag deines Vereins, ohne zusätzliche Kosten und ohne Zusatzprodukt. Grundlage sind § 146a Abs. 4 AO und AEAO zu § 146a Nr. 1.16.
 
@@ -172,8 +172,9 @@ Die Mitteilung übermittelt OpenEOS **automatisch** über die offizielle ELSTER-
 ### Ablauf und Fristen {/* #mitteilung-ablauf */}
 
 - **Anmeldung:** innerhalb eines Monats nach Beginn der Nutzung. OpenEOS meldet, sobald deine Kasse mit der Cloud-TSE in Betrieb geht (siehe [Einrichtung](#einrichtung)).
-- **Abmeldung:** innerhalb eines Monats nach dem Ende der Nutzung (Außerbetriebnahme), zum Beispiel wenn OpenEOS die TSE [zum Monatsende abmeldet](#laufzeit) oder du sie [deaktivierst](#deaktivieren).
-- **Korrektur:** Ändern sich Angaben – etwa eine neue TSE für die nächste Veranstaltung, ein anderer Festort oder eine neue Anschrift –, übermittelt OpenEOS eine Korrektur.
+- **Abmeldung:** innerhalb eines Monats nach dem Ende der Nutzung (Außerbetriebnahme), wenn dein Verein die Kasse nicht mehr nutzt.
+- **Korrektur:** Ändern sich gemeldete Angaben – etwa ein anderer Festort oder eine neue Anschrift –, übermittelt OpenEOS eine Korrektur.
+- **TSE-Wechsel:** Ein reiner Wechsel der TSE ist derzeit nicht meldepflichtig. Ändert sich das, passt OpenEOS die Meldung an. Steht die nächste bezahlte Veranstaltung innerhalb von drei Monaten an, behält OpenEOS die TSE ohnehin (siehe [Laufzeit](#laufzeit)).
 - **Je Betriebsstätte eine Mitteilung** mit allen Kassen dieser Betriebsstätte. Bei OpenEOS sind alle Geräte einer Organisation **eine** Kasse; findet ein Fest an einem anderen Ort statt, gehört es zu dessen Betriebsstätte (siehe [Betriebsstätte](#mitteilung-angaben)).
 
 Die Mitteilung ist **kein Antrag**: Es gibt keine Genehmigung und keinen Bescheid, und du musst auf keine Antwort des Finanzamts warten. Das Finanzamt nutzt die Angaben zum Beispiel bei einer [Kassen-Nachschau](../kassen-nachschau.md).

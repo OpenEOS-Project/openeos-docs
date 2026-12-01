@@ -4,6 +4,7 @@ description: Cloud-TSE für Bargeld in Deutschland — Voraussetzungen, automati
 ---
 
 import TseComingSoon from '@site/src/components/TseComingSoon';
+import KassenmeldungComingSoon from '@site/src/components/KassenmeldungComingSoon';
 
 # Cloud-TSE
 
@@ -164,7 +165,18 @@ Halte in deiner [Verfahrensdokumentation](../verfahrensdokumentation.md#ausfall)
 
 Wer eine elektronische Kasse mit TSE einsetzt, teilt das dem Finanzamt mit (§ 146a Abs. 4 AO) – je **Betriebsstätte** eine Mitteilung, mit der **Steuernummer** als Ordnungsbegriff (AEAO zu § 146a Nr. 1.16.2). Dazu gehören auch jeder TSE-Wechsel und die Außerbetriebnahme. Damit das möglichst wenig Arbeit macht, fragt OpenEOS beim [Kauf einer Veranstaltung mit Cloud-TSE](../veranstaltungen.md#pflichtangaben) alles Nötige ab.
 
-Dass OpenEOS die Mitteilung künftig selbst elektronisch über die ELSTER-Schnittstelle (ERiC) übermittelt, ist **geplant**. Bis dahin trägst du die Angaben selbst in „Mein ELSTER“ ein – die Seite **Angaben für die Finanzamt-Meldung** hat dafür alle Werte zum Kopieren (siehe unten).
+Die Mitteilung übermittelt OpenEOS **automatisch** über die offizielle ELSTER-Schnittstelle (ERiC) – im Auftrag deines Vereins, ohne zusätzliche Kosten und ohne Zusatzprodukt. Grundlage sind § 146a Abs. 4 AO und AEAO zu § 146a Nr. 1.16.
+
+<KassenmeldungComingSoon />
+
+### Ablauf und Fristen {/* #mitteilung-ablauf */}
+
+- **Anmeldung:** innerhalb eines Monats nach Beginn der Nutzung. OpenEOS meldet, sobald deine Kasse mit der Cloud-TSE in Betrieb geht (siehe [Einrichtung](#einrichtung)).
+- **Abmeldung:** innerhalb eines Monats nach dem Ende der Nutzung (Außerbetriebnahme), zum Beispiel wenn OpenEOS die TSE [zum Monatsende abmeldet](#laufzeit) oder du sie [deaktivierst](#deaktivieren).
+- **Korrektur:** Ändern sich Angaben – etwa eine neue TSE für die nächste Veranstaltung, ein anderer Festort oder eine neue Anschrift –, übermittelt OpenEOS eine Korrektur.
+- **Je Betriebsstätte eine Mitteilung** mit allen Kassen dieser Betriebsstätte. Bei OpenEOS sind alle Geräte einer Organisation **eine** Kasse; findet ein Fest an einem anderen Ort statt, gehört es zu dessen Betriebsstätte (siehe [Betriebsstätte](#mitteilung-angaben)).
+
+Die Mitteilung ist **kein Antrag**: Es gibt keine Genehmigung und keinen Bescheid, und du musst auf keine Antwort des Finanzamts warten. Das Finanzamt nutzt die Angaben zum Beispiel bei einer [Kassen-Nachschau](../kassen-nachschau.md).
 
 ### Was OpenEOS abfragt {/* #mitteilung-angaben */}
 
@@ -191,6 +203,27 @@ Unter **Rechtliches → Angaben für die Finanzamt-Meldung** (nur für Admins, s
 - was **noch fehlt** – mit Link zu der Stelle, wo du es nachträgst.
 
 Jeder Wert hat einen Kopierknopf, damit du ihn bei Bedarf selbst in „Mein ELSTER“ eintragen kannst.
+
+### Eingangsnachweis {/* #mitteilung-nachweis */}
+
+ELSTER bestätigt den Eingang jeder Mitteilung **sofort elektronisch** mit einem **Transferticket**. Hat OpenEOS die Mitteilung übermittelt, stehen **Datum und Transferticket** auf der Seite **Angaben für die Finanzamt-Meldung (ELSTER)** – das ist dein Nachweis. Mehr kommt vom Finanzamt nicht; auf einen Bescheid musst du nicht warten.
+
+### Auftrag und Widerruf {/* #mitteilung-auftrag */}
+
+OpenEOS meldet nur mit deinem **Auftrag**: dem Häkchen beim Kauf einer Veranstaltung mit Cloud-TSE (Wortlaut unter [Was OpenEOS abfragt](#mitteilung-angaben)). Die Verantwortung für die Angaben bleibt beim Verein. Widerrufen kannst du den Auftrag jederzeit unter **Einstellungen → Organisation → [Steuerangaben](../organisation.md#steuerangaben)**; danach übermittelt OpenEOS nichts mehr, und du meldest selbst (siehe unten).
+
+### Selbst in Mein ELSTER melden {/* #mitteilung-manuell */}
+
+Solange die automatische Meldung noch nicht verfügbar ist – oder wenn du den Auftrag widerrufen hast –, trägst du die Mitteilung selbst ein. Du brauchst dafür ein Benutzerkonto bei [Mein ELSTER](https://www.elster.de/eportal/start).
+
+1. In OpenEOS **Rechtliches → Angaben für die Finanzamt-Meldung (ELSTER)** öffnen. Fehlt oben noch etwas, zuerst nachtragen.
+2. In Mein ELSTER **Formulare & Leistungen → Alle Formulare → Sonstige Formulare** öffnen und das Formular **„Mitteilung über elektronische Aufzeichnungssysteme (§ 146a Absatz 4 AO)“** wählen ([direkt zum Formular](https://www.elster.de/eportal/formulare-leistungen/alleformulare/aufzeichnung146a)).
+3. Je **Betriebsstätte** eine Mitteilung ausfüllen: Steuernummer, Anschrift der Betriebsstätte, dann die Kasse (Software, Hersteller, Seriennummer `OEOS-…`) mit der TSE (Seriennummer, Zertifizierungs-ID) und dem Datum der Inbetriebnahme bzw. Außerbetriebnahme – jeweils mit dem Kopierknopf aus OpenEOS.
+4. Absenden. ELSTER zeigt dir sofort die Eingangsbestätigung mit dem Transferticket; leg sie zu deiner [Verfahrensdokumentation](../verfahrensdokumentation.md).
+
+### Eigene Installation {/* #mitteilung-selbst-betrieben */}
+
+Auf einer [eigenen Installation](../selbst-betreiben/intro.md) übermittelt OpenEOS die Mitteilung nur, wenn der Betreiber **selbst bei ELSTER als Softwarehersteller registriert** ist und eigene Zugangsdaten für die ELSTER-Schnittstelle (ERiC) einrichtet – die Schnittstelle von openeos.de darf nicht weitergegeben werden. Ohne diese Registrierung meldest du [selbst in Mein ELSTER](#mitteilung-manuell); die Seite **Angaben für die Finanzamt-Meldung (ELSTER)** gibt es auch dort.
 
 ### Steuernummer-Formate {/* #steuernummer-formate */}
 
@@ -264,3 +297,4 @@ Das ist keine Steuerberatung. Im Einzelfall entscheidet dein Finanzamt; bist du 
 - [Kassenbuch](../kassenbuch.md)
 - [Verfahrensdokumentation – Vorlage](../verfahrensdokumentation.md)
 - [FAQ auf openeos.de: Kasse, Bargeld und TSE](https://openeos.de/faq#tse)
+- [FAQ auf openeos.de: Kassenmeldung ans Finanzamt](https://openeos.de/faq#kassenmeldung)

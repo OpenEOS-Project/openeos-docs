@@ -4,6 +4,7 @@ description: Cloud TSE for cash in Germany — requirements, automatic setup, TS
 ---
 
 import TseComingSoon from '@site/src/components/TseComingSoon';
+import KassenmeldungComingSoon from '@site/src/components/KassenmeldungComingSoon';
 
 # Cloud TSE
 
@@ -164,7 +165,18 @@ Record in your [procedure documentation](../verfahrensdokumentation.md#ausfall) 
 
 Anyone using an electronic till with a TSE has to notify the tax office (section 146a (4) AO) – one notification per **business premises** (Betriebsstätte), with the **tax number** as the key (AEAO on section 146a no. 1.16.2). Every TSE change and the decommissioning belong to it as well. To keep this as little work as possible, OpenEOS asks for everything needed when you [buy an event with the cloud TSE](../veranstaltungen.md#pflichtangaben).
 
-It is **planned** that OpenEOS will submit the notification electronically itself via the ELSTER interface (ERiC). Until then you enter the details yourself in "Mein ELSTER" – the **Details for the tax office notification** page has all values ready to copy (see below).
+OpenEOS submits the notification **automatically** via the official ELSTER interface (ERiC) – on behalf of your club, at no extra cost and without an add-on. The legal basis is section 146a (4) AO and AEAO on section 146a no. 1.16.
+
+<KassenmeldungComingSoon />
+
+### Process and deadlines {/* #mitteilung-ablauf */}
+
+- **Registration:** within one month after you start using the till. OpenEOS notifies as soon as your till goes into operation with the cloud TSE (see [Setup](#einrichtung)).
+- **Deregistration:** within one month after you stop using it (decommissioning), for example when OpenEOS [deactivates the TSE at the end of the month](#laufzeit) or you [deactivate it](#deaktivieren).
+- **Correction:** if details change – such as a new TSE for the next event, a different venue or a new address – OpenEOS submits a correction.
+- **One notification per business premises** with all tills of those premises. In OpenEOS all devices of an organization are **one** till; if an event takes place elsewhere, it belongs to that venue's business premises (see [Business premises](#mitteilung-angaben)).
+
+The notification is **not an application**: there is no approval and no formal decision, and you don't have to wait for an answer from the tax office. The tax office uses the details, for example, during a [cash register inspection](../kassen-nachschau.md).
 
 ### What OpenEOS asks for {/* #mitteilung-angaben */}
 
@@ -191,6 +203,27 @@ Under **Legal → Details for the tax office notification** (admins only, see [L
 - what is **still missing** – with a link to where you add it.
 
 Every value has a copy button so you can enter it in "Mein ELSTER" yourself if needed.
+
+### Proof of receipt {/* #mitteilung-nachweis */}
+
+ELSTER confirms receipt of every notification **electronically right away** with a **transfer ticket** (Transferticket). Once OpenEOS has submitted the notification, the **date and transfer ticket** are shown on the **Details for the tax office notification (ELSTER)** page – that is your proof. Nothing else comes from the tax office; you don't have to wait for a decision.
+
+### Mandate and revocation {/* #mitteilung-auftrag */}
+
+OpenEOS only notifies with your **mandate**: the checkbox when you buy an event with the cloud TSE (wording under [What OpenEOS asks for](#mitteilung-angaben)). Your club remains responsible for the details. You can revoke the mandate at any time under **Settings → Organization → [Tax details](../organisation.md#steuerangaben)**; afterwards OpenEOS submits nothing, and you notify the tax office yourself (see below).
+
+### Notifying yourself in Mein ELSTER {/* #mitteilung-manuell */}
+
+As long as automatic notification is not available yet – or if you revoked the mandate – you submit the notification yourself. You need a [Mein ELSTER](https://www.elster.de/eportal/start) account (the portal is in German).
+
+1. In OpenEOS, open **Legal → Details for the tax office notification (ELSTER)**. If something is listed as missing at the top, add it first.
+2. In Mein ELSTER, open **Formulare & Leistungen → Alle Formulare → Sonstige Formulare** (forms & services → all forms → other forms) and choose the form **„Mitteilung über elektronische Aufzeichnungssysteme (§ 146a Absatz 4 AO)“** ([directly to the form](https://www.elster.de/eportal/formulare-leistungen/alleformulare/aufzeichnung146a)).
+3. Fill in one notification per **business premises**: tax number, address of the premises, then the till (software, manufacturer, serial number `OEOS-…`) with the TSE (serial number, certification ID) and the date of commissioning or decommissioning – each with the copy button in OpenEOS.
+4. Submit. ELSTER immediately shows the confirmation of receipt with the transfer ticket; file it with your [procedure documentation](../verfahrensdokumentation.md).
+
+### Self-hosted installations {/* #mitteilung-selbst-betrieben */}
+
+On a [self-hosted installation](../selbst-betreiben/intro.md) OpenEOS only submits the notification if the operator is **registered with ELSTER as a software manufacturer** and sets up their own credentials for the ELSTER interface (ERiC) – the interface used by openeos.de must not be passed on. Without that registration you [notify yourself in Mein ELSTER](#mitteilung-manuell); the **Details for the tax office notification (ELSTER)** page is available there too.
 
 ### Tax number formats {/* #steuernummer-formate */}
 
@@ -264,3 +297,4 @@ This is not tax advice. Your tax office decides in individual cases; if in doubt
 - [Cash book](../kassenbuch.md)
 - [Procedure documentation – template](../verfahrensdokumentation.md)
 - [FAQ on openeos.de: till, cash and TSE](https://openeos.de/en/faq#tse)
+- [FAQ on openeos.de: notifying the tax office](https://openeos.de/en/faq#kassenmeldung)

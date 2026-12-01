@@ -50,3 +50,5 @@ Click **Customize** at the top right. The tiles get a handle for moving, a corne
 ## Active event
 
 At the top left of the sidebar, below your organization's name, you can see the currently **active event** with its phase: **Test mode**, **Planned · from …** (with the sales start), **Active** or **Ended**. In test mode and while it is planned it also carries a **TEST** badge. Clicking it opens the [events](./veranstaltungen.md#phasen). Many areas — such as products, stations and inventory — always refer to the currently active event. If none is active, it reads **No active event** — activate an event first (see [Events](./veranstaltungen.md#activating-an-event)).
+
+The sidebar entries are grouped (for example **Till & devices** or **Organization**). Click a group heading to collapse or expand it – on a computer as well as on phones and tablets. Your browser remembers which groups are collapsed. The group containing the page you are on always stays open. The collapsed sidebar (icons only) has no headings and shows all entries.

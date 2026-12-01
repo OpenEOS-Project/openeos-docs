@@ -166,7 +166,7 @@ We do not ask for tax or billing details when you register. Only when you activa
   - the **tax number** – the VAT ID does not replace it. In the regional format (as on your tax assessment) you choose the **federal state** as well; with the 13-digit ELSTER format it follows from the number,
   - optionally the **W-IdNr.** (`DE123456789-00001`),
   - *Does the event take place at the club's address?* – **Yes** or **No, somewhere else** with name and address of the venue,
-  - the checkbox for the **mandate to submit** the notification (*OpenEOS übermittelt die Mitteilung über elektronische Aufzeichnungssysteme (§ 146a Abs. 4 AO) in unserem Auftrag an das Finanzamt. Die Verantwortung für die Angaben bleibt beim Verein.*). If you revoked the mandate earlier, the dialog does not ask again.
+  - the checkbox for the **mandate to submit** the notification (*OpenEOS übermittelt die Mitteilung über elektronische Aufzeichnungssysteme (§ 146a Abs. 4 AO) in unserem Auftrag an das Finanzamt. Die Verantwortung für die Angaben bleibt beim Verein.*). The checkbox is required as long as the mandate is not granted – if you revoked it earlier, the dialog asks again.
 
 Organizations that have bought before are only asked for what is still missing at their next purchase with the cloud TSE.
 

@@ -1,14 +1,14 @@
 ---
 sidebar_position: 17
-title: Shift Plans
+title: Shift plans
 description: Create shift plans, generate shifts, publish them, and let volunteers sign up via a public link.
 ---
 
-# Shift Plans
+# Shift plans
 
-With **Shift Plans** you organize the volunteers for your event. You create jobs (e.g. bar, grill, setup/teardown), generate shifts from them, and publish a **public volunteer link** that lets helpers sign themselves up for open slots.
+With **Shift plans** you organize the volunteers for your event. You create jobs (e.g. bar, grill, setup/teardown), generate shifts from them, and publish a **public volunteer link** that lets helpers sign themselves up for open slots.
 
-You'll find this section under **Shift Plans** in the sidebar.
+You'll find this section under **Shift plans** in the sidebar.
 
 ![Shift plans overview](/img/screens/en/shifts.png)
 
@@ -102,7 +102,7 @@ The filters at the top narrow the list. **Send to all** emails all helpers; each
 ![Managing registrations](/img/screens/en/shift-anmeldungen.png)
 
 :::tip[Share early]
-Create and publish the shift plan in good time and share the public link (e.g. via messenger or email) so that enough helpers sign up. Using [permissions](./mitglieder.md) you can give a shift supervisor access to the **Shift Plans** module only.
+Create and publish the shift plan in good time and share the public link (e.g. via messenger or email) so that enough helpers sign up. Using [permissions](./mitglieder.md) you can give a shift supervisor access to the **Shift plans** module only.
 :::
 
 Helpers who sign up here do not need an account and do not count as members of your organization. Whoever books at the till is added separately as a [server](./bedienungen.md). An [AI agent](./ki-agenten.md) can also build a shift plan for you via [API access](./api-zugaenge.md).

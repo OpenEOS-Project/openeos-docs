@@ -166,7 +166,7 @@ Bei der Registrierung fragen wir keine Steuer- oder Rechnungsdaten ab. Erst wenn
   - die **Steuernummer** – die USt-IdNr. ersetzt sie nicht. Im Länderformat (wie auf dem Steuerbescheid) wählst du das **Bundesland** dazu, beim 13-stelligen ELSTER-Format ergibt es sich selbst,
   - optional die **W-IdNr.** (`DE123456789-00001`),
   - *Findet das Fest an der Vereinsanschrift statt?* – **Ja** oder **Nein, an einem anderen Ort** mit Name und Anschrift des Festorts,
-  - das Häkchen für den **Auftrag zur Übermittlung**: *OpenEOS übermittelt die Mitteilung über elektronische Aufzeichnungssysteme (§ 146a Abs. 4 AO) in unserem Auftrag an das Finanzamt. Die Verantwortung für die Angaben bleibt beim Verein.* Hast du den Auftrag früher widerrufen, fragt der Dialog ihn nicht erneut ab.
+  - das Häkchen für den **Auftrag zur Übermittlung**: *OpenEOS übermittelt die Mitteilung über elektronische Aufzeichnungssysteme (§ 146a Abs. 4 AO) in unserem Auftrag an das Finanzamt. Die Verantwortung für die Angaben bleibt beim Verein.* Das Häkchen ist Pflicht, solange der Auftrag nicht erteilt ist – auch wenn du ihn früher widerrufen hast, fragt der Dialog ihn wieder ab.
 
 Organisationen, die schon gekauft haben, fragt der Dialog beim nächsten Kauf mit Cloud-TSE nur nach dem, was noch fehlt.
 

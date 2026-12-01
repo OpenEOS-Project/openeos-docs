@@ -39,7 +39,7 @@ If you run OpenEOS [yourself](./selbst-betreiben/intro.md), the button is called
 
 In the hosted service an organization has room for at most **10 members**. Active members **and pending invitations** count – a sent invitation takes its seat until it is accepted, withdrawn or expired. Next to **Invite Member** you see the current state, e.g. "7 of 10 seats used (incl. invitations)".
 
-When all seats are taken the button is greyed out. Remove a member or withdraw an invitation. Helpers who sign up via [Shift Plans](./schichtplaene.md) are not members and do not count. The same goes for [servers](./bedienungen.md).
+When all seats are taken the button is greyed out. Remove a member or withdraw an invitation. Helpers who sign up via [Shift plans](./schichtplaene.md) are not members and do not count. The same goes for [servers](./bedienungen.md).
 
 :::tip[Need more seats?]
 Contact support – we raise the maximum for your organization. The same applies to the number of organizations per account (see [Organization](./organisation.md#multiple-organizations)).
@@ -55,13 +55,13 @@ The following modules can be enabled individually for members:
 - **Members** – see the member list with names and e-mail addresses, invite and assign permissions
 - **Servers** – add servers, assign PINs, print PIN sheets (see [Servers](./bedienungen.md))
 - **Orders** – cancel and refund, also by PIN at the till, export orders, delete orders and edit paid or completed ones, record payments as paid in the admin area and complete orders without payment. Taking orders and payments at the till works for every member with access to the till.
-- **Shift Plans**
+- **Shift plans**
 - **Discount Vouchers**
 - **Deposit (Pfand)**
 - **Reports**
 - **Inventory**
 
-Only enabled modules appear in that member's navigation. Every member sees **Orders** and the **Dashboard**; **Cash book**, **Invoices**, **Integrations** and, in the [settings](./einstellungen.md#organization), **Access** and **Webhooks** are reserved for administrators. For example, you can give a shift supervisor access to **Shift Plans** only, without access to reports or devices.
+Only enabled modules appear in that member's navigation. Every member sees **Orders** and the **Dashboard**; **Cash book**, **Invoices**, **Integrations** and, in the [settings](./einstellungen.md#organization), **Access** and **Webhooks** are reserved for administrators. For example, you can give a shift supervisor access to **Shift plans** only, without access to reports or devices.
 
 :::tip[Principle of least privilege]
 Only grant the permissions someone actually needs. Administrator full access should be reserved for a small number of responsible individuals.

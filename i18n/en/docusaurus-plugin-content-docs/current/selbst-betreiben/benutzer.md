@@ -54,7 +54,7 @@ On both tabs you choose:
 - the **Administrator** switch — may do everything in the organization
 - without the switch, a **member** — sees only the modules you enable
   individually under **Permissions**
-  (Products, Events, Devices, Members, Servers, Shift Plans, Discount
+  (Products, Events, Devices, Members, Servers, Shift plans, Discount
   Vouchers, Deposit (Pfand), Reports, Inventory, Orders (cancel & refund))
 
 Helpers at the till do not need an account: the till runs via a

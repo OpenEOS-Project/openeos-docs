@@ -70,10 +70,14 @@ jobs:
           # and app instead of production. Production does not offer the
           # Cloud-TSE yet, so its docs show the "coming soon" note; staging
           # has it live and hides the note.
+          # KASSENMELDUNG_COMING_SOON: the automatic tax office notification
+          # via ELSTER is not live on either environment yet; set 'false'
+          # once it is.
           build-args: |
             WEBSITE_URL=${{ github.ref == 'refs/heads/dev' && 'https://staging.openeos.de' || 'https://openeos.de' }}
             APP_URL=${{ github.ref == 'refs/heads/dev' && 'https://app.staging.openeos.de' || 'https://app.openeos.de' }}
             TSE_COMING_SOON=${{ github.ref == 'refs/heads/dev' && 'false' || 'true' }}
+            KASSENMELDUNG_COMING_SOON=true
 
   deploy:
     name: Deploy to production

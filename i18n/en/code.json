@@ -333,5 +333,13 @@
   "tseComingSoon.text": {
     "message": "The cloud TSE is being rolled out and will soon be available on openeos.de. Until then you take card and online payments in “All features” in Germany (or use “Orders only”/“Cashless”) – cash comes with the cloud TSE.",
     "description": "Body of the Cloud-TSE \"coming soon\" note"
+  },
+  "kassenmeldungComingSoon.title": {
+    "message": "Coming soon",
+    "description": "Title of the automatic tax office notification \"coming soon\" note"
+  },
+  "kassenmeldungComingSoon.text": {
+    "message": "Automatic notification via ELSTER is coming soon, together with the cloud TSE. Until then, enter the details yourself in Mein ELSTER – the page “Details for the tax office notification (ELSTER)” has every value ready to copy (see below).",
+    "description": "Body of the automatic tax office notification \"coming soon\" note"
   }
 }

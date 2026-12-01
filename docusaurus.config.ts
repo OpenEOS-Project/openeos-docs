@@ -26,6 +26,16 @@ const sourceUrl = process.env.SOURCE_URL || 'https://github.com/OpenEOS-Project'
    eingefuehrt wird (src/components/TseComingSoon). Produktion baut mit
    "true", Staging mit "false"; ohne Variable erscheint nichts. */
 const tseComingSoon = process.env.TSE_COMING_SOON?.trim() === 'true';
+/* Automatische Kassenmeldung ans Finanzamt (ELSTER) "bald verfügbar": Mit
+   KASSENMELDUNG_COMING_SOON=true zeigt der Abschnitt "Mitteilung ans
+   Finanzamt" der Cloud-TSE einen Hinweis (src/components/KassenmeldungComingSoon).
+   Ohne Variable folgt der Hinweis TSE_COMING_SOON. Der Workflow setzt sie
+   derzeit fuer Produktion und Staging auf "true" — ist die Meldung live,
+   dort auf "false" stellen. */
+const kassenmeldungEnv = process.env.KASSENMELDUNG_COMING_SOON?.trim();
+const kassenmeldungComingSoon = kassenmeldungEnv
+  ? kassenmeldungEnv === 'true'
+  : tseComingSoon;
 
 const config: Config = {
   title: 'OpenEOS Dokumentation',
@@ -48,6 +58,7 @@ const config: Config = {
 
   customFields: {
     tseComingSoon,
+    kassenmeldungComingSoon,
   },
 
   /* Ein toter Link ist in einer Anleitung kein Schoenheitsfehler: Wer beim

@@ -175,7 +175,7 @@ Dass OpenEOS die Mitteilung künftig selbst elektronisch über die ELSTER-Schnit
 
   > OpenEOS übermittelt die Mitteilung über elektronische Aufzeichnungssysteme (§ 146a Abs. 4 AO) in unserem Auftrag an das Finanzamt. Die Verantwortung für die Angaben bleibt beim Verein.
 
-  OpenEOS speichert dazu, wer den Auftrag wann erteilt hat, IP-Adresse, Browser und die Fassung des Textes. Widerrufen kannst du ihn jederzeit unter **Einstellungen → Organisation → Steuerangaben**. Danach übermittelt OpenEOS nichts für deinen Verein – die Mitteilung machst du dann selbst. Nach einem Widerruf fragt der Kaufdialog den Auftrag nicht erneut ab.
+  OpenEOS speichert dazu, wer den Auftrag wann erteilt hat, IP-Adresse, Browser und die Fassung des Textes. Widerrufen kannst du ihn jederzeit unter **Einstellungen → Organisation → Steuerangaben**. Bis du ihn wieder erteilst, übermittelt OpenEOS nichts für deinen Verein – die Mitteilung machst du dann selbst. Der Auftrag ist für jeden Kauf mit Cloud-TSE Pflicht: Hast du ihn widerrufen, fragt der nächste Kauf mit Cloud-TSE ihn wieder ab.
 
 **Bestehende Organisationen** müssen nichts nachtragen: Fehlt etwas (etwa das Bundesland oder der Auftrag), fragt der Dialog es beim nächsten Kauf mit Cloud-TSE ab.
 

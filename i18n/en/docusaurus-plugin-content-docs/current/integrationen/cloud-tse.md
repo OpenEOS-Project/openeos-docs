@@ -175,7 +175,7 @@ It is **planned** that OpenEOS will submit the notification electronically itsel
 
   > OpenEOS übermittelt die Mitteilung über elektronische Aufzeichnungssysteme (§ 146a Abs. 4 AO) in unserem Auftrag an das Finanzamt. Die Verantwortung für die Angaben bleibt beim Verein.
 
-  (OpenEOS submits the notification on electronic recording systems on our behalf to the tax office. The club remains responsible for the details.) OpenEOS stores who granted the mandate and when, IP address, browser and the version of the text. You can revoke it at any time under **Settings → Organization → Tax details**. After that OpenEOS submits nothing for your club – you make the notification yourself. After a revocation the purchase dialog does not ask for the mandate again.
+  (OpenEOS submits the notification on electronic recording systems on our behalf to the tax office. The club remains responsible for the details.) OpenEOS stores who granted the mandate and when, IP address, browser and the version of the text. You can revoke it at any time under **Settings → Organization → Tax details**. Until you grant it again, OpenEOS submits nothing for your club – you make the notification yourself. The mandate is required for every purchase with Cloud-TSE: if you revoked it, your next purchase with Cloud-TSE asks for it again.
 
 **Existing organizations** do not have to add anything right away: if something is missing (such as the federal state or the mandate), the dialog asks for it at the next purchase with the cloud TSE.
 

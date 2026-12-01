@@ -79,19 +79,22 @@ Benutzerliste mit **Entsperren** öffnest du direkt über die Adresse
 
 ## Land und Betriebsart
 
-Die Organisation startet als **Alle Funktionen (Bestand)**: mit Bargeld,
-Karte und Online-Zahlung. Im Dashboard bittet OpenEOS dich, das Land deiner
-Organisation festzulegen:
+Die Organisation startet in **Alle Funktionen**: mit Karte und
+Online-Zahlung, Bargeld je nach Land. Im Dashboard bittet OpenEOS dich, das
+Land deiner Organisation festzulegen:
 
 1. Wähle im Hinweis **Land deiner Organisation** dein Land.
 2. Klicke auf **Land festlegen** und bestätige mit **Festlegen**.
 
 Das Land legst du nur einmal fest. Die Betriebsart wählst du unter
-**Einstellungen → Organisation → Betriebsart**. Als Betreiber der eigenen
-Installation verantwortest du selbst, ob deine Kasse in Deutschland Bargeld
-ohne TSE erfassen darf. Wählst du in Deutschland ohne eingerichtete Cloud-TSE
-eine Betriebsart, endet der Bestand: **Alle Funktionen** kannst du weiter
-wählen, Bargeld nimmt die Kasse dann aber erst mit Cloud-TSE an. Mehr unter [Betriebsarten](../betriebsarten.md#selbst-betreiben).
+**Einstellungen → Organisation → Betriebsart**. In Deutschland nimmt die
+Kasse Bargeld nur mit aktiver TSE an (§ 146a AO); die Cloud-TSE von OpenEOS
+gibt es auf einer eigenen Installation nicht. Ohne TSE kassierst du mit Karte
+und online oder arbeitest in **Nur Bons**. Bargeld ohne TSE kann nur der
+Betreiber mit `ALLOW_CASH_WITHOUT_TSE=true` bewusst freigeben – das verstößt
+gegen § 146a AO, die Verantwortung liegt bei Betreiber bzw. Verein. Mehr unter
+[Bargeld und TSE](./gehostet-oder-selbst.md#bargeld-und-tse) und
+[Betriebsarten](../betriebsarten.md#selbst-betreiben).
 
 ## Die erste Veranstaltung
 

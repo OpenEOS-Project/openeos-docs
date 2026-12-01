@@ -34,6 +34,10 @@ ENV APP_URL=$APP_URL
 # Cloud-TSE yet); production builds pass "true", staging "false"
 ARG TSE_COMING_SOON=false
 ENV TSE_COMING_SOON=$TSE_COMING_SOON
+# "true"/"false" shows/hides the "coming soon" note of the automatic tax
+# office notification (ELSTER); empty follows TSE_COMING_SOON
+ARG KASSENMELDUNG_COMING_SOON=
+ENV KASSENMELDUNG_COMING_SOON=$KASSENMELDUNG_COMING_SOON
 # Call the Docusaurus binary directly to avoid pnpm's dependency-status check
 RUN node ./node_modules/@docusaurus/core/bin/docusaurus.mjs build
 

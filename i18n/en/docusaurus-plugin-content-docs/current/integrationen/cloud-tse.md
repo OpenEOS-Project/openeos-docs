@@ -33,7 +33,7 @@ On a [self-hosted installation](../selbst-betreiben/intro.md) without a contract
 ## What you need
 
 - an organization in **Germany**,
-- a **paid event**: a TSE costs a fee for every month it runs. OpenEOS therefore only creates it when a paid event is coming up – at the earliest in the **calendar month the event starts** – and deactivates it again at the end of the month (see [Lifetime](#laufzeit)),
+- a **paid event**: a TSE costs a fee for every month it runs. OpenEOS therefore only creates it when a paid event is coming up – at the earliest in the **calendar month the event starts** and not while you can still [cancel its activation for free](../veranstaltungen.md#stornieren) – and deactivates it again at the end of the month (see [Lifetime](#laufzeit)),
 - **internet** at the tills. If the TSE fails, you keep selling (see [Outage](#ausfall)),
 - the German **tax number** (Steuernummer) and the **address** of your organization ([tax details](../organisation.md#steuerangaben)). They go into every cash point closing and into the [notification to the tax office](#mitteilung); the VAT ID does not replace the tax number for this. We do not ask for them when you register: if they are missing, the **payment dialog** asks for them when you buy the event (see [Details at your first purchase](../veranstaltungen.md#pflichtangaben)), otherwise the Cloud TSE page before setup.
 
@@ -59,7 +59,7 @@ You add the cloud TSE explicitly when you buy an event: in the operating mode **
   - **Why:** a new TSE costs a one-time 10 € activation with our provider, every active month 3.90 €. Bridging one or two months without an event is cheaper than a new TSE. OpenEOS bears these idle months – **you are not charged for them**.
   - **Examples** (event in November): next event in December, January or February → the TSE stays active until then. Next event only in March → the TSE is deactivated at the end of November, and OpenEOS sets up a new one for March.
   - The decision is made **again every month** on the last day of the month at 8 pm. An event booked on that day still counts if it is paid or unlocked by then.
-  - If the event is cancelled (or refunded) before the month changes, OpenEOS deactivates the TSE at the end of the month as usual – unless another paid event is coming up within the next three months.
+  - If you cancel the event the TSE is kept for, [Activation cancelled](#storno) applies: unless another paid event is coming up within the next three months, OpenEOS deactivates the TSE.
   - The **Cloud TSE** page then says, for example, *Stays active in December because “Christmas market” is already booked* or *Stays active until the event “Carnival” in February – cheaper than a new TSE.*, with the new deactivation date above it.
   - Cash point closings run as always, and OpenEOS keeps collecting the exports every night. No final export is needed because the TSE keeps running.
 - **Exception:** if a paid event is running at the deactivation time – even just its business day (6 am to 6 am), for example a party on the last day of the month or across the month change – the TSE stays until the end of the **next** month. OpenEOS bears the extra month, you are not charged for it; the page then says *Postponed because “…” runs past the end of the month*.
@@ -67,6 +67,17 @@ You add the cloud TSE explicitly when you buy an event: in the operating mode **
 :::note[Self-hosted]
 On a [self-hosted installation](../selbst-betreiben/intro.md) the operator sets the window with `TSE_KEEP_WINDOW_MONTHS`: default `3`, allowed `0` to `12`. `1` means only an event in the directly following month keeps the TSE, `0` means never (only the exception below applies).
 :::
+
+### Activation cancelled {/* #storno */}
+
+If you [cancel the activation of an event](../veranstaltungen.md#stornieren) (or support revokes it), OpenEOS checks whether another paid event still needs the TSE: another event **later in the same month** or the next one within the **next three months** (as above). If there is none, OpenEOS deactivates the TSE **right away**, not only at the end of the month:
+
+- First OpenEOS collects the final export and closes the finished business days, then it deactivates the TSE. If that does not work straight away, OpenEOS keeps retrying automatically.
+- If the TSE is still being set up when you cancel, OpenEOS deactivates it as soon as it is ready.
+- The admins get an e-mail (*Cloud TSE deactivated after cancellation*). The cancel dialog already tells you beforehand that the TSE will be switched off.
+- The integration stays switched on. For your next paid event, OpenEOS sets up a new TSE automatically.
+
+Your refund does not depend on the TSE: even if the deactivation gets stuck once, the cancellation stays valid. A goodwill refund that keeps the activation does not change anything about the TSE.
 
 ## 1. Activate the integration yourself
 
@@ -84,7 +95,7 @@ The **Cloud TSE** page shows which requirements are met: organization in Germany
 ![Cloud TSE setup](/img/screens/en/integrations-tse-setup.png)
 
 - **Automatic:** in good time before [sales start](../veranstaltungen.md#verkaufsstart) – about 12 hours ahead, never before the month of the event – OpenEOS sets up the TSE by itself. You don't need to do anything else.
-- **Yourself:** if you want to test beforehand, click **Set up now** in the month of the event. This usually takes only a few seconds; the page updates by itself.
+- **Yourself:** if you want to test beforehand, click **Set up now**. This works in the month of the event, at the earliest **7 days before it starts**, so only once you can no longer cancel the activation for free. Until then the button is disabled, and the page shows the date and time from which it works. That way there are no TSE costs for an event you cancel for free. If you bought the event within the last 7 days or support waived it, it works right away. Setup usually takes only a few seconds; the page updates by itself.
 
 Once the TSE is active, **Cashless** automatically becomes **All features**: your tills accept cash from now on. The change appears in the operating mode history.
 
@@ -274,7 +285,7 @@ The manufacturer of the Cloud-TSE defines in an environmental protection concept
 
 ## Deactivation {/* #deaktivieren */}
 
-At the end of the month OpenEOS deactivates the TSE by itself (see [Lifetime](#laufzeit)) – you do not need to do anything for that. There is no pause for a TSE. Under **Danger zone → Deactivate TSE** you take it out of service **permanently**, for example when your club no longer uses OpenEOS with cash:
+At the end of the month OpenEOS deactivates the TSE by itself (see [Lifetime](#laufzeit)), and after a cancelled activation even earlier (see [Activation cancelled](#storno)). You do not need to do anything for that. There is no pause for a TSE. Under **Danger zone → Deactivate TSE** you take it out of service **permanently**, for example when your club no longer uses OpenEOS with cash:
 
 - The TSE can never sign again.
 - The remaining data is exported and archived automatically (final export).

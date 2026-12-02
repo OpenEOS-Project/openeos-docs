@@ -227,6 +227,7 @@ After cancelling:
 - The event is no longer activated and continues in **test mode** (up to 25 orders). Your setup stays.
 - You can activate it again later; the price is then recalculated.
 - If it was your first paid event, the **starter bonus** applies again.
+- If a [Cloud TSE](./integrationen/cloud-tse.md#storno) is already running and no other paid event needs it, OpenEOS switches it off. The cancel dialog points this out.
 
 :::note[How the deadline is calculated]
 What counts is the start of the event in your organization's time zone: the same time of day, seven calendar days earlier. If you postpone the event after paying, the deadline stays tied to the original start. If the deadline has passed or there are already orders, please contact support.

@@ -227,6 +227,7 @@ Nach dem Stornieren:
 - Die Veranstaltung ist nicht mehr freigeschaltet und läuft im **Testmodus** weiter (bis zu 25 Bestellungen). Deine Einrichtung bleibt.
 - Du kannst sie später erneut freischalten; der Preis wird dann neu berechnet.
 - War es deine erste bezahlte Veranstaltung, steht dir der **Starterbonus** wieder zu.
+- Läuft schon eine [Cloud-TSE](./integrationen/cloud-tse.md#storno) und braucht keine andere bezahlte Veranstaltung sie, meldet OpenEOS sie ab. Der Storno-Dialog weist darauf hin.
 
 :::note[Wie die Frist gerechnet wird]
 Maßgeblich ist der Beginn der Veranstaltung in der Zeitzone deiner Organisation: dieselbe Uhrzeit, sieben Kalendertage vorher. Verschiebst du die Veranstaltung nach dem Bezahlen nach hinten, bleibt es bei der Frist zum ursprünglichen Beginn. Ist die Frist abgelaufen oder gibt es schon Bestellungen, wende dich bitte an den Support.

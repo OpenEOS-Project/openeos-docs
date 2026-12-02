@@ -33,7 +33,7 @@ Auf einer [eigenen Installation](../selbst-betreiben/intro.md) ohne Vertrag mit 
 ## Was du brauchst
 
 - eine Organisation in **Deutschland**,
-- eine **bezahlte Veranstaltung**: Eine TSE kostet für jeden Monat, in dem sie läuft. OpenEOS legt sie deshalb erst an, wenn eine bezahlte Veranstaltung ansteht – frühestens im **Kalendermonat ihres Beginns** – und meldet sie zum Monatsende wieder ab (siehe [Laufzeit](#laufzeit)),
+- eine **bezahlte Veranstaltung**: Eine TSE kostet für jeden Monat, in dem sie läuft. OpenEOS legt sie deshalb erst an, wenn eine bezahlte Veranstaltung ansteht – frühestens im **Kalendermonat ihres Beginns** und nicht, solange du ihre Freischaltung noch [kostenlos stornieren](../veranstaltungen.md#stornieren) kannst – und meldet sie zum Monatsende wieder ab (siehe [Laufzeit](#laufzeit)),
 - **Internet** an den Kassen. Fällt die TSE einmal aus, kassierst du trotzdem weiter (siehe [Ausfall](#ausfall)),
 - die **Steuernummer** und die **Anschrift** deiner Organisation ([Steuerangaben](../organisation.md#steuerangaben)). Sie gehören in jeden Kassenabschluss und in die [Mitteilung ans Finanzamt](#mitteilung). Die USt-IdNr. ersetzt die Steuernummer dafür nicht. Bei der Registrierung fragen wir sie nicht ab: Fehlen sie, fragt der **Bezahldialog** sie beim Kauf der Veranstaltung ab (siehe [Angaben beim ersten Kauf](../veranstaltungen.md#pflichtangaben)), sonst die Seite Cloud-TSE vor dem Einrichten.
 
@@ -59,7 +59,7 @@ Die Cloud-TSE nimmst du beim Kauf einer Veranstaltung ausdrücklich dazu: In der
   - **Warum:** Eine neue TSE kostet bei unserem Anbieter einmalig 10 € Aktivierung, jeder aktive Monat 3,90 €. Ein oder zwei Monate ohne Veranstaltung zu überbrücken ist damit günstiger als eine neue TSE. Diese Leermonate trägt OpenEOS – **dir wird dafür nichts berechnet**.
   - **Beispiele** (Fest im November): nächste Veranstaltung im Dezember, Januar oder Februar → die TSE bleibt bis dahin aktiv. Nächste Veranstaltung erst im März → die TSE wird Ende November abgemeldet, für März richtet OpenEOS eine neue ein.
   - Entschieden wird **jeden Monat neu** am Monatsletzten um 20:00 Uhr. Buchst du die Veranstaltung erst an diesem Tag, zählt sie noch, wenn sie bis dahin bezahlt bzw. freigeschaltet ist.
-  - Stornierst du die Veranstaltung (oder wird sie erstattet), bevor der Monat wechselt, meldet OpenEOS die TSE wie gewohnt zum Monatsende ab – außer es steht noch eine andere bezahlte Veranstaltung in den nächsten drei Monaten an.
+  - Stornierst du die Veranstaltung, wegen der die TSE bleibt, gilt [Freischaltung storniert](#storno): Steht keine andere bezahlte Veranstaltung in den nächsten drei Monaten an, meldet OpenEOS die TSE ab.
   - Auf der Seite **Cloud-TSE** steht dann zum Beispiel *Bleibt im Dezember aktiv, weil „Weihnachtsmarkt“ schon gebucht ist* oder *Bleibt bis zum Fest „Fasching“ im Februar aktiv – günstiger als eine neue TSE.* und darüber der neue Termin der Abmeldung.
   - Kassenabschlüsse laufen wie immer, die Exporte holt OpenEOS weiter jede Nacht ab. Ein Abschlussexport ist nicht nötig, weil die TSE weiterläuft.
 - **Ausnahme:** Läuft zum Abmeldetermin gerade eine bezahlte Veranstaltung – auch nur ihr Geschäftstag (6 bis 6 Uhr), etwa ein Fest am Monatsletzten oder über den Monatswechsel –, bleibt die TSE bis zum Ende des **nächsten** Monats. Den zusätzlichen Monat trägt OpenEOS, dir wird dafür nichts berechnet; auf der Seite steht dann *Verschoben, weil „…“ über das Monatsende läuft*.
@@ -67,6 +67,17 @@ Die Cloud-TSE nimmst du beim Kauf einer Veranstaltung ausdrücklich dazu: In der
 :::note[Eigene Installation]
 Auf einer [eigenen Installation](../selbst-betreiben/intro.md) legt der Betreiber das Fenster mit `TSE_KEEP_WINDOW_MONTHS` fest: Standard `3`, erlaubt `0` bis `12`. `1` heißt: nur eine Veranstaltung im direkt folgenden Monat hält die TSE, `0`: nie (nur die Ausnahme unten gilt).
 :::
+
+### Freischaltung storniert {/* #storno */}
+
+Stornierst du die [Freischaltung einer Veranstaltung](../veranstaltungen.md#stornieren) (oder hebt der Support sie auf), schaut OpenEOS, ob eine andere bezahlte Veranstaltung die TSE noch braucht: eine weitere Veranstaltung **später im selben Monat** oder die nächste in den **nächsten drei Monaten** (wie oben). Gibt es keine, meldet OpenEOS die TSE **sofort** ab, nicht erst zum Monatsende:
+
+- Zuerst holt OpenEOS den Abschlussexport ab und schließt die abgelaufenen Geschäftstage ab, dann meldet es die TSE ab. Klappt das nicht gleich, versucht OpenEOS es automatisch weiter.
+- Wird die TSE beim Stornieren gerade erst eingerichtet, meldet OpenEOS sie ab, sobald sie fertig ist.
+- Die Admins bekommen eine E-Mail (*Cloud-TSE nach Stornierung abgemeldet*). Der Storno-Dialog sagt dir schon vorher, dass die TSE abgemeldet wird.
+- Die Integration bleibt eingeschaltet. Für deine nächste bezahlte Veranstaltung richtet OpenEOS automatisch eine neue TSE ein.
+
+Deine Erstattung hängt nicht an der TSE: Selbst wenn das Abmelden einmal hakt, bleibt der Storno gültig. Eine Kulanzerstattung, bei der die Freischaltung bestehen bleibt, ändert an der TSE nichts.
 
 ## 1. Integration selbst aktivieren
 
@@ -84,7 +95,7 @@ Auf der Seite **Cloud-TSE** siehst du, welche Voraussetzungen erfüllt sind: Org
 ![Einrichtung der Cloud-TSE](/img/screens/de/integrations-tse-setup.png)
 
 - **Automatisch:** Rechtzeitig vor dem [Verkaufsstart](../veranstaltungen.md#verkaufsstart) – etwa 12 Stunden vorher, nie vor dem Monat der Veranstaltung – richtet OpenEOS die TSE selbst ein. Du musst nichts weiter tun.
-- **Selbst:** Willst du vorher testen, klickst du im Monat der Veranstaltung auf **Jetzt einrichten**. Das dauert meist nur wenige Sekunden; die Seite aktualisiert sich von selbst.
+- **Selbst:** Willst du vorher testen, klickst du auf **Jetzt einrichten**. Das geht im Monat der Veranstaltung, frühestens **7 Tage vor Beginn**, also erst, wenn du die Freischaltung nicht mehr kostenlos stornieren kannst. Bis dahin ist der Knopf gesperrt, und die Seite zeigt Datum und Uhrzeit, ab wann es geht. So entstehen keine TSE-Kosten für eine Veranstaltung, die du kostenlos stornierst. Hast du die Veranstaltung erst in den letzten 7 Tagen gekauft oder hat der Support sie erlassen, geht es sofort. Das Einrichten dauert meist nur wenige Sekunden; die Seite aktualisiert sich von selbst.
 
 Ist die TSE aktiv, wird aus **Bargeldlos** automatisch **Alle Funktionen**: Deine Kassen nehmen ab sofort Bargeld an. Der Wechsel steht im Verlauf der Betriebsart.
 
@@ -274,7 +285,7 @@ Der Hersteller der Cloud-TSE legt in einem Umgebungsschutzkonzept fest, unter we
 
 ## Deaktivieren {/* #deaktivieren */}
 
-Zum Monatsende meldet OpenEOS die TSE selbst ab (siehe [Laufzeit](#laufzeit)) – dafür musst du nichts tun. Eine Pause gibt es bei der TSE nicht. Unter **Gefahrenzone → TSE deaktivieren** nimmst du sie **endgültig** außer Betrieb, zum Beispiel wenn dein Verein OpenEOS nicht mehr mit Bargeld nutzt:
+Zum Monatsende meldet OpenEOS die TSE selbst ab (siehe [Laufzeit](#laufzeit)), nach dem Storno einer Freischaltung auch schon früher (siehe [Freischaltung storniert](#storno)). Dafür musst du nichts tun. Eine Pause gibt es bei der TSE nicht. Unter **Gefahrenzone → TSE deaktivieren** nimmst du sie **endgültig** außer Betrieb, zum Beispiel wenn dein Verein OpenEOS nicht mehr mit Bargeld nutzt:
 
 - Die TSE kann danach nie wieder signieren.
 - Die restlichen Daten werden automatisch exportiert und archiviert (Abschlussexport).

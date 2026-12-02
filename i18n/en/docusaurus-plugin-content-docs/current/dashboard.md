@@ -14,6 +14,8 @@ The **Dashboard** is your home page after logging in. It gives you a quick overv
 
 While your setup is not finished yet, the **First steps** card at the top lists the steps **Create the event**, **Enable selling**, **Create categories**, **Create products** and **Pair a till**. **Go** takes you to the matching page, and completed steps are ticked off. **Hide** closes the card.
 
+In the first step you can pick **Try it with sample data** instead of **Create your own event**. This creates a [demo event](./veranstaltungen.md#demo) that does not count as your own event. While the demo is running, the dashboard shows its test orders and, below, the guide **How to try it**.
+
 Below it, notices can appear:
 
 - **Country and operating mode** – admins see here when the organization's country is missing or the [operating mode](./betriebsarten.md#bestand) still has to be chosen.

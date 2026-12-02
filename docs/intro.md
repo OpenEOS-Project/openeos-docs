@@ -42,4 +42,6 @@ Was du nur gelegentlich brauchst — Pfand, Wertmarken, Rabatt-Bons, Mitglieder,
 
 :::tip[Wenn du es eilig hast]
 Für ein erstes Gefühl genügen die Kapitel 1 bis 3 und eine Testbestellung. Die Veranstaltung bleibt dabei im Testmodus und kostet nichts.
+
+Noch schneller geht es mit **Mit Beispieldaten ausprobieren**: Nach der Registrierung legt OpenEOS mit einem Klick eine fertige [Demo-Veranstaltung](./veranstaltungen.md#demo) mit Karte, Tischen, Bedienungen und Testbestellungen an – kostenlos und ohne echtes Geld.
 :::

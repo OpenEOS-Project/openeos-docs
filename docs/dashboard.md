@@ -14,6 +14,8 @@ Das **Dashboard** ist deine Startseite nach der Anmeldung. Es gibt dir einen sch
 
 Solange deine Einrichtung noch nicht fertig ist, steht oben die Karte **Erste Schritte** mit den Schritten **Veranstaltung anlegen**, **Verkauf freigeben**, **Kategorien anlegen**, **Produkte anlegen** und **Kasse freigeben**. **Los** führt jeweils zur passenden Seite, erledigte Schritte sind abgehakt. Mit **Ausblenden** schließt du die Karte.
 
+Beim ersten Schritt kannst du statt **Eigene Veranstaltung anlegen** auch **Mit Beispieldaten ausprobieren** wählen: Dann entsteht eine [Demo-Veranstaltung](./veranstaltungen.md#demo), die nicht als eigene Veranstaltung zählt. Läuft die Demo, zeigt das Dashboard ihre Testbestellungen und darunter die Anleitung **So probierst du es aus**.
+
 Darunter können Hinweise erscheinen:
 
 - **Land und Betriebsart** – Admins sehen hier, wenn das Land der Organisation fehlt oder die [Betriebsart](./betriebsarten.md#bestand) noch gewählt werden muss.

@@ -14,6 +14,39 @@ You can find this section via **Events** in the sidebar.
 
 ![Events overview](/img/screens/en/events.png)
 
+## Try it with sample data {/* #demo */}
+
+Want to get to know OpenEOS before you set up your own festival? **Try it with sample data** (in the [First steps](./dashboard.md#erste-schritte) card or the empty events list) or **Create demo event** (at the top of the list) creates the demo event **"Summer Fair Sample Club"** with one click. If your organization uses German, it is called „Sommerfest Musterverein“.
+
+It contains everything you need to try things out:
+
+- a menu with drinks, beer & wine, food, sweets and coffee & cake, with options (size, sauce, extras) and a cup deposit on drinks
+- a **Kitchen** station that receives all food
+- a "Festival tent" table plan with ten tables
+- two servers with PINs. You see the PINs right after creating the demo.
+- a draft helper plan with shifts for set-up, bar, grill and till
+- about 30 test orders from the last few hours, so the dashboard and reports show something. A few dishes are still open in the kitchen.
+
+Next to the events list, the guide **How to try it** appears:
+
+1. Open the till on this device and pair it.
+2. Sign in with a PIN and take payment with **Cash (test)** or **Card (test)**.
+3. Pair a second device as a kitchen display.
+4. Look at the ordering page on your phone via the QR code.
+5. Have a look at tables, the helper plan and statistics.
+
+The demo is marked **Demo** everywhere: in the list, in the sidebar and on the till.
+
+**Free and safe:** The demo always runs in [test mode](#test-first-pay-later) and cannot be unlocked or activated. No real money changes hands and no TSE is needed. None of it ends up in revenue, the cash book, DSFinV-K, the notice to the tax office or your billing. Reports across **all events** leave its orders out. If you pick the demo (or it is currently running), you see them.
+
+**Your real events stay untouched:** If another event is running on the tills, the demo stays paused until you start it with **Start demo** in the guide. While an event is selling for real, the demo cannot be started. There is at most **one** demo per organization.
+
+**Cleaning up:**
+
+- **Delete demo** removes the event for good, with all test orders, servers, tables and the helper plan.
+- OpenEOS deletes the demo automatically after **30 days**.
+- If you like the menu, use **Use as template**. It creates your own event and takes over the demo's menu (see [Menu from another event](#uebernehmen)).
+
 ## Creating an event
 
 1. Click **Create Event**.

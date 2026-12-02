@@ -42,4 +42,6 @@ What you need only occasionally — deposits, tokens, discount vouchers, members
 
 :::tip[If you are in a hurry]
 Chapters 1 to 3 and one test order are enough to get a feel for it. The event stays in test mode and costs nothing.
+
+Even quicker: **Try it with sample data**. After signing up, OpenEOS creates a ready-made [demo event](./veranstaltungen.md#demo) with a menu, tables, servers and test orders in one click – free and without real money.
 :::

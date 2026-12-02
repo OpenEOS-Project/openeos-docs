@@ -14,6 +14,39 @@ Du findest den Bereich über **Veranstaltungen** in der Seitenleiste.
 
 ![Veranstaltungsübersicht](/img/screens/de/events.png)
 
+## Mit Beispieldaten ausprobieren {/* #demo */}
+
+Du willst OpenEOS erst einmal kennenlernen, bevor du dein eigenes Fest einrichtest? Mit **Mit Beispieldaten ausprobieren** (in der Karte [Erste Schritte](./dashboard.md#erste-schritte), in der leeren Veranstaltungsliste) oder **Demo-Veranstaltung anlegen** (oben in der Liste) legt OpenEOS mit einem Klick die Demo-Veranstaltung **„Sommerfest Musterverein“** an. Ist deine Organisation auf Englisch eingestellt, heißt sie „Summer Fair Sample Club“.
+
+Darin steckt alles, was du zum Ausprobieren brauchst:
+
+- eine Karte mit Getränken, Bier & Wein, Speisen, Süßem sowie Kaffee & Kuchen, mit Optionen (Größe, Soße, Extras) und Becherpfand auf Getränken
+- eine Station **Küche**, an die alle Speisen gehen
+- ein Tischplan „Festzelt“ mit zehn Tischen
+- zwei Bedienungen mit PIN, die PINs siehst du direkt nach dem Anlegen
+- ein Helferplan als Entwurf mit Schichten für Aufbau, Theke, Grill und Kasse
+- rund 30 Testbestellungen aus den letzten Stunden, damit Dashboard und Auswertung etwas zeigen. Ein paar Speisen sind noch in der Küche offen.
+
+Neben der Veranstaltungsliste erscheint die Anleitung **So probierst du es aus**:
+
+1. Kasse auf diesem Gerät öffnen und koppeln.
+2. Mit einer PIN anmelden und mit **Bar (Test)** oder **Karte (Test)** kassieren.
+3. Ein zweites Gerät als Küchenanzeige koppeln.
+4. Die Bestellseite per QR-Code auf dem Handy ansehen.
+5. Tische, Helferplan und Statistik anschauen.
+
+Die Demo ist überall mit **Demo** gekennzeichnet: in der Liste, in der Seitenleiste und an der Kasse.
+
+**Kostenlos und sicher:** Die Demo läuft immer im [Testmodus](#erst-testen-dann-bezahlen) und lässt sich weder freischalten noch aktivieren. Es fließt kein echtes Geld, sie braucht keine TSE und nichts davon landet in Umsatz, Kassenbuch, DSFinV-K, der Mitteilung ans Finanzamt oder deiner Abrechnung. In Auswertungen über **alle Veranstaltungen** fehlen ihre Bestellungen. Wählst du die Demo aus (oder läuft sie gerade), siehst du sie.
+
+**Deine echten Feste bleiben unberührt:** Läuft gerade eine andere Veranstaltung an den Kassen, bleibt die Demo pausiert, bis du sie in der Anleitung mit **Demo starten** startest. Während eine Veranstaltung echt verkauft, lässt sich die Demo nicht starten. Es gibt höchstens **eine** Demo je Organisation.
+
+**Aufräumen:**
+
+- **Demo löschen** entfernt die Veranstaltung endgültig, mit allen Testbestellungen, Bedienungen, Tischen und dem Helferplan.
+- Nach **30 Tagen** löscht OpenEOS die Demo automatisch.
+- Gefällt dir die Karte, nutze **Als Vorlage nutzen**: Damit legst du deine eigene Veranstaltung an und übernimmst die Karte der Demo (siehe [Karte aus einer anderen Veranstaltung](#uebernehmen)).
+
 ## Veranstaltung erstellen
 
 1. Klicke auf **Veranstaltung erstellen**.

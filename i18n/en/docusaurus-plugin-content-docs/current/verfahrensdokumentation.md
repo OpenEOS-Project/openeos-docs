@@ -44,7 +44,7 @@ It serves as proof of proper cash management (§§ 145–147 AO, § 146a AO, Kas
 | Version | [version] |
 | Organization in OpenEOS | [name of the organization] |
 | Till ID (serial number of the till, DSFinV-K `KASSE_SERIENNR`) | `OEOS-[…]` – equal to the TSE client ID; shown on the Cloud TSE page and on every receipt |
-| TSE | Swissbit Cloud TSE 2, serial number [TSE serial number], in operation since [date] |
+| TSE | [TSE manufacturer and model as per the BSI certificate], serial number [TSE serial number], in operation since [date] |
 | Place of business | [club seat or fixed festival grounds] |
 | Notification to the tax office (§ 146a Abs. 4 AO) | submitted on [date] via [Mein ELSTER / authorized representative] |
 | Devices (terminals) | see table |

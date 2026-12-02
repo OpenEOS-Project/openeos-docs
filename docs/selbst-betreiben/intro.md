@@ -64,8 +64,9 @@ SumUp-Konto und E-Mail mit deinem Mailserver (SMTP).
 
 **Nur mit eigenem Vertrag bzw. eigener Registrierung:** Die Cloud-TSE von
 OpenEOS geben wir nicht an eigene Installationen weiter; technisch kann die
-API mit einem eigenen Swissbit-Vertrag arbeiten (`TSE_PROVIDER=swissbit`,
-siehe README der API, Abschnitt „Cloud-TSE“; Laufzeit mit
+API mit einem eigenen Vertrag mit dem Anbieter der Cloud-TSE arbeiten
+(Konfiguration siehe README der API, Abschnitt „Cloud-TSE“,
+`TSE_PROVIDER=swissbit`; Laufzeit mit
 `TSE_KEEP_WINDOW_MONTHS`, siehe
 [Cloud-TSE: Laufzeit](../integrationen/cloud-tse.md#laufzeit)). Die
 automatische Kassenmeldung ans Finanzamt braucht eine eigene Registrierung

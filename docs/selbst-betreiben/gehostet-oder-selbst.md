@@ -16,7 +16,7 @@ E-Mail laufen dort mit deinen eigenen Zugangsdaten.
 |---|---|---|
 | **Kasse, Bestellungen, Küche, Shop, Displays, Auswertungen, Webhooks, API** | ✓ | ✓ |
 | **Kosten** | je Veranstaltung | kostenlos (eigener Server) |
-| **Cloud-TSE (Swissbit)** | ✓ über den Vertrag von OpenEOS | – nicht enthalten, siehe [unten](#cloud-tse) |
+| **Zertifizierte Cloud-TSE** | ✓ über den Vertrag von OpenEOS | – nicht enthalten, siehe [unten](#cloud-tse) |
 | **Bargeld in Deutschland** | mit aktiver Cloud-TSE | nur mit TSE – siehe [Bargeld und TSE](#bargeld-und-tse) |
 | **Kassenmeldung ans Finanzamt (ELSTER)** | automatisch mit deinem Auftrag | von Hand in Mein ELSTER – oder mit eigener Hersteller-ID, siehe [unten](#kassenmeldung) |
 | **Assistent (KI)** | ✓ eingerichtet | mit eigenem Schlüssel für einen KI-Anbieter ([Assistent einrichten](./assistent.md)) |
@@ -28,14 +28,15 @@ E-Mail laufen dort mit deinen eigenen Zugangsdaten.
 
 ## Cloud-TSE {/* #cloud-tse */}
 
-Die Cloud-TSE von Swissbit gibt es nur in der gehosteten Version: OpenEOS
-bezieht sie über einen eigenen Vertrag mit Swissbit und gibt sie **nicht** an
+Die zertifizierte Cloud-TSE gibt es nur in der gehosteten Version: OpenEOS
+bezieht sie über einen eigenen Vertrag mit dem Anbieter der Cloud-TSE und gibt sie **nicht** an
 eigene Installationen weiter. Auf einer eigenen Installation steht die
 Integration deshalb als **Nicht verfügbar** im Katalog.
 
-Technisch kann die API auch mit einem eigenen Swissbit-Vertrag arbeiten
-(`TSE_PROVIDER=swissbit`, siehe README der API, Abschnitt „Cloud-TSE“). Den
-Vertrag schließt du dann selbst mit Swissbit ab; wir vermitteln ihn nicht.
+Technisch kann die API auch mit einem eigenen Vertrag mit dem Anbieter der
+Cloud-TSE arbeiten (Konfiguration siehe README der API, Abschnitt „Cloud-TSE“,
+`TSE_PROVIDER=swissbit`). Den Vertrag schließt du dann selbst mit dem Anbieter
+ab; wir vermitteln ihn nicht.
 
 ## Kassenmeldung ans Finanzamt {/* #kassenmeldung */}
 

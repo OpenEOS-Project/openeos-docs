@@ -63,8 +63,8 @@ and email with your mail server (SMTP).
 
 **Only with your own contract or registration:** we do not pass the OpenEOS
 cloud TSE on to self-hosted installations; technically the API can work with
-your own Swissbit contract (`TSE_PROVIDER=swissbit`, see the API README,
-section "Cloud-TSE"; duration via `TSE_KEEP_WINDOW_MONTHS`, see
+your own contract with the cloud TSE provider (configuration see the API
+README, section "Cloud-TSE", `TSE_PROVIDER=swissbit`; duration via `TSE_KEEP_WINDOW_MONTHS`, see
 [Cloud TSE: duration](../integrationen/cloud-tse.md#laufzeit)). The automatic
 till notification to the tax office needs your own registration as a software
 manufacturer with ELSTER (see

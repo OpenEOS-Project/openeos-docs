@@ -12,7 +12,7 @@ import KassenmeldungComingSoon from '@site/src/components/KassenmeldungComingSoo
 
 In Germany, a till that accepts cash needs a certified **technical security device (TSE)** under the Cash Register Security Regulation (KassenSichV). The TSE signs every till transaction so that the records cannot be changed unnoticed later.
 
-OpenEOS connects the **Swissbit Cloud TSE 2** for this. You don't need any hardware: your organization gets **one** TSE, and all devices (tablets, phones) are input terminals of **one** shared till. With an active TSE you can choose the [operating mode](../betriebsarten.md) **All features** with cash.
+OpenEOS connects a **BSI-certified cloud TSE** for this. You don't need any hardware: your organization gets **one** TSE, and all devices (tablets, phones) are input terminals of **one** shared till. With an active TSE you can choose the [operating mode](../betriebsarten.md) **All features** with cash.
 
 :::info[Germany only]
 The cloud TSE is only available for organizations in Germany. In other countries the integration shows **Germany only** in the catalog. What applies there is described under [Austria, Switzerland and other countries](../betriebsarten.md#andere-laender).
@@ -270,7 +270,7 @@ The TSE obligation also applies to small businesses and tax-privileged clubs as 
 
 ## Conditions of use {/* #einsatzbedingungen */}
 
-The manufacturer of the Cloud-TSE (Swissbit) defines in an environmental protection concept the conditions under which the TSE may be used. You find the **conditions of use of the Cloud-TSE** under [Legal](../einstellungen.md#rechtliches) once the Cloud-TSE is available; until Swissbit provides them, a note is shown there. Follow them when taking payments with the Cloud-TSE.
+The manufacturer of the Cloud-TSE defines in an environmental protection concept the conditions under which the TSE may be used. You find the **conditions of use of the Cloud-TSE** under [Legal](../einstellungen.md#rechtliches) once the Cloud-TSE is available; until the manufacturer provides them, a note is shown there. Follow them when taking payments with the Cloud-TSE.
 
 ## Deactivation {/* #deaktivieren */}
 

@@ -12,7 +12,7 @@ import KassenmeldungComingSoon from '@site/src/components/KassenmeldungComingSoo
 
 Eine Kasse, mit der du Bargeld annimmst, braucht in Deutschland eine zertifizierte **technische Sicherheitseinrichtung (TSE)** nach der Kassensicherungsverordnung (KassenSichV). Die TSE signiert jeden Kassenvorgang, damit sich die Aufzeichnungen später nicht unbemerkt ändern lassen.
 
-OpenEOS bindet dafür die **Swissbit Cloud-TSE 2** an. Du brauchst keine Hardware: Deine Organisation bekommt **eine** TSE, und alle Geräte (Tablets, Handys) sind Eingabegeräte **einer** gemeinsamen Kasse. Mit aktiver TSE kannst du die [Betriebsart](../betriebsarten.md) **Alle Funktionen** mit Bargeld wählen.
+OpenEOS bindet dafür eine **nach BSI zertifizierte Cloud-TSE** an. Du brauchst keine Hardware: Deine Organisation bekommt **eine** TSE, und alle Geräte (Tablets, Handys) sind Eingabegeräte **einer** gemeinsamen Kasse. Mit aktiver TSE kannst du die [Betriebsart](../betriebsarten.md) **Alle Funktionen** mit Bargeld wählen.
 
 :::info[Nur Deutschland]
 Die Cloud-TSE gibt es nur für Organisationen in Deutschland. In anderen Ländern steht die Integration als **Nur für Deutschland** im Katalog. Was dort gilt, steht unter [Österreich, Schweiz und andere Länder](../betriebsarten.md#andere-laender).
@@ -270,7 +270,7 @@ Die TSE-Pflicht gilt auch für Kleinunternehmer und steuerbegünstigte Vereine, 
 
 ## Einsatzbedingungen {/* #einsatzbedingungen */}
 
-Der Hersteller der Cloud-TSE (Swissbit) legt in einem Umgebungsschutzkonzept fest, unter welchen Bedingungen die TSE eingesetzt werden darf. Du findest die **Einsatzbedingungen der Cloud-TSE** unter [Rechtliches](../einstellungen.md#rechtliches), sobald die Cloud-TSE verfügbar ist; bis Swissbit sie bereitstellt, steht dort ein Hinweis. Halte sie beim Kassieren mit der Cloud-TSE ein.
+Der Hersteller der Cloud-TSE legt in einem Umgebungsschutzkonzept fest, unter welchen Bedingungen die TSE eingesetzt werden darf. Du findest die **Einsatzbedingungen der Cloud-TSE** unter [Rechtliches](../einstellungen.md#rechtliches), sobald die Cloud-TSE verfügbar ist; bis der Hersteller sie bereitstellt, steht dort ein Hinweis. Halte sie beim Kassieren mit der Cloud-TSE ein.
 
 ## Deaktivieren {/* #deaktivieren */}
 

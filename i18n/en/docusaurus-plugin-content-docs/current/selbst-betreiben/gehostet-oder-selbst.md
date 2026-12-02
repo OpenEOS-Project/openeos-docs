@@ -16,7 +16,7 @@ assistant, SumUp and email work there with your own credentials.
 |---|---|---|
 | **Till, orders, kitchen, shop, displays, reports, webhooks, API** | ✓ | ✓ |
 | **Cost** | per event | free (your own server) |
-| **Cloud TSE (Swissbit)** | ✓ via the OpenEOS contract | – not included, see [below](#cloud-tse) |
+| **Certified cloud TSE** | ✓ via the OpenEOS contract | – not included, see [below](#cloud-tse) |
 | **Cash in Germany** | with an active cloud TSE | only with a TSE – see [Cash and TSE](#bargeld-und-tse) |
 | **Till notification to the tax office (ELSTER)** | automatic with your mandate | manually in Mein ELSTER – or with your own manufacturer ID, see [below](#kassenmeldung) |
 | **Assistant (AI)** | ✓ set up | with your own key for an AI provider ([Setting up the assistant](./assistent.md)) |
@@ -28,14 +28,15 @@ assistant, SumUp and email work there with your own credentials.
 
 ## Cloud TSE {/* #cloud-tse */}
 
-The Swissbit cloud TSE is only available in the hosted version: OpenEOS
-obtains it through its own contract with Swissbit and does **not** pass it on
+The certified cloud TSE is only available in the hosted version: OpenEOS
+obtains it through its own contract with the cloud TSE provider and does **not** pass it on
 to self-hosted installations. On your own installation the integration is
 therefore listed as **Not available** in the catalog.
 
-Technically the API can also work with your own Swissbit contract
-(`TSE_PROVIDER=swissbit`, see the API README, section "Cloud-TSE"). You then
-conclude that contract with Swissbit yourself; we do not broker it.
+Technically the API can also work with your own contract with the cloud TSE
+provider (configuration see the API README, section "Cloud-TSE",
+`TSE_PROVIDER=swissbit`). You then conclude that contract with the provider
+yourself; we do not broker it.
 
 ## Till notification to the tax office {/* #kassenmeldung */}
 

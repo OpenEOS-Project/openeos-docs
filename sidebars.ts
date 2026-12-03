@@ -69,6 +69,7 @@ const sidebars: SidebarsConfig = {
         'selbst-betreiben/ersteinrichtung',
         'selbst-betreiben/benutzer',
         'selbst-betreiben/drucker',
+        'selbst-betreiben/dauerbetrieb',
         'selbst-betreiben/betrieb',
         'selbst-betreiben/assistent',
       ],

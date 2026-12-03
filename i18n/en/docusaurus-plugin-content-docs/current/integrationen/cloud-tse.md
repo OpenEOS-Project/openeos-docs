@@ -65,7 +65,7 @@ You add the cloud TSE explicitly when you buy an event: in the operating mode **
 - **Exception:** if a paid event is running at the deactivation time – even just its business day (6 am to 6 am), for example a party on the last day of the month or across the month change – the TSE stays until the end of the **next** month. OpenEOS bears the extra month, you are not charged for it; the page then says *Postponed because “…” runs past the end of the month*.
 
 :::note[Self-hosted]
-On a [self-hosted installation](../selbst-betreiben/intro.md) the operator sets the window with `TSE_KEEP_WINDOW_MONTHS`: default `3`, allowed `0` to `12`. `1` means only an event in the directly following month keeps the TSE, `0` means never (only the exception below applies).
+On a [self-hosted installation](../selbst-betreiben/intro.md) the operator sets the window with `TSE_KEEP_WINDOW_MONTHS`: default `3`, allowed `0` to `12`. `1` means only an event in the directly following month keeps the TSE, `0` means never (only the exception below applies). With `TSE_LIFECYCLE=persistent` the TSE stays active without the monthly cycle – recommended for [permanent operation](../selbst-betreiben/dauerbetrieb.md#tse).
 :::
 
 ### Activation cancelled {/* #storno */}

@@ -112,6 +112,11 @@ und `EVENT_GRACE_HOURS` im `environment:`-Block des Dienstes `api` ein; mit
 `EVENT_DATE_PHASES=false` ist eine aktive Veranstaltung sofort und ohne Ende
 echt aktiv.
 
+Verkaufst du jeden Tag – im Vereinsheim, am Kiosk, in der Kantine –, wähle
+beim Anlegen **Dauerbetrieb** statt **Zeitraum**. Die Veranstaltung hat dann
+nur ein Startdatum und läuft, bis du sie beendest; abgerechnet und
+ausgewertet wird je Geschäftstag. Mehr unter [Dauerbetrieb](./dauerbetrieb.md).
+
 Den **Testmodus** gibt es weiterhin, aber er hat hier eine andere Bedeutung:
 Er ist keine begrenzte Kostprobe, sondern ein Probelauf. Beim Aktivieren und
 noch einmal zum Verkaufsstart werden die Testbestellungen gelöscht — so übst

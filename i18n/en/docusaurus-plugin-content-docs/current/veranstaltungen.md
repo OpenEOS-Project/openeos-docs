@@ -54,7 +54,7 @@ The demo is marked **Demo** everywhere: in the list, in the sidebar and on the t
 2. Fill in the form:
    - **Name** (required) — e.g. "Sommerfest 2026"
    - **Description** — optional additional text
-   - **Start date** and **End date** — without an end date the event lasts one day
+   - **Start date** and **End date** — without an end date the event lasts one day. On a self-hosted installation you also choose between **Time period** and **Permanent operation** (start date only, no end) here, see [Permanent operation](./selbst-betreiben/dauerbetrieb.md)
    - **Take over from** — which menu the new event starts with, see [below](#uebernehmen)
    - **Checkout mode** — pay immediately or run a tab, see [below](#kassiermodus)
    - **Real sales start earlier** — how many hours before the first day real sales start, see [Sales start the evening before](#verkaufsstart)
@@ -306,7 +306,7 @@ With **Shop pre-sale** (online shop section of the event dialog) the shop takes 
 While the event is *Planned* you can move it (within the paid days). Once sales have started the start is fixed and you can only bring the end forward, e.g. if a day is cancelled. After the event has ended nothing can be moved. If you need to move it anyway, support can help.
 
 :::info[Self-hosted]
-Without billing the phases apply the same way – test operation before, no sales after the end – but without a limit on test orders and without the lock on moving: simply extend the end date to keep selling. With `EVENT_DATE_PHASES=false` only the status counts, as before.
+Without billing the phases apply the same way – test operation before, no sales after the end – but without a limit on test orders and without the lock on moving: simply extend the end date to keep selling. With `EVENT_DATE_PHASES=false` only the status counts, as before. If you sell every day, e.g. in a clubhouse or at a kiosk, use [permanent operation](./selbst-betreiben/dauerbetrieb.md): the event stays active until you end it.
 :::
 
 ## Emergency support {/* #notfall-support */}

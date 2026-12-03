@@ -14,6 +14,8 @@ description: Analyze revenue, orders, top products, and payment methods, and exp
 
 At the top you filter the report by **Event** and **Time range**; the active event is preselected. Quick-select options **Today**, **Yesterday**, and **All time** are available; alternatively, choose a custom **From** and **To** date. With **All events** the orders of the [demo event](./veranstaltungen.md#demo) are left out; select the demo to see its test orders.
 
+For an event in [permanent operation](./selbst-betreiben/dauerbetrieb.md#auswertung) (self-hosted installations only) you choose **Today**, **Yesterday**, **This week**, **This month** or a custom range instead – all in business days (by default 6 am to 6 am).
+
 ## Key Metrics
 
 | Metric | Meaning |

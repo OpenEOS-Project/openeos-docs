@@ -16,6 +16,7 @@ E-Mail laufen dort mit deinen eigenen Zugangsdaten.
 |---|---|---|
 | **Kasse, Bestellungen, Küche, Shop, Displays, Auswertungen, Webhooks, API** | ✓ | ✓ |
 | **Kosten** | je Veranstaltung | kostenlos (eigener Server) |
+| **[Dauerbetrieb](./dauerbetrieb.md)** (Veranstaltung ohne Ende, z. B. Vereinsheim oder Kiosk) | – | ✓ |
 | **Zertifizierte Cloud-TSE** | ✓ über den Vertrag von OpenEOS | – nicht enthalten, siehe [unten](#cloud-tse) |
 | **Bargeld in Deutschland** | mit aktiver Cloud-TSE | nur mit TSE – siehe [Bargeld und TSE](#bargeld-und-tse) |
 | **Kassenmeldung ans Finanzamt (ELSTER)** | automatisch mit deinem Auftrag, siehe [Mitteilung ans Finanzamt](../integrationen/cloud-tse.md#mitteilung) | von Hand in Mein ELSTER, siehe [unten](#kassenmeldung) |

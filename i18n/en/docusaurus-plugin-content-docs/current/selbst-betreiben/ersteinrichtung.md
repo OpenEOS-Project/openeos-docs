@@ -108,6 +108,11 @@ you want to sell for longer, simply extend the end. You set these times with
 of the `api` service; with `EVENT_DATE_PHASES=false` an active event sells for
 real immediately and without an end.
 
+If you sell every day – in a clubhouse, at a kiosk, in a canteen – choose
+**Permanent operation** instead of **Time period** when creating the event. It
+then only has a start date and runs until you end it; closings and reports work
+per business day. More under [Permanent operation](./dauerbetrieb.md).
+
 **Test mode** still exists, but it has a different meaning here:
 it is not a limited trial, but a dry run. On activation, and once more when
 sales start, the test orders are deleted — so you can practice with the team

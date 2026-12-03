@@ -54,7 +54,7 @@ Die Demo ist überall mit **Demo** gekennzeichnet: in der Liste, in der Seitenle
 2. Fülle das Formular aus:
    - **Name** (Pflicht) – z. B. „Sommerfest 2026“
    - **Beschreibung** – optionaler Zusatztext
-   - **Startdatum** und **Enddatum** – ohne Enddatum dauert die Veranstaltung einen Tag
+   - **Startdatum** und **Enddatum** – ohne Enddatum dauert die Veranstaltung einen Tag. Auf einer eigenen Installation wählst du hier zusätzlich zwischen **Zeitraum** und **Dauerbetrieb** (nur Startdatum, ohne Ende), siehe [Dauerbetrieb](./selbst-betreiben/dauerbetrieb.md)
    - **Übernehmen aus** – welche Karte die neue Veranstaltung mitbekommt, siehe [unten](#uebernehmen)
    - **Kassiermodus** – sofort kassieren oder auf Deckel buchen, siehe [unten](#kassiermodus)
    - **Echter Verkauf beginnt vorher** – wie viele Stunden vor dem ersten Tag echt verkauft wird, siehe [Verkaufsstart am Vorabend](#verkaufsstart)
@@ -306,7 +306,7 @@ Mit **Vorverkauf im Shop** (Abschnitt Online-Shop im Veranstaltungsdialog) nimmt
 Solange die Veranstaltung *Geplant* ist, kannst du sie verschieben (innerhalb der bezahlten Tage). Ab dem Verkaufsstart steht der Beginn fest; das Ende kannst du nur noch vorziehen, etwa wenn ein Tag ausfällt. Ist die Veranstaltung beendet, lässt sich nichts mehr verschieben. Musst du trotzdem verschieben, hilft der Support.
 
 :::info[Eigene Installation]
-Ohne Abrechnung gelten die Phasen genauso – Testbetrieb vorher, kein Verkauf nach dem Ende –, aber ohne Grenze für Testbestellungen und ohne Sperre beim Verschieben: Verlängere einfach das Ende, wenn du weiter verkaufen willst. Mit `EVENT_DATE_PHASES=false` zählt wie früher nur der Status.
+Ohne Abrechnung gelten die Phasen genauso – Testbetrieb vorher, kein Verkauf nach dem Ende –, aber ohne Grenze für Testbestellungen und ohne Sperre beim Verschieben: Verlängere einfach das Ende, wenn du weiter verkaufen willst. Mit `EVENT_DATE_PHASES=false` zählt wie früher nur der Status. Verkaufst du jeden Tag, etwa im Vereinsheim oder am Kiosk, nimm den [Dauerbetrieb](./selbst-betreiben/dauerbetrieb.md): Die Veranstaltung bleibt aktiv, bis du sie beendest.
 :::
 
 ## Notfall-Support {/* #notfall-support */}

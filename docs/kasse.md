@@ -25,22 +25,23 @@ Was du nach dem Einschalten siehst, hängt an zwei Einstellungen: am **Betriebsm
 
 Steht die Kasse auf **Gemeinsame Kasse**, kommt davor der PIN-Bildschirm „Wer bedient?“ — siehe [Anmelden und sperren](#pin-und-sperre).
 
-## Der Kopf
+## Der Kopf {/* #kopf */}
 
 Oben steht immer dasselbe:
 
 - **Links** der Name der Kasse und — wenn das Gerät einen [Standardbereich](./geraete.md#standardbereich) hat — der Bereich, etwa „Kasse 3 · Zelt A“. Darunter Organisation und laufende Veranstaltung. Am Telefon steht das Logo kleiner und die Veranstaltung entfällt; was nicht passt, endet mit „…“.
 - **Tisch** — in der Bestellansicht zeigt eine grüne Pille, für wen du gerade buchst: „Tisch A10“, „Theke“ oder „To-go“. Ein Tipp darauf öffnet [Tisch wählen](#tisch-wechseln).
 - **Status** — ein Punkt: grün **Online**, gelb **Verbinde …** oder **Keine Live-Daten**, rot mit durchgestrichenem WLAN-Symbol **Offline**. Daneben der Bondrucker der Kasse, etwa „Drucker Theke“ (bzw. „Drucker Theke offline“), sofern einer zugewiesen ist, und die Uhrzeit. Auf schmaleren Bildschirmen bleibt nur der Punkt.
+- **Druckwarnung** — warten Bons länger als 30 Sekunden auf den Druck oder sind welche fehlgeschlagen, erscheint neben dem Status ein Druckersymbol mit Zahl, etwa „2 Bons warten“ oder „1 Bon nicht gedruckt“. Ein Tipp darauf öffnet den [Bestellverlauf](#bestellverlauf), wo du Bons nachdruckst. Ist nur der Drucker oder der Drucker-Agent offline, kommen wartende Bons von selbst, sobald er wieder läuft (siehe [Drucker](./drucker.md#druckwarnung)).
 - **Menü** (die drei Striche) — **Bestellverlauf**, **Offene Bestellungen**, **Pfand-Rückgabe**, [Kassenbuch](#kassenbuch), **Kassenlade öffnen**, [Tisch übergeben](#tisch-uebergeben), [Notfall-Support](#notfall-support), [Darstellung](#darstellung), **Quellcode (AGPL-3.0)** und **Gerät abmelden**. Es erscheint nur, was an dieser Kasse eingerichtet ist und was die angemeldete Person darf.
 - **Bedienung** — an einer Gemeinsamen Kasse oder mit fester Bedienung ein Chip mit Farbe und Kurzname der angemeldeten Person. Ein Tipp darauf öffnet [Mein Zwischenstand](./bedienungen.md#zwischenstand), für eine Schichtleitung dazu [Abrechnen](./bedienungen.md#abrechnen). An einer Gemeinsamen Kasse stehen dort außerdem **Wechseln**, **Sperren** und **Abmelden**.
 
 Unter dem Kopf steht höchstens **ein** Hinweis, der wichtigste zuerst:
 
 1. „Veranstaltung beendet – nur noch offene Bestellungen kassieren“ nach dem Verkaufsende,
-2. „Testbetrieb – Buchungen zählen nicht. Echte Verkäufe ab … um … Uhr“, solange die Veranstaltung **Geplant** ist, bzw. „Testmodus – Buchungen zählen nicht und werden beim Aktivieren gelöscht“ im Testmodus (am Telefon gekürzt),
+2. „Testbetrieb – Buchungen zählen nicht. Echte Verkäufe ab … um … Uhr“, solange die Veranstaltung **Geplant** ist, bzw. „Testmodus – Buchungen zählen nicht und werden beim Aktivieren gelöscht“ im Testmodus (am Telefon gekürzt); in der [Demo-Veranstaltung](./veranstaltungen.md#demo) steht stattdessen „Demo-Veranstaltung im Testmodus – Beispieldaten, Buchungen zählen nicht“,
 3. „Keine Verbindung – Senden und Kassieren gehen erst wieder, wenn die Kasse online ist.“,
-4. „TSE ausgefallen – du kannst weiter kassieren, der Bon wird gekennzeichnet.“,
+4. „TSE nicht erreichbar – du kannst weiter kassieren, der Bon wird als „Beleg ohne Signatur“ gekennzeichnet.“,
 5. „Bargeld gesperrt – ohne aktive TSE nimmt diese Kasse kein Bargeld an. Karte und online gehen weiter.“, wenn in Deutschland in „Alle Funktionen“ die Cloud-TSE fehlt,
 6. „Nur Bons – hier wird nicht kassiert. Bezahlt wird außerhalb von OpenEOS.“ in der Betriebsart [Nur Bons](./betriebsarten.md#nur-bons).
 

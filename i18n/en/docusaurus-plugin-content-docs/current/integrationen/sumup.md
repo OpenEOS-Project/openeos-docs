@@ -1,16 +1,19 @@
 ---
 title: SumUp
-description: Card payment with SumUp at the till — activate the integration, enter credentials and pair card readers.
+description: Card payment with SumUp at the till and online payment in the shop — activate the integration, enter credentials and pair card readers.
 ---
 
 # SumUp
 
-The **SumUp** integration lets your till take card payments through your own SumUp account. The amount goes straight to your SumUp card reader, the guest pays there by card or phone, and the till records the payment as soon as it is confirmed.
+The **SumUp** integration lets you take payments through your own SumUp account:
+
+- **at the till:** The amount goes straight to your SumUp card reader, the guest pays there by card or phone, and the till records the payment as soon as it is confirmed.
+- **in the online shop and for QR ordering at the table** (SumUp Online): The guest pays on SumUp's payment page by card, Google Pay or Apple Pay, see [Online payment](#online).
 
 ## What you need
 
 - a **SumUp merchant account**,
-- a **SumUp card reader** that can be paired over the internet (e.g. **SumUp Solo**),
+- for the till, a **SumUp card reader** that can be paired over the internet (e.g. **SumUp Solo**); online payment needs none,
 - the **API key** and **merchant code** from your SumUp account.
 
 :::info[Where do I find the SumUp credentials?]
@@ -19,7 +22,7 @@ You will find the API key and merchant code in your SumUp account, in the develo
 
 ## 1. Activate the integration
 
-1. Open **Integrations** in the sidebar and click **SumUp**.
+1. In the sidebar, under **Organization**, click **Integrations** and then **SumUp**.
 2. Click **Activate** in the window.
 
 The sidebar now shows a **SumUp** entry.
@@ -30,7 +33,7 @@ On the **SumUp** page:
 
 - **API Key** – your SumUp API key (format `sup_sk_…`).
 - **Merchant Code** – your SumUp merchant code (e.g. `MXXXXXXXX`).
-- **Affiliate Key** and **App ID** – optional, only for terminal checkout via the Solo Cloud API.
+- **Affiliate Key** and **App ID** – optional, only for terminal checkout via the Solo Cloud API (card readers at the till). Online payment only needs the API key and merchant code.
 
 **Test Connection** checks the details, **Save** stores them. OpenEOS stores the API key and affiliate key encrypted and afterwards only shows them shortened (`****1234`).
 
@@ -52,9 +55,15 @@ While an event is in **test mode**, the till does not start real SumUp card paym
 
 ![Till with card payment](/img/screens/en/pos-card.png)
 
+## Online payment in the shop and via QR code {/* #online */}
+
+With SumUp active and the API key and merchant code stored, your guests pay orders in the [online shop](../veranstaltungen.md#shop-gaeste) and via the QR code at the table in advance through SumUp Online – by card, Google Pay or Apple Pay. You do not need a card reader for this. Without the credentials the guest cannot pay and is asked to contact the organizer.
+
+The [Orders only](../betriebsarten.md#nur-bons) operating mode has no online payment. In **test mode** the shop does not redirect to SumUp but records a **test payment** without money (see [Test payments in test mode](../betriebsarten.md#testzahlungen)).
+
 ## Switching off
 
-**Deactivate** on the SumUp page, or in the window under **Integrations**, switches SumUp off. Card payment disappears from the till. Credentials and paired readers stay stored and are back immediately once you activate it again.
+**Deactivate** on the SumUp page, or in the window under **Integrations**, switches SumUp off. Card payment disappears from the till, and the shop and QR ordering no longer accept new online payments. Credentials and paired readers stay stored and are back immediately once you activate it again.
 
 :::tip[Card payment not working?]
 - Is the integration marked **Active** under **Integrations**?

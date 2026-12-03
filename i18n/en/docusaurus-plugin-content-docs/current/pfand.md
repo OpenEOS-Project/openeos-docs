@@ -12,15 +12,15 @@ The **Deposit** module lets you charge a deposit on cups, bottles, or crockery. 
 
 ## Create a deposit type
 
-Click **Create deposit type** and define a deposit type: **Name** (e.g. "Reusable cup") and **Deposit amount (€)** (e.g. 2.00). Under **VAT rate** pick the VAT rate of the drinks or goods this deposit belongs to – usually 19 %. Only **active** deposit types can be used at the till. Then assign the deposit type in the dialog of your drinks or crockery [products](./produkte.md).
+Click **Create deposit type** and define a deposit type: **Name** (e.g. "Reusable cup") and **Deposit amount (€)** (e.g. 2.00). Under **VAT rate** pick the VAT rate of the drinks or goods this deposit belongs to – usually the standard rate (19 % in Germany). You choose from the rates of your [organization's country](./betriebsarten.md#land); its standard rate is preselected. Countries without stored rates only get 0 %. If your organization does not charge VAT, the field is locked. Only **active** deposit types can be used at the till. Then assign the deposit type in the dialog of your drinks or crockery [products](./produkte.md).
 
 ![Create deposit type](/img/screens/en/pfand-dialog.png)
 
 ## Deposits and VAT {/* #umsatzsteuer */}
 
-For tax purposes a deposit is part of the consideration (Abschn. 10.1 Abs. 8 UStAE): it is taxed at the rate of the goods it is charged for, and a deposit return reduces revenue and VAT again at the same rate (§ 17 UStG). OpenEOS therefore works like this:
+In Germany a deposit is part of the consideration for tax purposes (Abschn. 10.1 Abs. 8 UStAE): it is taxed at the rate of the goods it is charged for, and a deposit return reduces revenue and VAT again at the same rate (§ 17 UStG). OpenEOS therefore works like this:
 
-- Every deposit type has **one** VAT rate (19 %, 7 % or 0 %, default 19 %). If you charge deposits for goods with different rates, create separate deposit types. Typical ones are:
+- Every deposit type has **one** VAT rate (in Germany 19 %, 7 % or 0 %, default 19 %). If you charge deposits for goods with different rates, create separate deposit types. Typical ones in Germany are:
 
   | Deposit type | Rate | Why |
   |---|---|---|
@@ -43,7 +43,7 @@ OpenEOS therefore keeps an **old balance** („Altsaldo“) per organization: de
 
 - That part appears on the receipt as „Pfandrückgabe … (Altsaldo vor USt-Umstellung)“, without a VAT line, as not taxable (VAT key 5) in the TSE and the DSFinV-K export, and at 0 % in the **VAT** report.
 - Only once the old balance is used up does a return reduce revenue and VAT at the rate of the deposit type.
-- OpenEOS shows the open old balance in the deposit settings.
+- OpenEOS shows the open old balance as a notice above the list on the **Deposits** page.
 
 :::tip[Clarify the old balance with your tax advisor]
 Instead of reducing the old balance bit by bit, you can also tax it once at the time of the switch; after that every return reduces VAT at the full rate. OpenEOS does not support this – agree on it with your tax advisor. For VAT-liable clubs, booking deposits without VAT and without an approved netting procedure was not correct; earlier periods may need a correction under § 153 AO.
@@ -51,7 +51,7 @@ Instead of reducing the old balance bit by bit, you can also tax it once at the 
 
 ### Small businesses {/* #kleinunternehmer */}
 
-If your organization works **without VAT** (small business under § 19 UStG, setting in the [organization](./einstellungen.md#allgemein)), OpenEOS still shows no VAT and the rate of the deposit type has no effect. Like all revenue, deposits are then exported as tax-exempt (VAT key 6); they count towards the total turnover under § 19 UStG, and returns reduce it. The old balance does not matter for small businesses and is not used up.
+If your organization works **without VAT** (e.g. small business under § 19 UStG, setting in the [organization](./einstellungen.md#allgemein)), OpenEOS still shows no VAT and the rate of the deposit type has no effect. Like all revenue, deposits are then exported as tax-exempt (VAT key 6); they count towards the total turnover under § 19 UStG, and returns reduce it. The old balance does not matter for small businesses and is not used up.
 
 :::note
 This is not tax advice. Check the rates for your club yourself or with your tax advisor.

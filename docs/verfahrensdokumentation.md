@@ -42,7 +42,7 @@ Sie dient dem Nachweis der ordnungsmäßigen Kassenführung (§§ 145–147 AO, 
 | Kassen-ID (Seriennummer der Kasse, DSFinV-K `KASSE_SERIENNR`) | `OEOS-[…]` – gleich der Client-ID der TSE; steht auf der Seite Cloud-TSE und auf jedem Bon |
 | TSE | [Hersteller und Modell der TSE laut BSI-Zertifikat], Seriennummer [TSE-Seriennummer], in Betrieb seit [Datum] |
 | Betriebsstätte | [Vereinssitz bzw. festes Festgelände] |
-| Mitteilung an das Finanzamt (§ 146a Abs. 4 AO) | übermittelt am [Datum] über [Mein ELSTER / Bevollmächtigte] |
+| Mitteilung an das Finanzamt (§ 146a Abs. 4 AO) | übermittelt am [Datum] über [OpenEOS in unserem Auftrag / Mein ELSTER / Bevollmächtigte], Transferticket [Nummer] |
 | Geräte (Terminals) | siehe Tabelle |
 
 | Gerät in OpenEOS | Art (Tablet, Handy, PC) | Eigentum (Verein, privat) | Einsatz (Feste Kasse, Bedienung, Küche, Anzeige) |

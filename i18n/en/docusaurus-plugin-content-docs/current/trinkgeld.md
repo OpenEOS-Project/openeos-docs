@@ -57,7 +57,7 @@ Card tips end up in the club's account. You can pay them out in cash to an **emp
 - **Who gets it:** only servers marked „Arbeitnehmer (Lohnkonto)“. OpenEOS refuses the payout for everyone else: for volunteers the card tip belongs to the club. If the club passed it on, it would not be a tip but a benefit from the club (possibly remuneration or a use of funds).
 - **How much:** at most the server's open card tips, i.e. their card tips minus what has already been paid out.
 - **Who pays out:** a shift lead at the till or an admin in the admin area, also right at [settling](./bedienungen.md#abrechnen).
-- **Cash only:** the payout only works where the till may accept cash (operating mode [All features](./betriebsarten.md#alle-funktionen)).
+- **Cash only:** the payout only works where the till may accept cash (operating mode [All features](./betriebsarten.md#alle-funktionen), in Germany only with an active Cloud TSE).
 - **Receipt and acknowledgement:** every payout is a receipt of its own, signed with the [Cloud TSE](./integrationen/cloud-tse.md): `TrinkgeldAN` and cash both negative, with the recipient on the receipt. OpenEOS also prints an acknowledgement with a signature line. The payout cannot be changed or deleted.
 - **Cash book:** the money paid out reduces the expected balance of the drawer it comes from (see [Cash book](./kassenbuch.md)).
 
@@ -73,7 +73,7 @@ Tips given without a receipt – e.g. into the **tip jar** at the counter – do
 
 ## Older transactions {/* #bestand */}
 
-Until November 2026 OpenEOS always booked tips at 0 % and decided for the whole organization whether they go to the club or to the helpers (setting **Tips go to** under **Cloud TSE → Cash audit (Kassen-Nachschau)**). Transactions from that time stay as they were signed. For new transactions only the server's flag counts.
+Until November 2026 OpenEOS always booked tips at 0 % and decided for the whole organization whether they go to the club or to the helpers (formerly the setting **Tips go to** under **Cloud TSE → Cash audit (Kassen-Nachschau)**, which no longer exists). Transactions from that time stay as they were signed. For new transactions only the server's flag counts.
 
 ## See also
 

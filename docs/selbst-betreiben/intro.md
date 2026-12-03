@@ -77,7 +77,7 @@ als Softwarehersteller bei ELSTER (siehe
 
 - Abrechnung, Stripe, Rechnungen — es gibt schlicht nichts zu bezahlen
 - Mehrere Organisationen nebeneinander (genau eine je Installation)
-- Der Support-Chat zu uns und unser Notfall-Support
+- Support-Anfragen an uns (Menüpunkt **Hilfe & Support**) und unser Notfall-Support
 - Selbstregistrierung — Konten legt die Mitgliederverwaltung an
 - Die Cloud-TSE von OpenEOS und die automatische Kassenmeldung ans
   Finanzamt (siehe oben)

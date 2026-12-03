@@ -57,13 +57,13 @@ Für einen vollständigen Abschluss trägst du an der Kasse das **Wechselgeld** 
 - **TSE-Ausfälle**: Vorgänge ohne Signatur stehen mit dem Hinweis „TSE ausgefallen“ im Export – so verlangt es die DSFinV-K. Kam die Signatur erst nach dem Druck an, steht der Vorgang mit den Signaturdaten und dem Vermerk „Signatur nach Belegausgabe“ darin (siehe [Cloud-TSE](./integrationen/cloud-tse.md#spaete-signatur)).
 - **Umsatzsteuer-Schlüssel**: 1 (19 %), 2 (7 %), 5 (nicht steuerbar: Kassenbuch, Trinkgeld angestellter Bedienungen, Pfandrückgaben gegen den [Altsaldo](./pfand.md#altsaldo), Mehrzweck-Wertmarken) und 6 für [Kleinunternehmer](./integrationen/cloud-tse.md#kleinunternehmer).
 
-Damit der Export vollständig ist, brauchst du in den [Organisations-Einstellungen](./organisation.md#steuerangaben) die **Steuernummer** oder **USt-IdNr.** und die Anschrift. Ohne diese Angaben lässt sich die Cloud-TSE nicht einrichten.
+Damit der Export vollständig ist, brauchst du in den [Organisations-Einstellungen](./organisation.md#steuerangaben) die **Steuernummer** und die Anschrift; die USt-IdNr. ersetzt die Steuernummer dafür nicht. Ohne diese Angaben kaufst du keine Veranstaltung mit Cloud-TSE.
 
 ## Trinkgeld {/* #trinkgeld */}
 
 Wem das Trinkgeld gehört, entscheidet seit November 2026 die Bedienung, die kassiert: Trinkgeld gehört dem Verein (DSFinV-K „TrinkgeldAG“, mit dem Steuersatz der Waren), außer die Bedienung ist als **„Arbeitnehmer (Lohnkonto)“** gekennzeichnet (DSFinV-K „TrinkgeldAN“). Einzelheiten und ein Rechenbeispiel stehen unter [Trinkgeld](./trinkgeld.md).
 
-Die frühere Einstellung **Trinkgeld geht an** (**Verein** oder **Helfer**) unter **Kassen-Nachschau** gilt nur noch für ältere Vorgänge, die so signiert wurden.
+Die frühere Einstellung **Trinkgeld geht an** (**Verein** oder **Helfer**) gibt es nicht mehr. Ältere Vorgänge bleiben im Export so, wie sie damals signiert wurden. Im Abschnitt **Kassen-Nachschau** erklärt der Kasten **Trinkgeld im Export** die heutige Regel.
 
 ## Aufbewahrung {/* #aufbewahrung */}
 

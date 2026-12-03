@@ -8,7 +8,7 @@ description: Bereiche und Tische anlegen, den Tischplan gestalten und für Veran
 
 Unter **Tische** legst du fest, wo deine Gäste sitzen: in welchen **Bereichen** (zum Beispiel *Zelt A*, *Saal*, *Biergarten*) welche **Tische** stehen und wie sie auf dem **Tischplan** angeordnet sind. Die Kasse zeigt diese Tische später als Liste und als Karte, mit Farbe für „frei“, „offen“ und „wartet auf Bedienung“.
 
-Du erreichst die Seite über **Tische** in der Seitenleiste. Bearbeiten dürfen Administratoren und Mitglieder mit dem Recht für Veranstaltungen.
+Du erreichst die Seite über **Tische** in der Seitenleiste (Gruppe **Kasse & Geräte**). Bearbeiten dürfen Administratoren und Mitglieder mit dem Recht für Veranstaltungen.
 
 :::info[Einmal anlegen, bei jedem Fest nutzen]
 Bereiche und Tische gehören zur **Organisation**, nicht zu einer Veranstaltung. Dein Festzelt steht jedes Jahr gleich — du zeichnest es einmal und nutzt den Plan bei jedem Fest wieder. **Ob** eine Veranstaltung mit Tischen arbeitet und **welche Bereiche** sie nutzt, stellst du in der [Veranstaltung](./veranstaltungen.md#tische) ein.

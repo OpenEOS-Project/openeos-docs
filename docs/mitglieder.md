@@ -6,7 +6,7 @@ description: Mitglieder einladen und modulbasierte Berechtigungen vergeben.
 
 # Mitglieder & Berechtigungen
 
-Unter **Mitglieder** verwaltest du das Team deiner Organisation. Du lädst neue Mitglieder ein und legst fest, auf welche Bereiche jedes Mitglied zugreifen darf.
+Unter **Mitglieder** (Seitenleiste, Gruppe **Organisation**) verwaltest du das Team deiner Organisation. Du lädst neue Mitglieder ein und legst fest, auf welche Bereiche jedes Mitglied zugreifen darf.
 
 ![Mitgliederübersicht](/img/screens/de/members.png)
 
@@ -49,7 +49,7 @@ Wende dich an den Support – wir heben die Höchstzahl für deine Organisation 
 
 Für Mitglieder lassen sich die folgenden Module einzeln freischalten:
 
-- **Produkte** (dazu gehören auch die **Standorte**)
+- **Produkte** (dazu gehören auch **Kategorien**, **Standorte** und **Wertmarken**)
 - **Veranstaltungen** (dazu gehören auch die **Tische**)
 - **Geräte** (dazu gehören auch die **Drucker**)
 - **Mitglieder** – die Mitgliederliste mit Namen und E-Mail-Adressen sehen, einladen und Rechte vergeben

@@ -74,7 +74,7 @@ manufacturer with ELSTER (see
 
 - Billing, Stripe, invoices — there is simply nothing to pay
 - Several organizations side by side (exactly one per installation)
-- The support chat with us and our emergency support
+- Support requests to us (the **Help & support** menu item) and our emergency support
 - Self-registration — accounts are created via member management
 - The OpenEOS cloud TSE and the automatic till notification to the tax
   office (see above)

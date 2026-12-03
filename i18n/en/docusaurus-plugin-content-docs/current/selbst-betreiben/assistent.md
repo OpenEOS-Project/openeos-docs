@@ -159,8 +159,10 @@ audit log.
 
 ## Files and retention
 
-Uploaded menus are stored under `<UPLOAD_DIR>/menu-imports/<id>/` (in the
-Compose guide that is the `uploads` volume). They are **not** publicly
+Uploaded menus are stored in the private storage under
+`<PRIVATE_STORAGE_DIR>/menu-imports/<id>/` (in the Compose guide the
+`private_storage` volume; without its own volume the server falls back to
+`<UPLOAD_DIR>/.private`). They are **not** publicly
 reachable — unlike product images, the server does not serve this path.
 
 They are deleted as soon as the suggestion is **applied** or **discarded**,

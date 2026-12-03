@@ -18,7 +18,7 @@ Whether a till asks for a table ([Table Service or Counter](./geraete.md#betrieb
 
 ## Who manages servers {/* #verwalten */}
 
-Servers are managed by **administrators** and by members with the **Servers** permission (granted under [Members](./mitglieder.md#module-based-permissions)). You reach the section via **Servers** in the sidebar.
+Servers are managed by **administrators** and by members with the **Servers** permission (granted under [Members](./mitglieder.md#module-based-permissions)). You reach the section via **Servers** in the sidebar (group **Till & devices**).
 
 ![Servers: list with role, PIN, status and actions](/img/screens/en/waiters.png)
 

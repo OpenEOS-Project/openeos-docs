@@ -12,7 +12,7 @@ description: Analyze revenue, orders, top products, and payment methods, and exp
 
 ## Selecting a Period and Event
 
-At the top you filter the report by **Event** and **Time range**; the active event is preselected. Quick-select options **Today**, **Yesterday**, and **All time** are available; alternatively, choose a custom **From** and **To** date.
+At the top you filter the report by **Event** and **Time range**; the active event is preselected. Quick-select options **Today**, **Yesterday**, and **All time** are available; alternatively, choose a custom **From** and **To** date. With **All events** the orders of the [demo event](./veranstaltungen.md#demo) are left out; select the demo to see its test orders.
 
 ## Key Metrics
 
@@ -40,7 +40,7 @@ Top products and top categories are **net**: cancellations and refunded quantiti
 
 ## VAT {/* #umsatzsteuer */}
 
-The **VAT** card shows per **VAT rate** the columns **Goods**, **Deposit**, **Deposit returns**, **Gross**, **Net** and **VAT**, with the **Total** below. Deposits are part of the consideration and carry the rate of their [deposit type](./pfand.md#umsatzsteuer); deposit returns reduce it. Since November 2026 [tips](./trinkgeld.md) to the club are part of the consideration too and are taxed proportionally at the rate of the goods; tips of employed servers are not consideration of the club.
+The **VAT** card shows per **VAT rate** the columns **Goods**, **Deposit**, **Deposit returns**, **Tips**, **Gross**, **Net** and **VAT**, with the **Total** below. Deposits are part of the consideration and carry the rate of their [deposit type](./pfand.md#umsatzsteuer); deposit returns reduce it. Since November 2026 [tips](./trinkgeld.md) to the club are part of the consideration too and are taxed proportionally at the rate of the goods; tips of employed servers are not consideration of the club; the card lists them in a separate line ("not taxable").
 
 ![Reports: VAT per rate](/img/screens/en/reports-vat.png)
 

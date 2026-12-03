@@ -163,8 +163,10 @@ landet im Audit-Protokoll.
 
 ## Dateien und Aufbewahrung
 
-Hochgeladene Speisekarten liegen unter `<UPLOAD_DIR>/menu-imports/<id>/`
-(in der Compose-Anleitung ist das das Volume `uploads`). Sie sind **nicht**
+Hochgeladene Speisekarten liegen in der privaten Ablage unter
+`<PRIVATE_STORAGE_DIR>/menu-imports/<id>/` (in der Compose-Anleitung das
+Volume `private_storage`; ohne eigenes Volume weicht der Server auf
+`<UPLOAD_DIR>/.private` aus). Sie sind **nicht**
 öffentlich erreichbar — anders als Produktbilder liefert der Server diesen
 Pfad nicht aus.
 

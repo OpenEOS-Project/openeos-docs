@@ -18,8 +18,10 @@ In the first step you can pick **Try it with sample data** instead of **Create y
 
 Below it, notices can appear:
 
+- **Printing problems** – if receipts are not printing right now (printer agent offline, receipts waiting or failed), this is shown at the very top, with a link to the [printers](./drucker.md).
 - **Country and operating mode** – admins see here when the organization's country is missing or the [operating mode](./betriebsarten.md#bestand) still has to be chosen.
 - **Emergency support on your event day** – once your organization has booked an event, the phone number for critical problems is shown here as long as the event is **Planned** or **Active**. See [Support](./support.md#emergency-support).
+- **Small business limit** – if your organization does not charge VAT (switch under **Settings → Organization → General**), the dashboard warns you when your revenue in OpenEOS reaches 80 % of the €100,000 limit for the current year, or when a limit (€100,000 in the current year, €25,000 in the previous year) is exceeded. Only revenue in OpenEOS is counted; revenue outside of it counts too. Everyone with the **Reports** permission sees the notice; it does not appear in [Orders only](./betriebsarten.md#nur-bons).
 
 ## Period
 
@@ -51,6 +53,6 @@ Click **Customize** at the top right. The tiles get a handle for moving, a corne
 
 ## Active event
 
-At the top left of the sidebar, below your organization's name, you can see the currently **active event** with its phase: **Test mode**, **Planned · from …** (with the sales start), **Active** or **Ended**. In test mode and while it is planned it also carries a **TEST** badge. Clicking it opens the [events](./veranstaltungen.md#phasen). Many areas — such as products, stations and inventory — always refer to the currently active event. If none is active, it reads **No active event** — activate an event first (see [Events](./veranstaltungen.md#activating-an-event)).
+At the top left of the sidebar, below your organization's name, you can see the currently **active event** with its phase: **Test mode**, **Planned · from …** (with the sales start), **Active** or **Ended**. In test mode and while it is planned it also carries a **TEST** badge, the [demo event](./veranstaltungen.md#demo) a **Demo** badge. Clicking it opens the [events](./veranstaltungen.md#phasen). Many areas — such as products, stations and inventory — always refer to the currently active event. If none is active, it reads **No active event** — activate an event first (see [Events](./veranstaltungen.md#activating-an-event)).
 
-The sidebar entries are grouped (for example **Till & devices** or **Organization**). Click a group heading to collapse or expand it – on a computer as well as on phones and tablets. Your browser remembers which groups are collapsed. The group containing the page you are on always stays open. The collapsed sidebar (icons only) has no headings and shows all entries.
+The sidebar entries are grouped: at the top **Dashboard** and **Events**, then the group of the selected event (its heading is the event's name) with **Products**, **Stations**, **Shift plans**, **Orders**, **Inventory** and **Reports**, followed by **Till & devices**, **Payments** (hidden in [Orders only](./betriebsarten.md#nur-bons)), **Organization** and at the bottom **Help & support** and **Documentation**. You only see what you have permission for. Click a group heading to collapse or expand it – on a computer as well as on phones and tablets. Your browser remembers which groups are collapsed. The group containing the page you are on always stays open. The collapsed sidebar (icons only) has no headings and shows all entries.

@@ -5,7 +5,7 @@ description: Record change money, cash deposits, skimming and cash counts at the
 
 # Cash book
 
-The cash book records how much **cash** is in your till: the change money at the start, money that is added or taken to the safe, and the count at the end. Like a sale, every entry is its own receipt signed by the [Cloud TSE](./integrationen/cloud-tse.md). This way the cash balance in the [cash point closing](./kassen-nachschau.md#abschluss) matches what is really in the drawer.
+The cash book records how much **cash** is in your till: the change money at the start, money that is added or taken to the safe, and the count at the end. Like a sale, every entry is its own receipt; with an active [Cloud TSE](./integrationen/cloud-tse.md) the TSE signs it. This way the cash balance in the [cash point closing](./kassen-nachschau.md#abschluss) matches what is really in the drawer.
 
 :::info[Only with cash]
 The cash book is only available if your organization may accept cash: in the [operating mode](./betriebsarten.md) **All features** (in Germany with an active Cloud TSE) or **All features (existing)**. In the modes **Cashless** and **Orders only** the menu item is hidden.
@@ -43,7 +43,7 @@ If the counted amount matches exactly, only the count is recorded — no receipt
 
 ## In the admin area {/* #verwaltung */}
 
-As an admin you see the cash balance of a **business day** (6 am to 6 am) under **Cash book** in the sidebar: the **Expected cash, whole register**, the balance **Per device** and all **Bookings** with time, device, type, amount, counted / expected, note and operator. Under **Business day** you switch to an earlier day; **Today** takes you back.
+As an admin you see the cash balance of a **business day** (6 am to 6 am) in the sidebar under **Payments → Cash book**: the **Expected cash, whole register**, the balance **Per device** and all **Bookings** with time, device, type, amount, counted / expected, note and operator. Under **Business day** you switch to an earlier day; **Today** takes you back.
 
 ![Cash book in the admin area](/img/screens/en/cashbook.png)
 

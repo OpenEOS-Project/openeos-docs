@@ -18,7 +18,7 @@ The [REST API](../api-zugaenge.md) and webhooks complement each other:
 | Direction | Your program **asks** OpenEOS (pull) | OpenEOS **notifies** your program (push) |
 | Good for | Reading and changing data whenever you want: maintaining products, fetching reports, exporting orders | Reacting right away when something happens: paid order, refund, phase change |
 | Drawback | Waiting for changes means asking regularly, which uses up the [limits](../api-zugaenge.md#limits) | You need a publicly reachable HTTPS address that accepts requests |
-| Credentials | [API token](../api-zugaenge.md#creating-a-token) (`oeos_…`) | A secret per webhook (`whsec_…`) to verify the signature |
+| Credentials | [API token](../api-zugaenge.md#token-anlegen) (`oeos_…`) | A secret per webhook (`whsec_…`) to verify the signature |
 
 Often you combine both: the webhook tells you **that** something changed; if you need more data or the current state, you fetch it through the API.
 
@@ -90,7 +90,7 @@ The **Active** switch (under **Edit → Options**) pauses a webhook, and the lis
 | `event.activated` | An event was [activated](../veranstaltungen.md). | `event` | no |
 | `event.phase_changed` | An event changes its [phase](../veranstaltungen.md#phasen), for example from planned to active at the start of sales. | `event`, `previousPhase`, `phase` | no |
 | `cash_point_closing.created` | A cash point closing was created – only with the [cloud TSE](./cloud-tse.md). | `closing` | no |
-| `product.updated` | A product's name, price, tax rate, category or its active or available switch changed. **Not** for stock changes caused by sales. | `product`, `changed` | yes¹ (price) |
+| `product.updated` | A product's name, description, price, tax rate, category or its active or available switch changed, or the product was deleted. **Not** for stock changes caused by sales. | `product`, `changed` | yes¹ (price) |
 | `ping` | Only through [Send test](#test); cannot be subscribed to. | `webhookId`, `message` | no |
 
 ¹ Without amounts and prices in the [Orders only](#nur-bons) operating mode.
@@ -127,7 +127,7 @@ Amounts are numbers in euros (`currency` is `EUR`), for example `4.5` for €4.5
 
 - **`order.*` and `shop.order.created`** – `data.order` with `id`, `orderNumber`, `dailyNumber`, `eventId`, `status` (`open`, `in_progress`, `ready`, `completed`, `cancelled`), `paymentStatus` (`unpaid`, `partly_paid`, `paid`, `refunded`), `source` (`pos`, `online`, `qr_order`), `fulfillmentType` (`table_service`, `counter_pickup` or `null`), `tableNumber`, `isTest`, `currency`, `createdAt`, `completedAt`, `cancelledAt`, `amounts` and `items`.
   - `amounts`: `subtotal`, `taxTotal`, `total`, `paidAmount`, `tipAmount`, `discountAmount`, `refundedAmount`, `pfandTotal` – `null` in [Orders only](#nur-bons).
-  - `items[]`: `id`, `productId`, `productName`, `categoryName`, `quantity`, `unitPrice`, `totalPrice`, `taxRate`, `options` (list of the selected options as text) and `status` – without the three price fields in Orders only.
+  - `items[]`: `id`, `productId`, `productName`, `categoryName`, `quantity`, `unitPrice`, `optionsPrice` (surcharge of the selected options), `totalPrice`, `taxRate`, `options` (list of the selected options as text) and `status` – without the four price fields in Orders only; with **Include guest data** also `notes` (note on the item).
   - `guest` with `name`, `phone`, `notes` – only if **Include guest data** is on (see [Guest data](#gaestedaten)).
 - **`payment.created`** – `data.payment` with `id`, `orderId`, `orderNumber`, `eventId`, `method`, `provider`, `amount`, `status`, `isTest`, `createdAt`.
 - **`refund.created`** – `data.refund` with `id`, `refundNumber`, `orderId`, `orderNumber`, `eventId`, `kind` (`cancellation` or `refund`), `amount`, `taxTotal`, `pfandAmount`, `tipAmount`, `paymentMethod`, `status` (`completed`, `manual`, `test`), `reasonCode`, `isTest`, `createdAt` and `items[]` with `productName`, `quantity`, `amount`.
@@ -135,7 +135,7 @@ Amounts are numbers in euros (`currency` is `EUR`), for example `4.5` for €4.5
 - **`event.activated`** – `data.event` with `id`, `name`, `startDate`, `endDate`, `status`, `phase`.
 - **`event.phase_changed`** – `data.event` as above, plus `data.previousPhase` and `data.phase`. Possible phases: `inactive`, `test` (test mode), `planned`, `active`, `ended`.
 - **`cash_point_closing.created`** – `data.closing` with `id`, `registerId`, `zNr`, `businessDate`, `periodFrom`, `periodTo`, `transactionCount`, `trigger` (`scheduled` or `manual`), `createdAt`.
-- **`product.updated`** – `data.product` with `id`, `eventId`, `categoryId`, `name`, `price`, `taxRate`, `isActive`, `isAvailable`, `trackInventory`, `stockQuantity`, and `data.changed`, the list of changed fields. Without `price` and `taxRate` in Orders only.
+- **`product.updated`** – `data.product` with `id`, `eventId`, `categoryId`, `name`, `price`, `taxRate`, `isActive`, `isAvailable`, `trackInventory`, `stockQuantity`, `deleted`, and `data.changed`, the list of changed fields (`name`, `description`, `price`, `taxRate`, `isActive`, `isAvailable`, `categoryId`, `deleted`). Without `price` and `taxRate` in Orders only.
 - **`ping`** – `data.webhookId` and `data.message` (`Test von OpenEOS`).
 
 ### Example: `order.paid` {/* #beispiel-order-paid */}
@@ -183,6 +183,7 @@ A paid order at the till, webhook without guest data:
           "categoryName": "Getränke",
           "quantity": 2,
           "unitPrice": 4.5,
+          "optionsPrice": 0,
           "totalPrice": 9,
           "taxRate": 19,
           "options": [],
@@ -195,6 +196,7 @@ A paid order at the till, webhook without guest data:
           "categoryName": "Essen",
           "quantity": 1,
           "unitPrice": 4,
+          "optionsPrice": 0,
           "totalPrice": 4,
           "taxRate": 7,
           "options": ["mit Senf"],
@@ -206,7 +208,7 @@ A paid order at the till, webhook without guest data:
 }
 ```
 
-A paid order from the online shop, webhook **with** guest data – the only difference is the `guest` object:
+A paid order from the online shop, webhook **with** guest data – it adds the `guest` object and `notes` on each item:
 
 ```json
 {
@@ -249,10 +251,12 @@ A paid order from the online shop, webhook **with** guest data – the only diff
           "categoryName": "Essen",
           "quantity": 1,
           "unitPrice": 9.5,
+          "optionsPrice": 0,
           "totalPrice": 9.5,
           "taxRate": 7,
           "options": ["ohne Zwiebeln"],
-          "status": "pending"
+          "status": "pending",
+          "notes": "bitte gut durch"
         },
         {
           "id": "e8f9a0b1-c2d3-4e4f-9a5b-6c7d8e9f0a1b",
@@ -261,10 +265,12 @@ A paid order from the online shop, webhook **with** guest data – the only diff
           "categoryName": "Getränke",
           "quantity": 2,
           "unitPrice": 3,
+          "optionsPrice": 0,
           "totalPrice": 6,
           "taxRate": 19,
           "options": [],
-          "status": "pending"
+          "status": "pending",
+          "notes": null
         }
       ],
       "guest": {
@@ -357,7 +363,7 @@ The start of sales: the event changes from planned to active.
 
 If your organization runs in the **Orders only** (Nur Bons) [operating mode](../betriebsarten.md#nur-bons), there are no prices and no payments in OpenEOS. Webhooks reflect that:
 
-- In orders, `amounts` is `null`, and the items have no `unitPrice`, `totalPrice` and `taxRate`.
+- In orders, `amounts` is `null`, and the items have no `unitPrice`, `optionsPrice`, `totalPrice` and `taxRate`.
 - `product.updated` comes without `price` and `taxRate`.
 - `payment.created` and `refund.created` are not sent. `order.paid`, `shop.order.created` and `pfand_return.created` practically never occur, because OpenEOS takes no payments in this mode and there is no shop or deposit.
 

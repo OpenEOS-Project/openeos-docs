@@ -8,7 +8,7 @@ description: Smartphones und Tablets als Kassen registrieren und verwalten.
 
 Als **Geräte** registrierst du die Smartphones und Tablets, die als Kasse (POS) dienen. OpenEOS benötigt keine spezielle Hardware – jedes moderne Gerät mit Browser kann zur mobilen Kasse werden. Geräte gehören zur **Organisation** und stehen damit für alle Veranstaltungen zur Verfügung.
 
-Du erreichst den Bereich über **Geräte** in der Seitenleiste.
+Du erreichst den Bereich über **Geräte** in der Seitenleiste (Gruppe **Kasse & Geräte**).
 
 ![Geräteübersicht mit QR-Code](/img/screens/de/devices.png)
 

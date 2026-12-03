@@ -5,7 +5,7 @@ description: Wechselgeld, Einlagen, Abschöpfen und Kassensturz an der Kasse ein
 
 # Kassenbuch
 
-Mit dem Kassenbuch hältst du fest, wie viel **Bargeld** in deiner Kasse liegt: das Wechselgeld zu Beginn, Geld, das dazukommt oder in den Tresor geht, und das Zählen am Ende. Jede Buchung ist – wie ein Verkauf – ein eigener Beleg, den die [Cloud-TSE](./integrationen/cloud-tse.md) signiert. So passt der Bargeldbestand im [Kassenabschluss](./kassen-nachschau.md#abschluss) zu dem, was wirklich in der Kasse liegt.
+Mit dem Kassenbuch hältst du fest, wie viel **Bargeld** in deiner Kasse liegt: das Wechselgeld zu Beginn, Geld, das dazukommt oder in den Tresor geht, und das Zählen am Ende. Jede Buchung ist – wie ein Verkauf – ein eigener Beleg; mit aktiver [Cloud-TSE](./integrationen/cloud-tse.md) signiert die TSE ihn. So passt der Bargeldbestand im [Kassenabschluss](./kassen-nachschau.md#abschluss) zu dem, was wirklich in der Kasse liegt.
 
 :::info[Nur mit Bargeld]
 Das Kassenbuch gibt es nur, wenn deine Organisation Bargeld annehmen darf: in der [Betriebsart](./betriebsarten.md) **Alle Funktionen** (in Deutschland mit aktiver Cloud-TSE) oder **Alle Funktionen (Bestand)**. In den Betriebsarten **Bargeldlos** und **Nur Bons** ist der Menüpunkt ausgeblendet.
@@ -43,7 +43,7 @@ Stimmt die gezählte Summe genau, wird nur der Kassensturz festgehalten – ein 
 
 ## In der Verwaltung {/* #verwaltung */}
 
-Als Admin siehst du unter **Kassenbuch** in der Seitenleiste den Kassenbestand eines **Geschäftstags** (6 bis 6 Uhr): den **Soll-Bestand ganze Kasse**, den Bestand **Je Gerät** und alle **Buchungen** mit Zeit, Gerät, Art, Betrag, Gezählt / Soll, Notiz und Bediener. Unter **Geschäftstag** wechselst du zu einem früheren Tag, **Heute** führt zurück.
+Als Admin siehst du in der Seitenleiste unter **Bezahlen → Kassenbuch** den Kassenbestand eines **Geschäftstags** (6 bis 6 Uhr): den **Soll-Bestand ganze Kasse**, den Bestand **Je Gerät** und alle **Buchungen** mit Zeit, Gerät, Art, Betrag, Gezählt / Soll, Notiz und Bediener. Unter **Geschäftstag** wechselst du zu einem früheren Tag, **Heute** führt zurück.
 
 ![Kassenbuch in der Verwaltung](/img/screens/de/cashbook.png)
 

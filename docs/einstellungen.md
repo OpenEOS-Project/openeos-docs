@@ -6,7 +6,10 @@ description: Persönliche Einstellungen und Organisationseinstellungen verwalten
 
 # Einstellungen
 
-Unter **Einstellungen** verwaltest du deine persönlichen Daten sowie die Einstellungen deiner Organisation. Du erreichst sie über das Menü unter deinem Namen unten links in der Seitenleiste. Der Bereich ist in zwei Reiter gegliedert: **Persönlich** und **Organisation**.
+Unter **Einstellungen** verwaltest du deine persönlichen Daten sowie die Einstellungen deiner Organisation. Der Bereich ist in zwei Reiter gegliedert: **Persönlich** und **Organisation**. Du erreichst ihn auf zwei Wegen:
+
+- **Einstellungen** in der Seitenleiste (Gruppe **Organisation**) öffnet direkt den Reiter **Organisation**.
+- **Persönliche Einstellungen** im Menü unter deinem Namen unten links öffnet den Reiter **Persönlich**.
 
 Jeder Unterreiter besteht aus Karten mit demselben Kopf: einem Symbol, dem Titel und einer kurzen Erklärung, was du dort einstellst.
 
@@ -43,7 +46,7 @@ Grundlegende Informationen deiner Organisation:
 - **Logo** – wird auf der öffentlichen [Helferplan-Seite](./schichtplaene.md) und im Shop angezeigt (PNG, JPG oder WEBP, max. 5 MB).
 - **Name** – erscheint auf Rechnungen und Bons.
 - **Beschreibung** – optionaler Zusatztext.
-- **Keine Umsatzsteuer** – für Vereine und Kleinunternehmer nach § 19 UStG. Ist die Option an, tragen alle Produkte 0 % und es gibt keine Steuersatz-Auswahl. Kassenbon, Erstattungsbeleg und Pfandrückgabe tragen dann den Hinweis „Steuerfrei nach § 19 Abs. 1 UStG (Kleinunternehmer)“ und nie einen Steuerbetrag. Erreicht dein Umsatz in OpenEOS 80 % der 100.000-€-Grenze, warnt das Dashboard. Hat deine Organisation schon Vorgänge mit der [Cloud-TSE](./integrationen/cloud-tse.md#kleinunternehmer), wechselst du den Steuerstatus nicht mit diesem Schalter, sondern über **Steuerstatus ändern**: OpenEOS erstellt vorher einen Kassenabschluss.
+- **Keine Umsatzsteuer** – für Vereine und Kleinunternehmer (in Deutschland nach § 19 UStG). Ist die Option an, tragen alle Produkte 0 % und es gibt keine Steuersatz-Auswahl. Kassenbon, Erstattungsbeleg und Pfandrückgabe tragen dann nie einen Steuerbetrag, sondern einen Hinweis: in Deutschland „Steuerfrei nach § 19 Abs. 1 UStG (Kleinunternehmer)“, in anderen Ländern „Steuerbefreit – keine Umsatzsteuer ausgewiesen“. Ist die Option aus, bietet das Produktformular die Steuersätze des Landes deiner Organisation an (siehe [Produkte](./produkte.md#produkt-erstellen)). Erreicht dein Umsatz in OpenEOS 80 % der 100.000-€-Grenze, warnt das Dashboard. Hat deine Organisation schon eine [Cloud-TSE](./integrationen/cloud-tse.md#kleinunternehmer), öffnet der Schalter einen Dialog: Mit **Abschluss erstellen und umstellen** erstellt OpenEOS zuerst einen Kassenabschluss und stellt dann um.
 - **Organisation löschen** – eigene Karte unter den Angaben, nur für Administratoren. Danach ist die Organisation 30 Tage nur lesend nutzbar, damit du alle Daten exportieren kannst; dann wird sie endgültig gelöscht. Vorher kommen E-Mails (Ankündigung, 10 Tage und einen Tag vorher), und bis dahin kannst du die Löschung abbrechen. Mehr dazu unter [Konto, Newsletter und Löschung](./daten-und-loeschung.md#organisation-loeschen).
 
 ![Organisationseinstellungen – Allgemein](/img/screens/de/settings-organisation.png)
@@ -56,7 +59,7 @@ Die Anschrift ist zugleich die Rechnungsanschrift für das [Bezahlen einer Veran
 
 ### Steuerangaben {/* #steuerangaben */}
 
-Unter **Steuerangaben** trägst du **Offizieller Name** (nur wenn er vom Namen der Organisation abweicht), **Steuernummer** und/oder **USt-IdNr.** ein. Eine der beiden Nummern genügt. Für die [Cloud-TSE](./integrationen/cloud-tse.md) sind Steuernummer oder USt-IdNr. zusammen mit der Anschrift unter **Kontakt** Pflicht, siehe [Organisation: Steuerangaben](./organisation.md#steuerangaben).
+Unter **Steuerangaben** trägst du **Offizieller Name** (nur wenn er vom Namen der Organisation abweicht), **Steuernummer** und/oder **USt-IdNr.** ein. Für deutsche Organisationen kommen **Bundesland des Finanzamts** (ergibt sich beim 13-stelligen ELSTER-Format von selbst) und **W-IdNr. (optional)** dazu, außerdem der Block **Mitteilung ans Finanzamt**. Außerhalb Deutschlands genügt eine der beiden Nummern. Für die [Cloud-TSE](./integrationen/cloud-tse.md) in Deutschland sind die **Steuernummer** und die Anschrift unter **Kontakt** Pflicht; die USt-IdNr. ersetzt die Steuernummer dafür nicht, siehe [Organisation: Steuerangaben](./organisation.md#steuerangaben).
 
 ### Betriebsart {/* #betriebsart */}
 
@@ -128,12 +131,12 @@ Frühere Versionen hatten weitere Unterreiter. Diese Einstellungen liegen jetzt 
 
 - **Kassiermodus** (**Sofort kassieren** oder **Auf Deckel buchen**) und die **Tische** legst du je Veranstaltung fest, im Dialog der [Veranstaltung](./veranstaltungen.md). Wie das an der Kasse aussieht, steht unter [Kasse](./kasse.md#senden-oder-kassieren).
 - **SumUp** richtest du als [Integration](./integrationen/sumup.md) ein: unter **Integrationen** aktivieren und danach auf der eigenen Seite **SumUp** konfigurieren.
-- **Rechnungen** findest du unter **Rechnungen** in der Seitenleiste. Die Rechnungsanschrift ist die Anschrift unter [Kontakt](#kontakt).
+- **Rechnungen** findest du unter **Rechnungen** in der Seitenleiste (Gruppe **Organisation**, nur für Admins). Die Rechnungsanschrift ist die Anschrift unter [Kontakt](#kontakt).
 - Den **bargeldlosen Modus** aus dem früheren Unterreiter **Zahlungen** gibt es nicht mehr als eigenen Schalter. Er ist jetzt die Betriebsart **Bargeldlos** unter [Betriebsart](#betriebsart).
 
 ## Rechtliches {/* #rechtliches */}
 
-Im Menü unter deinem Namen unten links steht neben **Einstellungen** der Eintrag **Rechtliches**. Dort findest du:
+**Rechtliches** steht in der Seitenleiste in der Gruppe **Organisation**. Dort findest du:
 
 ![Rechtliches: Verträge, ELSTER-Angaben, Vorlage für den Shop](/img/screens/de/legal.png)
 
@@ -146,7 +149,7 @@ Die geltenden Fassungen von AGB und AVV akzeptierst du bei der Registrierung und
 
 ## Darstellung und Sprache
 
-Schneller als über die Einstellungen geht es über das Menü unter deinem Namen unten links:
+Schneller als über die Einstellungen geht es über das Menü unter deinem Namen unten links. Dort stehen außerdem **Persönliche Einstellungen** und **Abmelden**:
 
 - **Erscheinungsbild:** **Hell**, **Dunkel** oder **System** (folgt deinem Gerät).
 - **Sprache:** **Deutsch** oder **English**.

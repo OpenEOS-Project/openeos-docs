@@ -90,7 +90,7 @@ Mit dem Schalter **Aktiv** (unter **Bearbeiten → Optionen**) pausierst du eine
 | `event.activated` | Eine Veranstaltung wurde [freigeschaltet](../veranstaltungen.md). | `event` | nein |
 | `event.phase_changed` | Eine Veranstaltung wechselt die [Phase](../veranstaltungen.md#phasen), zum Beispiel von Geplant zu Aktiv beim Verkaufsstart. | `event`, `previousPhase`, `phase` | nein |
 | `cash_point_closing.created` | Ein Kassenabschluss wurde erstellt – nur mit [Cloud-TSE](./cloud-tse.md). | `closing` | nein |
-| `product.updated` | Name, Preis, Steuersatz, Kategorie oder der Schalter Aktiv bzw. Verfügbar eines Produkts hat sich geändert. **Nicht** bei Bestandsänderungen durch Verkäufe. | `product`, `changed` | ja¹ (Preis) |
+| `product.updated` | Name, Beschreibung, Preis, Steuersatz, Kategorie oder der Schalter Aktiv bzw. Verfügbar eines Produkts hat sich geändert, oder das Produkt wurde gelöscht. **Nicht** bei Bestandsänderungen durch Verkäufe. | `product`, `changed` | ja¹ (Preis) |
 | `ping` | Nur über [Test senden](#test); nicht abonnierbar. | `webhookId`, `message` | nein |
 
 ¹ In der Betriebsart [Nur Bons](#nur-bons) ohne Beträge und Preise.
@@ -127,7 +127,7 @@ Beträge sind Zahlen in Euro (`currency` ist `EUR`), zum Beispiel `4.5` für 4,5
 
 - **`order.*` und `shop.order.created`** – `data.order` mit `id`, `orderNumber`, `dailyNumber`, `eventId`, `status` (`open`, `in_progress`, `ready`, `completed`, `cancelled`), `paymentStatus` (`unpaid`, `partly_paid`, `paid`, `refunded`), `source` (`pos`, `online`, `qr_order`), `fulfillmentType` (`table_service`, `counter_pickup` oder `null`), `tableNumber`, `isTest`, `currency`, `createdAt`, `completedAt`, `cancelledAt`, `amounts` und `items`.
   - `amounts`: `subtotal`, `taxTotal`, `total`, `paidAmount`, `tipAmount`, `discountAmount`, `refundedAmount`, `pfandTotal` – in [Nur Bons](#nur-bons) `null`.
-  - `items[]`: `id`, `productId`, `productName`, `categoryName`, `quantity`, `unitPrice`, `totalPrice`, `taxRate`, `options` (Liste der gewählten Optionen als Text) und `status` – in Nur Bons ohne die drei Preisfelder.
+  - `items[]`: `id`, `productId`, `productName`, `categoryName`, `quantity`, `unitPrice`, `optionsPrice` (Aufpreis der gewählten Optionen), `totalPrice`, `taxRate`, `options` (Liste der gewählten Optionen als Text) und `status` – in Nur Bons ohne die vier Preisfelder; mit **Gästedaten mitsenden** zusätzlich `notes` (Anmerkung zur Position).
   - `guest` mit `name`, `phone`, `notes` – nur wenn **Gästedaten mitsenden** an ist (siehe [Gästedaten](#gaestedaten)).
 - **`payment.created`** – `data.payment` mit `id`, `orderId`, `orderNumber`, `eventId`, `method`, `provider`, `amount`, `status`, `isTest`, `createdAt`.
 - **`refund.created`** – `data.refund` mit `id`, `refundNumber`, `orderId`, `orderNumber`, `eventId`, `kind` (`cancellation` für ein Storno, `refund` für eine Erstattung), `amount`, `taxTotal`, `pfandAmount`, `tipAmount`, `paymentMethod`, `status` (`completed`, `manual`, `test`), `reasonCode`, `isTest`, `createdAt` und `items[]` mit `productName`, `quantity`, `amount`.
@@ -135,7 +135,7 @@ Beträge sind Zahlen in Euro (`currency` ist `EUR`), zum Beispiel `4.5` für 4,5
 - **`event.activated`** – `data.event` mit `id`, `name`, `startDate`, `endDate`, `status`, `phase`.
 - **`event.phase_changed`** – `data.event` wie oben, dazu `data.previousPhase` und `data.phase`. Mögliche Phasen: `inactive`, `test` (Testmodus), `planned` (Geplant), `active` (Aktiv), `ended` (Beendet).
 - **`cash_point_closing.created`** – `data.closing` mit `id`, `registerId`, `zNr`, `businessDate`, `periodFrom`, `periodTo`, `transactionCount`, `trigger` (`scheduled` oder `manual`), `createdAt`.
-- **`product.updated`** – `data.product` mit `id`, `eventId`, `categoryId`, `name`, `price`, `taxRate`, `isActive`, `isAvailable`, `trackInventory`, `stockQuantity` und `data.changed`, der Liste der geänderten Felder. In Nur Bons ohne `price` und `taxRate`.
+- **`product.updated`** – `data.product` mit `id`, `eventId`, `categoryId`, `name`, `price`, `taxRate`, `isActive`, `isAvailable`, `trackInventory`, `stockQuantity`, `deleted` und `data.changed`, der Liste der geänderten Felder (`name`, `description`, `price`, `taxRate`, `isActive`, `isAvailable`, `categoryId`, `deleted`). In Nur Bons ohne `price` und `taxRate`.
 - **`ping`** – `data.webhookId` und `data.message` (`Test von OpenEOS`).
 
 ### Beispiel: `order.paid` {/* #beispiel-order-paid */}
@@ -183,6 +183,7 @@ Eine bezahlte Bestellung an der Kasse, Webhook ohne Gästedaten:
           "categoryName": "Getränke",
           "quantity": 2,
           "unitPrice": 4.5,
+          "optionsPrice": 0,
           "totalPrice": 9,
           "taxRate": 19,
           "options": [],
@@ -195,6 +196,7 @@ Eine bezahlte Bestellung an der Kasse, Webhook ohne Gästedaten:
           "categoryName": "Essen",
           "quantity": 1,
           "unitPrice": 4,
+          "optionsPrice": 0,
           "totalPrice": 4,
           "taxRate": 7,
           "options": ["mit Senf"],
@@ -206,7 +208,7 @@ Eine bezahlte Bestellung an der Kasse, Webhook ohne Gästedaten:
 }
 ```
 
-Eine bezahlte Bestellung aus dem Online-Shop, Webhook **mit** Gästedaten – der einzige Unterschied ist das Objekt `guest`:
+Eine bezahlte Bestellung aus dem Online-Shop, Webhook **mit** Gästedaten – dazu kommen das Objekt `guest` und bei jeder Position `notes`:
 
 ```json
 {
@@ -249,10 +251,12 @@ Eine bezahlte Bestellung aus dem Online-Shop, Webhook **mit** Gästedaten – de
           "categoryName": "Essen",
           "quantity": 1,
           "unitPrice": 9.5,
+          "optionsPrice": 0,
           "totalPrice": 9.5,
           "taxRate": 7,
           "options": ["ohne Zwiebeln"],
-          "status": "pending"
+          "status": "pending",
+          "notes": "bitte gut durch"
         },
         {
           "id": "e8f9a0b1-c2d3-4e4f-9a5b-6c7d8e9f0a1b",
@@ -261,10 +265,12 @@ Eine bezahlte Bestellung aus dem Online-Shop, Webhook **mit** Gästedaten – de
           "categoryName": "Getränke",
           "quantity": 2,
           "unitPrice": 3,
+          "optionsPrice": 0,
           "totalPrice": 6,
           "taxRate": 19,
           "options": [],
-          "status": "pending"
+          "status": "pending",
+          "notes": null
         }
       ],
       "guest": {
@@ -357,7 +363,7 @@ Der Verkaufsstart: Die Veranstaltung wechselt von Geplant zu Aktiv.
 
 Arbeitet deine Organisation in der [Betriebsart](../betriebsarten.md#nur-bons) **Nur Bons**, gibt es in OpenEOS keine Preise und keine Zahlungen. Das sieht man auch an den Webhooks:
 
-- In Bestellungen ist `amounts` `null`, und die Positionen haben kein `unitPrice`, `totalPrice` und `taxRate`.
+- In Bestellungen ist `amounts` `null`, und die Positionen haben kein `unitPrice`, `optionsPrice`, `totalPrice` und `taxRate`.
 - `product.updated` kommt ohne `price` und `taxRate`.
 - `payment.created` und `refund.created` werden nicht verschickt. `order.paid`, `shop.order.created` und `pfand_return.created` kommen praktisch nicht vor, weil OpenEOS in dieser Betriebsart nicht kassiert und es Shop und Pfand nicht gibt.
 

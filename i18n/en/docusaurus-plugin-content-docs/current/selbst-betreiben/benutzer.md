@@ -55,7 +55,8 @@ On both tabs you choose:
 - without the switch, a **member** — sees only the modules you enable
   individually under **Permissions**
   (Products, Events, Devices, Members, Servers, Shift plans, Discount
-  Vouchers, Deposit (Pfand), Reports, Inventory, Orders (cancel & refund))
+  Vouchers, Deposit (Pfand), Reports, Inventory, Orders (cancel, refund,
+  edit paid orders))
 
 Helpers at the till do not need an account: the till runs via a
 [paired device](../geraete.md), and whoever books there is added as a

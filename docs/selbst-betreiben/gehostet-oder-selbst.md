@@ -18,12 +18,12 @@ E-Mail laufen dort mit deinen eigenen Zugangsdaten.
 | **Kosten** | je Veranstaltung | kostenlos (eigener Server) |
 | **Zertifizierte Cloud-TSE** | ✓ über den Vertrag von OpenEOS | – nicht enthalten, siehe [unten](#cloud-tse) |
 | **Bargeld in Deutschland** | mit aktiver Cloud-TSE | nur mit TSE – siehe [Bargeld und TSE](#bargeld-und-tse) |
-| **Kassenmeldung ans Finanzamt (ELSTER)** | automatisch mit deinem Auftrag | von Hand in Mein ELSTER – oder mit eigener Hersteller-ID, siehe [unten](#kassenmeldung) |
+| **Kassenmeldung ans Finanzamt (ELSTER)** | automatisch mit deinem Auftrag, siehe [Mitteilung ans Finanzamt](../integrationen/cloud-tse.md#mitteilung) | von Hand in Mein ELSTER, siehe [unten](#kassenmeldung) |
 | **Assistent (KI)** | ✓ eingerichtet | mit eigenem Schlüssel für einen KI-Anbieter ([Assistent einrichten](./assistent.md)) |
 | **SumUp (Karte, online)** | ✓ mit deinem SumUp-Konto | ✓ mit deinem SumUp-Konto |
 | **E-Mail** | ✓ eingerichtet | mit eigenem Mailserver (SMTP), sonst ohne Mails ([Benutzer anlegen](./benutzer.md)) |
 | **Herstellerbescheinigung (Betriebsarten)** | ✓ | – du bist selbst Betreiber |
-| **Mehrere Organisationen, Support-Chat, Notfall-Support** | ✓ | – |
+| **Mehrere Organisationen, Support-Anfragen an uns, Notfall-Support** | ✓ | – |
 | **Updates, Sicherung, Betrieb** | machen wir | machst du ([Betrieb](./betrieb.md)) |
 
 ## Cloud-TSE {/* #cloud-tse */}
@@ -42,9 +42,10 @@ ab; wir vermitteln ihn nicht.
 
 Die automatische Mitteilung nach § 146a Abs. 4 AO läuft über die
 ELSTER-Schnittstelle (ERiC). ERiC darf laut Lizenz nicht weitergegeben werden.
-Auf einer eigenen Installation meldet OpenEOS deshalb nur automatisch, wenn
-der Betreiber **selbst bei ELSTER als Softwarehersteller registriert** ist
-und eine eigene Hersteller-ID einrichtet.
+Eine eigene Installation meldet deshalb nicht automatisch. Das ginge nur,
+wenn der Betreiber **selbst bei ELSTER als Softwarehersteller registriert**
+ist und ERiC mit eigener Hersteller-ID einbindet; eine fertige Einstellung
+dafür gibt es derzeit nicht.
 
 Sonst meldest du von Hand in [Mein ELSTER](https://www.elster.de/eportal/start):
 Die Werte dafür stehen in OpenEOS auf der Seite **Angaben für die

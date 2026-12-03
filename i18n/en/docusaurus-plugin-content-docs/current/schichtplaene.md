@@ -8,7 +8,7 @@ description: Create shift plans, generate shifts, publish them, and let voluntee
 
 With **Shift plans** you organize the volunteers for your event. You create jobs (e.g. bar, grill, setup/teardown), generate shifts from them, and publish a **public volunteer link** that lets helpers sign themselves up for open slots.
 
-You'll find this section under **Shift plans** in the sidebar.
+You'll find this section under **Shift plans** in the sidebar, in the group of the selected event. The list still shows the shift plans of all events.
 
 ![Shift plans overview](/img/screens/en/shifts.png)
 

@@ -18,12 +18,12 @@ assistant, SumUp and email work there with your own credentials.
 | **Cost** | per event | free (your own server) |
 | **Certified cloud TSE** | ✓ via the OpenEOS contract | – not included, see [below](#cloud-tse) |
 | **Cash in Germany** | with an active cloud TSE | only with a TSE – see [Cash and TSE](#bargeld-und-tse) |
-| **Till notification to the tax office (ELSTER)** | automatic with your mandate | manually in Mein ELSTER – or with your own manufacturer ID, see [below](#kassenmeldung) |
+| **Till notification to the tax office (ELSTER)** | automatic with your mandate, see [Notification to the tax office](../integrationen/cloud-tse.md#mitteilung) | manually in Mein ELSTER, see [below](#kassenmeldung) |
 | **Assistant (AI)** | ✓ set up | with your own key for an AI provider ([Setting up the assistant](./assistent.md)) |
 | **SumUp (card, online)** | ✓ with your SumUp account | ✓ with your SumUp account |
 | **Email** | ✓ set up | with your own mail server (SMTP), otherwise without emails ([Creating users](./benutzer.md)) |
 | **Manufacturer's certificate (operating modes)** | ✓ | – you are the operator yourself |
-| **Several organizations, support chat, emergency support** | ✓ | – |
+| **Several organizations, support requests to us, emergency support** | ✓ | – |
 | **Updates, backups, operation** | done by us | done by you ([Operation](./betrieb.md)) |
 
 ## Cloud TSE {/* #cloud-tse */}
@@ -41,10 +41,11 @@ yourself; we do not broker it.
 ## Till notification to the tax office {/* #kassenmeldung */}
 
 The automatic notification under § 146a (4) AO runs via the ELSTER interface
-(ERiC). Its licence does not allow passing ERiC on. On your own installation
-OpenEOS therefore only notifies automatically if the operator is **registered
-with ELSTER as a software manufacturer** and sets up their own manufacturer
-ID.
+(ERiC). Its licence does not allow passing ERiC on. Your own installation
+therefore does not notify automatically. That would only work if the operator
+is **registered with ELSTER as a software manufacturer** and integrates ERiC
+with their own manufacturer ID; there is currently no ready-made setting for
+this.
 
 Otherwise you report manually in [Mein ELSTER](https://www.elster.de/eportal/start):
 OpenEOS shows the values on the page **Details for the tax office

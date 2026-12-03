@@ -8,7 +8,7 @@ description: Schichtpläne erstellen, Schichten generieren, veröffentlichen und
 
 Mit **Schichtplänen** organisierst du die Helferinnen und Helfer deiner Veranstaltung. Du legst Arbeiten (z. B. Theke, Grill, Auf- und Abbau) an, erzeugst daraus Schichten und veröffentlichst einen **öffentlichen Helfer-Link**, über den sich Helfer selbst in freie Schichten eintragen.
 
-Du findest den Bereich über **Schichtpläne** in der Seitenleiste.
+Du findest den Bereich über **Schichtpläne** in der Seitenleiste, in der Gruppe der gewählten Veranstaltung. Die Liste zeigt trotzdem die Schichtpläne aller Veranstaltungen.
 
 ![Schichtpläne-Übersicht](/img/screens/de/shifts.png)
 

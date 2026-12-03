@@ -58,8 +58,8 @@ In beiden Reitern wählst du:
 - ohne den Schalter ein **Mitglied** — sieht nur die Module, die du unter
   **Berechtigungen** einzeln freischaltest
   (Produkte, Veranstaltungen, Geräte, Mitglieder, Bedienungen, Schichtpläne,
-  Rabatt-Bons, Pfand, Auswertung, Inventur, Bestellungen (stornieren &
-  erstatten))
+  Rabatt-Bons, Pfand, Auswertung, Inventur, Bestellungen (stornieren,
+  erstatten, bezahlte ändern))
 
 Für Helfer an der Kasse brauchst du kein Konto: Die Kasse läuft über ein
 [gekoppeltes Gerät](../geraete.md), und wer dort bucht, legst du als

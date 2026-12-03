@@ -14,7 +14,7 @@ Products always belong to an event. If none is active, the notice "No active eve
 
 ![Products overview](/img/screens/en/products.png)
 
-## Creating a product
+## Creating a product {/* #produkt-erstellen */}
 
 1. Click **Create product** (plus icon) at the top right.
 2. Fill in the fields:
@@ -22,7 +22,7 @@ Products always belong to an event. If none is active, the notice "No active eve
    - **Category** (required) — assign the product to a [category](./kategorien.md); the plus next to it creates a new one right away
    - **Description** — optional additional text (e.g. "Freshly tapped")
    - **Price** (required)
-   - **VAT** — standard rate, reduced rate or **0% (not taxable)**, e.g. for donations or membership fees. If your organization does not charge VAT (small business), there is only **0% (tax-exempt, small business)**.
+   - **VAT** — the rates of your [organization's country](./betriebsarten.md#land): standard rate, reduced rates for food and drinks (Germany 19% and 7%, Austria 20% and 10%, Switzerland 8.1% and 2.6%) or **0% (not taxable)**, e.g. for donations or membership fees. Countries without stored rates only get 0%. If your organization does not charge VAT (**No VAT** switch), there is only **0% (tax-exempt, small business)**.
    - **Station** — leave empty to use the [station](./standorte.md) of the category
    - **Deposit type** — optional, see [Deposits](./pfand.md)
 3. Optional: choose a **product icon** or upload an **image** (see [Icons and images](#icons)).
@@ -36,7 +36,7 @@ Products always belong to an event. If none is active, the notice "No active eve
 
 The table shows the **Name**, **Category**, **Price**, **Stock**, and **Status** (*Available*, *Unavailable*, *Out of stock* or *Inactive*) for each product. Use the icons at the end of each row to **edit** a product, **adjust its stock** (only with stock tracking) or **delete** it. The **star** in the row makes a product a favorite or removes it again.
 
-At the top right above the list there are three icons: **Edit categories** (see [Categories](./kategorien.md)), **Import** (see [Importing products](#importing-products)) and **Create product**.
+At the top right above the list there are the icons **Edit categories** (see [Categories](./kategorien.md)), **Take over from event** (see [below](#aus-veranstaltung)), **Import** (see [Importing products](#importing-products)), **Export as CSV** (see [below](#csv-export)) and **Create product**. The label shows when you hover over an icon. Above the page you switch between the **Products** and **Categories** tabs.
 
 ## Favorites {/* #favoriten */}
 

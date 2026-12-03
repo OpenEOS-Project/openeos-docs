@@ -39,7 +39,7 @@ On a [self-hosted installation](../selbst-betreiben/intro.md) without a contract
 
 ## Add it when you buy an event {/* #automatisch */}
 
-You add the cloud TSE explicitly when you buy an event: in the operating mode **All features** the payment dialog asks *With cloud TSE (legally compliant cash)?* – **No, without cloud TSE** is preselected. Only with **Yes, with cloud TSE** does OpenEOS switch the **Cloud TSE** integration on by itself on activation (paid, on invoice or waived by support); afterwards the **Cloud TSE** page says *Switched on automatically when you bought “…”*. Without a yes there is no TSE and no surcharge – your tills take card and online payments, but no cash. The TSE itself is set up for the first event day (see [Setup](#einrichtung)) – right away if the event is already running.
+You add the cloud TSE explicitly when you buy an event: in the operating mode **All features** the payment dialog asks *With cloud TSE (legally compliant cash)?* – **No, without cloud TSE** is preselected. Only with **Yes, with cloud TSE** does OpenEOS switch the **Cloud TSE** integration on by itself on activation (paid or waived by support); afterwards the **Cloud TSE** page says *Switched on automatically when you bought “…”*. Without a yes there is no TSE and no surcharge – your tills take card and online payments, but no cash. The TSE itself is set up for the first event day (see [Setup](#einrichtung)) – right away if the event is already running.
 
 - **All features (existing):** the same question. With **Yes** your operating mode becomes **All features** on activation and the TSE follows automatically. With **No** nothing changes.
 - **Cashless:** you can switch to **All features** at any time. If an event you bought **with the cloud TSE** is coming up, OpenEOS switches the integration on by itself (see [Operating modes](../betriebsarten.md#alle-funktionen)).
@@ -55,7 +55,7 @@ You add the cloud TSE explicitly when you buy an event: in the operating mode **
 - On the **last day of the month at 8 pm** (German time) OpenEOS deactivates the TSE. Before that it collects the final export and closes the finished business days (cash point closing). The TSE exports the rest itself on deactivation; OpenEOS collects and archives it.
 - The **Cloud TSE** page shows the date under **Automatic deactivation**. The admins get an e-mail after the deactivation.
 - Afterwards your tills in Germany accept **no cash** until the next paid event starts. For it, OpenEOS automatically sets up a **new TSE** with a new serial number. Receipts and exports of the old TSE stay available.
-- **Next event within the next 3 months:** if your next **paid event** (paid or unlocked on invoice) starts in one of the **next three calendar months**, the TSE simply stays active instead of being deactivated and set up again. Serial number and till stay the same.
+- **Next event within the next 3 months:** if your next **paid event** starts in one of the **next three calendar months**, the TSE simply stays active instead of being deactivated and set up again. Serial number and till stay the same.
   - **Why:** a new TSE costs a one-time 10 € activation with our provider, every active month 3.90 €. Bridging one or two months without an event is cheaper than a new TSE. OpenEOS bears these idle months – **you are not charged for them**.
   - **Examples** (event in November): next event in December, January or February → the TSE stays active until then. Next event only in March → the TSE is deactivated at the end of November, and OpenEOS sets up a new one for March.
   - The decision is made **again every month** on the last day of the month at 8 pm. An event booked on that day still counts if it is paid or unlocked by then.
@@ -107,10 +107,10 @@ The page then shows **Setup failed** with the error. **Try again** starts it onc
 
 ![Cloud TSE active](/img/screens/en/integrations-tse.png)
 
-- **Cloud TSE**: status (**Active** or **Disrupted**), serial number (shortened, with copy button), the till (client ID `OEOS-…`), product, storage, signatures this month, certificate expiry and the last export.
+- **Cloud TSE**: status (**Active** or **Disrupted**), serial number (shortened, with copy button), the till (client ID `OEOS-…`), product, the **automatic deactivation** at the end of the month, storage, signatures this month, certificate expiry and the last export.
 - **Outage log**: periods in which the TSE did not sign.
 - **Transactions**: all signed, failed and training transactions. Click one to see the TSE data with QR code, just like on the receipt.
-- **Cash register inspection**: DSFinV-K and TSE export for a period, the cash point closings and the former tip setting (only for older transactions, see [Tips](../trinkgeld.md#bestand)) – see [Cash register inspection and DSFinV-K](../kassen-nachschau.md).
+- **Cash audit (Kassen-Nachschau)**: DSFinV-K and TSE export for a period and how tips appear in the export; below it the **Cash register closings** – see [Cash register inspection and DSFinV-K](../kassen-nachschau.md).
 - **Exports**: the archived TSE data for download.
 - **Danger zone**: deactivate the TSE permanently.
 
@@ -235,7 +235,7 @@ As long as automatic notification is not available yet – or if you revoked the
 
 ### Self-hosted installations {/* #mitteilung-selbst-betrieben */}
 
-On a [self-hosted installation](../selbst-betreiben/intro.md) OpenEOS only submits the notification if the operator is **registered with ELSTER as a software manufacturer** and sets up their own credentials for the ELSTER interface (ERiC) – the interface used by openeos.de must not be passed on. Without that registration you [notify yourself in Mein ELSTER](#mitteilung-manuell); the **Details for the tax office notification (ELSTER)** page is available there too.
+A [self-hosted installation](../selbst-betreiben/intro.md) does not notify automatically: that would need the operator's **own registration with ELSTER as a software manufacturer** and their own integration of the ELSTER interface (ERiC) – the interface used by openeos.de must not be passed on, and there is no ready-made setting for it. So you [notify yourself in Mein ELSTER](#mitteilung-manuell); the **Details for the tax office notification (ELSTER)** page is available there too.
 
 ### Tax number formats {/* #steuernummer-formate */}
 
@@ -266,7 +266,7 @@ OpenEOS does not verify the check digit – ELSTER does that on submission.
 
 OpenEOS collects the TSE data **every night** (TAR file according to TR-03153) and archives it for **ten years** – as well as the DSFinV-K exports, training transactions and the data on outages. Under **Exports** you see the period, size and checksum (SHA-256) of each export. In addition, every business day gets a **cash point closing** with the DSFinV-K export.
 
-If the tax office comes for a **cash register inspection** (Kassen-Nachschau) or audit, download the **DSFinV-K export** and the **TSE export (TAR)** for the period in the **Cash register inspection** section. What exactly to hand over is described in [Cash register inspection and DSFinV-K](../kassen-nachschau.md).
+If the tax office comes for a **cash register inspection** (Kassen-Nachschau) or audit, download the **DSFinV-K export** and the **TSE export (TAR)** for the period in the **Cash audit (Kassen-Nachschau)** section. What exactly to hand over is described in [Cash register inspection and DSFinV-K](../kassen-nachschau.md).
 
 ## Small businesses and tax status {/* #kleinunternehmer */}
 

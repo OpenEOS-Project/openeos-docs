@@ -6,7 +6,7 @@ description: Install the printer agent (Windows installer, Linux), its window an
 
 # Printers
 
-The **Printers** section is where you connect your receipt printers to OpenEOS and decide how and where things get printed. The section has three tabs: **Printers**, **Templates** and **Print Workflows**.
+The **Printers** section (sidebar, group **Till & devices**) is where you connect your receipt printers to OpenEOS and decide how and where things get printed. The section has three tabs: **Printers**, **Templates** and **Print Workflows**.
 
 OpenEOS prints on common **ESC/POS receipt printers** — Epson, Star, Bixolon and most no-name devices with 58 or 80 mm paper — via USB or over the network. The link between the printer and OpenEOS is the **printer agent**. This page walks you through once: install the agent, connect it, adopt printers, test print, assign.
 
@@ -68,6 +68,8 @@ cd openeos-printer-agent
 # download openeos-printer-agent-linux-x64 and openeos-printer-agent-ui-linux-x64 into this folder
 sudo ./install.sh --binary ./openeos-printer-agent-linux-x64
 ```
+
+The script asks for the API address; for app.openeos.de just confirm the suggested `https://api.openeos.de/api` with **Enter**. If you run OpenEOS yourself, enter your own or pass it right away with `--server-url https://<your-host>/api`.
 
 Afterwards **OpenEOS Printer Agent** is in the application menu; from the next login on it starts by itself in the notification area. The window is the same as on Windows:
 
@@ -232,6 +234,10 @@ Jobs the agent has already accepted are not lost on a restart; it prints them as
 The page works on a phone as well — handy for a quick check on the day that everything is online:
 
 <img src="/img/screens/de/printers-phone.png" alt="The Printers page on a phone with the agent and printer online" width="320" />
+
+### Notice when tickets are not printing {/* #druckwarnung */}
+
+If tickets have been waiting to print for more than 30 seconds, tickets failed in the last few minutes, or an agent or printer is offline, the **Dashboard** and the **Printers** page show a notice at the top, e.g. "Kitchen offline – 3 tickets waiting". It names the affected printer and what to check; on the dashboard, **Go to printers** leads here (for everyone allowed to manage devices). OpenEOS prints waiting tickets by itself once everything is back; failed ones you reprint at the till from the [order history](./kasse.md#bestellverlauf). The till shows the same as a [print warning](./kasse.md#kopf) in its header.
 
 ## Remove an agent
 

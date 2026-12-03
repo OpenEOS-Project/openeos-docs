@@ -7,12 +7,12 @@ description: So erreichst du den OpenEOS-Support – Anfragen in der App, E-Mail
 
 Fragen, Fehlermeldungen und Wünsche erreichen uns auf zwei Wegen – feste Supportzeiten gibt es nicht:
 
-- **Anfrage in der App:** Menüpunkt **Support** → **Neue Anfrage**. Optional ein Betreff, dann deine Nachricht. Wir antworten in der App und per E-Mail; zu jeder Anfrage bekommst du außerdem eine Eingangsbestätigung per E-Mail.
+- **Anfrage in der App:** Menüpunkt **Hilfe & Support** (unten in der Seitenleiste) → **Neue Anfrage**. Optional ein Betreff, dann deine Nachricht. Wir antworten in der App und per E-Mail; zu jeder Anfrage bekommst du außerdem eine Eingangsbestätigung per E-Mail.
 - **E-Mail** an [hello@openeos.de](mailto:hello@openeos.de).
 
 ### Deine Anfragen
 
-Unter **Support** steht links die Liste deiner Anfragen: **offene oben und hervorgehoben**, darunter die erledigten. Jede Anfrage zeigt ihren Stand, ihre Nummer und wann sich zuletzt etwas getan hat:
+Unter **Hilfe & Support** steht links die Liste deiner Anfragen: **offene oben und hervorgehoben**, darunter die erledigten. Jede Anfrage zeigt ihren Stand, ihre Nummer und wann sich zuletzt etwas getan hat:
 
 | Stand | Bedeutung |
 |---|---|
@@ -21,6 +21,7 @@ Unter **Support** steht links die Liste deiner Anfragen: **offene oben und hervo
 | Wartet auf Rückmeldung | Wir haben geantwortet oder warten auf etwas. |
 | Erledigt | Die Anfrage ist abgeschlossen. |
 | Wird zugestellt | Unser Ticketsystem war kurz nicht erreichbar. Die Nachricht ist gespeichert und geht automatisch raus – du musst nichts tun. |
+| Per E-Mail weitergeleitet | Unser Ticketsystem hat die Nachricht nicht angenommen; sie ging stattdessen per E-Mail an den Support. Du musst nichts tun. |
 
 Ein Klick öffnet den ganzen Verlauf wie in einem Chat: deine Nachrichten rechts, unsere links, Bilder und Anhänge direkt dabei. Unten kannst du antworten – auch auf eine erledigte Anfrage, sie ist dann wieder offen. Antwortest du auf unsere E-Mail, landet das ebenfalls im Verlauf.
 
@@ -42,7 +43,7 @@ Für **kritische Störungen während deiner gebuchten Veranstaltung** gibt es zu
 
 **Wo du die Nummer findest:** Sobald deine Organisation eine Veranstaltung gebucht (freigeschaltet) hat, steht die Nummer
 
-- in der App unter **Support**, oben im Kasten **Notfall-Support am Veranstaltungstag**,
+- in der App unter **Hilfe & Support**, oben im Kasten **Notfall-Support am Veranstaltungstag**,
 - im **Dashboard** und bei den **Veranstaltungen**, solange die Veranstaltung „Geplant“ oder „Aktiv“ ist,
 - an der **Kasse** im Menü (☰ → **Notfall-Support**), während die Veranstaltung echt verkauft – auf Tablet oder Handy rufst du von dort direkt an,
 - in der **Buchungsbestätigung** per E-Mail.
@@ -53,7 +54,7 @@ Nach dem Ende der Veranstaltung (einschließlich der [Kulanzzeit](./veranstaltun
 Die Nummer ist für Störungen gedacht, die deinen Verkauf am Veranstaltungstag stoppen. Fragen zur Einrichtung, Wünsche und alles, was warten kann, stell bitte als Anfrage im Support oder schreib per E-Mail – so bleibt die Leitung frei für Vereine, bei denen gerade die Kasse steht.
 :::
 
-Vor Ort kommen wir nicht vorbei; wir helfen per Telefon, über den Support in der App und per E-Mail. Die Reaktionszeiten stehen in unseren [AGB](https://openeos.de/agb) (Ziffer 18).
+Vor Ort kommen wir nicht vorbei; wir helfen per Telefon, über den Support in der App und per E-Mail. Die Reaktionszeiten stehen in unseren [AGB](https://openeos.de/agb) (Ziffer 5.7).
 
 :::note[Eigene Installation]
 Betreibst du OpenEOS selbst, gibt es den Notfall-Support von LUXCODE nicht. Der Betreiber einer Installation kann eine eigene Nummer hinterlegen (`OPERATOR_EMERGENCY_PHONE`); ohne sie zeigt die App keinen Notfall-Support an.

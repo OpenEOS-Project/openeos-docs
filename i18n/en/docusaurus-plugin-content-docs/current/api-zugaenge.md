@@ -14,7 +14,7 @@ Every endpoint a token can reach is in the [API reference](/en/api) – each wit
 
 If you want OpenEOS to notify you as soon as something happens – for example when an order is paid – instead of your script asking over and over, use [webhooks](./integrationen/webhooks.md).
 
-## Creating an access token {/* #creating-a-token */}
+## Creating an access token {/* #token-anlegen */}
 
 1. Sign in as an **administrator** of the organization.
 2. Open **Settings → Organization → Access**.

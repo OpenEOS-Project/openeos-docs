@@ -25,22 +25,23 @@ What you see after switching on depends on two settings: the device's **service 
 
 If the till is set to **Shared till**, the PIN screen "Who is serving?" comes first — see [Signing in and locking](#pin-und-sperre).
 
-## The header
+## The header {/* #kopf */}
 
 The top bar always shows the same things:
 
 - **On the left** the name of the till and — if the device has a [default area](./geraete.md#standardbereich) — that area, e.g. "Till 3 · Zelt A". Below it the organization and the running event. On phones the logo is smaller and the event is dropped; what doesn't fit ends with "…".
 - **Table** — in the order view a green pill shows who you are booking for: "Table A10", "Counter" or "To go". Tapping it opens [Choose table](#tisch-wechseln).
 - **Status** — a dot: green **Online**, yellow **Connecting …** or **No live data**, red with a crossed-out Wi-Fi icon **Offline**. Next to it the till's receipt printer, e.g. "Printer Bar" (or "Printer Bar offline"), if one is assigned, and the time. On narrower screens only the dot remains.
+- **Print warning** — if tickets have been waiting to print for more than 30 seconds or some have failed, a printer icon with a number appears next to the status, e.g. "2 tickets waiting" or "1 ticket not printed". Tapping it opens the [order history](#bestellverlauf), where you reprint tickets. If only the printer or the printer agent is offline, waiting tickets print by themselves once it is back (see [Printers](./drucker.md#druckwarnung)).
 - **Menu** (the three lines) — **Order history**, **Open orders**, **Deposit return**, [Cash book](#kassenbuch), **Open cash drawer**, [Hand over table](#tisch-uebergeben), [Emergency support](#notfall-support), [Appearance](#darstellung), **Source code (AGPL-3.0)** and **Sign out device**. Only what is set up for this till and what the signed-in person is allowed to do appears.
 - **Server** — on a shared till or with a fixed server, a chip with the color and short name of whoever is signed in. Tapping it opens [My running total](./bedienungen.md#zwischenstand), and for a shift lead also [Settle](./bedienungen.md#abrechnen). On a shared till it also offers **Switch**, **Lock** and **Sign out**.
 
 Below the header there is at most **one** notice, the most important first:
 
 1. "Event ended – only settle open orders" after sales have ended,
-2. "Test operation – sales don't count. Real sales from … at …" while the event is **Planned**, or "Test mode – sales don't count and are deleted on activation" in test mode (shortened on phones),
+2. "Test operation – sales don't count. Real sales from … at …" while the event is **Planned**, or "Test mode – sales don't count and are deleted on activation" in test mode (shortened on phones); in the [demo event](./veranstaltungen.md#demo) it reads "Demo event in test mode – sample data, sales don't count" instead,
 3. "No connection – sending and checkout work again once the till is online.",
-4. "TSE failed – you can keep selling, the receipt will be marked.",
+4. "TSE unreachable – you can keep selling, the receipt will be marked “Beleg ohne Signatur” (receipt without signature).",
 5. "Cash blocked – without an active TSE this till accepts no cash. Card and online keep working." if the Cloud TSE is missing in Germany in "All features",
 6. "Orders only – no checkout here. Payment happens outside OpenEOS." in the [Orders only](./betriebsarten.md#nur-bons) operating mode.
 

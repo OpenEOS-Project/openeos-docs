@@ -14,7 +14,7 @@ Produkte gehören immer zu einer Veranstaltung. Ist keine aktiv, erscheint der H
 
 ![Produktübersicht](/img/screens/de/products.png)
 
-## Produkt erstellen
+## Produkt erstellen {/* #produkt-erstellen */}
 
 1. Klicke oben rechts auf **Produkt erstellen** (Plus-Symbol).
 2. Fülle die Felder aus:
@@ -22,7 +22,7 @@ Produkte gehören immer zu einer Veranstaltung. Ist keine aktiv, erscheint der H
    - **Kategorie** (Pflicht) – Zuordnung zu einer [Kategorie](./kategorien.md); über das Plus daneben legst du direkt eine neue an
    - **Beschreibung** – optionaler Zusatz (z. B. „Frisch gezapft“)
    - **Preis** (Pflicht)
-   - **Mehrwertsteuer** – Regelsatz, ermäßigter Satz oder **0 % (nicht steuerbar)**, etwa für Spenden oder Mitgliedsbeiträge. Weist deine Organisation keine Umsatzsteuer aus (Kleinunternehmer), gibt es nur **0 % (steuerfrei, § 19 UStG)**.
+   - **Mehrwertsteuer** – die Sätze des [Landes deiner Organisation](./betriebsarten.md#land): Regelsatz, ermäßigte Sätze für Speisen und Getränke (in Deutschland 19 % und 7 %, in Österreich 20 % und 10 %, in der Schweiz 8,1 % und 2,6 %) oder **0 % (nicht steuerbar)**, etwa für Spenden oder Mitgliedsbeiträge. Für Länder ohne hinterlegte Sätze gibt es nur 0 %. Weist deine Organisation keine Umsatzsteuer aus (Schalter **Keine Umsatzsteuer**), gibt es nur **0 % (steuerfrei, Kleinunternehmer)**.
    - **Standort** – leer lassen, dann gilt der [Standort](./standorte.md) der Kategorie
    - **Pfand-Typ** – optional, siehe [Pfand](./pfand.md)
 3. Optional: Wähle ein **Produkt-Icon** oder lade ein **Bild hoch** (siehe [Icons und Bilder](#icons)).
@@ -36,7 +36,7 @@ Produkte gehören immer zu einer Veranstaltung. Ist keine aktiv, erscheint der H
 
 Die Tabelle zeigt pro Produkt **Name**, **Kategorie**, **Preis**, **Bestand** und **Status** (*Verfügbar*, *Nicht verfügbar*, *Ausverkauft* oder *Inaktiv*). Über die Symbole am Zeilenende **bearbeitest** du ein Produkt, **passt den Bestand an** (nur mit Bestandsverfolgung) oder **löschst** es. Der **Stern** in der Zeile macht ein Produkt zum Favoriten oder nimmt es wieder heraus.
 
-Oben rechts über der Liste stehen drei Symbole: **Kategorien bearbeiten** (siehe [Kategorien](./kategorien.md)), **Importieren** (siehe [Produkte importieren](#produkte-importieren)) und **Produkt erstellen**.
+Oben rechts über der Liste stehen die Symbole **Kategorien bearbeiten** (siehe [Kategorien](./kategorien.md)), **Aus Veranstaltung übernehmen** (siehe [unten](#aus-veranstaltung)), **Importieren** (siehe [Produkte importieren](#produkte-importieren)), **Als CSV exportieren** (siehe [unten](#csv-export)) und **Produkt erstellen**. Die Beschriftung zeigt sich, wenn du mit der Maus darüberfährst. Über der Seite wechselst du zwischen den Reitern **Produkte** und **Kategorien**.
 
 ## Favoriten {/* #favoriten */}
 

@@ -31,23 +31,24 @@ Die Marken selbst – Papier, Plastikchips, Bons – besorgt ihr wie bisher selb
 
 ## Markentypen anlegen {/* #einrichten */}
 
-Öffne **Wertmarken** in der Seitenleiste (bei Produkten und Pfand) und lege einen Markentyp an. Dafür brauchst du die Berechtigung **Produkte** (siehe [Mitglieder](./mitglieder.md)).
+Öffne **Wertmarken** in der Seitenleiste (Gruppe **Bezahlen**, bei Pfand und Rabatt-Bons) und lege einen Markentyp an. Dafür brauchst du die Berechtigung **Produkte** (siehe [Mitglieder](./mitglieder.md)).
 
 | Feld | Bedeutung |
 |---|---|
 | **Name** | So heißt die Marke an der Kasse und auf dem Beleg, z. B. „2-€-Marke“, „Getränkemarke“. |
 | **Nennwert (€)** | Verkaufspreis und Einlösewert zugleich, z. B. 2,00 €. |
 | **Farbe** | Erkennungsfarbe an der Kasse – am besten dieselbe wie die der echten Marke. |
-| **Art** | **Mehrzweckgutschein** (Standard) oder **Einzweckgutschein**, siehe [Umsatzsteuer](#umsatzsteuer). |
+| **Art der Marke** | **Mehrzweckgutschein** (Standard) oder **Einzweckgutschein**, siehe [Umsatzsteuer](#umsatzsteuer). |
 | **Steuersatz** | Nur beim Einzweckgutschein: der eine Satz, für den die Marke gilt, z. B. 19 %. |
 | **Veranstaltung** | Optional. Leer gilt die Marke für alle Veranstaltungen der Organisation. |
-| **Kategorien / Artikel** | Optional, nur mit Veranstaltung: Die Marke gilt nur für diese Artikel, etwa eine „Essensmarke“ für den Grillstand. |
-| **Rücktausch erlaubt** | Standard aus. Nur wenn an, kann die Kasse diese Marke gegen Bargeld zurücknehmen, siehe [Rücktausch](#ruecktausch). |
+| **Einlösbar für** | **Alle Artikel** oder, nur mit Veranstaltung, **Nur ausgewählte Kategorien und Artikel**: Die Marke gilt nur für diese Artikel, etwa eine „Essensmarke“ für den Grillstand. |
+| **Rücktausch erlauben** | Standard aus. Nur wenn an, kann die Kasse diese Marke gegen Bargeld zurücknehmen, siehe [Rücktausch](#ruecktausch). |
 | **Aktiv** | Nur aktive Markentypen erscheinen an der Kasse. |
+| **Reihenfolge** | Kleinere Zahlen stehen an der Kasse weiter vorn. |
 
 Gut zu wissen:
 
-- **Sind schon Marken im Umlauf**, bleiben **Nennwert**, **Art** und **Steuersatz** fest (beim Einzweckgutschein auch die Artikelauswahl). Name, Farbe, Aktiv und Rücktausch kannst du immer ändern. Brauchst du einen anderen Wert, lege einen neuen Markentyp an.
+- **Sind schon Marken im Umlauf**, bleiben **Nennwert**, **Art** und **Steuersatz** fest (beim Einzweckgutschein auch Veranstaltung und Auswahl). Name, Farbe, Aktiv und Rücktausch kannst du immer ändern. Brauchst du einen anderen Wert, lege einen neuen Markentyp an.
 - **Löschen** geht nur, solange von dem Typ noch keine Marke verkauft oder angenommen wurde. Danach **deaktivierst** du ihn.
 - Ein **organisationsweiter** Markentyp (ohne Veranstaltung) gilt auf jedem Fest, solange er aktiv ist. Wechselt ihr die Marken jede Saison, legt ihr dafür einen neuen Typ an (siehe [Tipps](#tipps)).
 

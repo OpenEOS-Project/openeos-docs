@@ -31,23 +31,24 @@ You get the tokens themselves – paper, plastic chips, tickets – yourself, as
 
 ## Set up token types {/* #einrichten */}
 
-Open **Tokens** in the sidebar (next to products and deposits) and create a token type. You need the **Products** permission for this (see [Members](./mitglieder.md)).
+Open **Tokens** in the sidebar (group **Payments**, next to deposits and discount vouchers) and create a token type. You need the **Products** permission for this (see [Members](./mitglieder.md)).
 
 | Field | Meaning |
 |---|---|
 | **Name** | What the token is called at the till and on the receipt, e.g. "2 € token", "drink token". |
 | **Face value (€)** | Selling price and redemption value at the same time, e.g. €2.00. |
 | **Colour** | Colour shown at the till – ideally the same as the real token. |
-| **Kind** | **Multi-purpose voucher** (default) or **single-purpose voucher**, see [VAT](#umsatzsteuer). |
+| **Token type** | **Multi-purpose voucher** (default) or **single-purpose voucher**, see [VAT](#umsatzsteuer). |
 | **VAT rate** | Only for single-purpose vouchers: the one rate the token is valid for, e.g. 19 %. |
 | **Event** | Optional. If empty, the token is valid for all events of the organization. |
-| **Categories / items** | Optional, only with an event: the token only covers these items, e.g. a "food token" for the grill stand. |
-| **Buy-back allowed** | Off by default. Only when on can the till take this token back for cash, see [Buy-back](#ruecktausch). |
+| **Redeemable for** | **All items** or, only with an event, **Selected categories and items only**: the token only covers these items, e.g. a "food token" for the grill stand. |
+| **Allow buyback** | Off by default. Only when on can the till take this token back for cash, see [Buy-back](#ruecktausch). |
 | **Active** | Only active token types appear at the till. |
+| **Order** | Lower numbers come first at the till. |
 
 Good to know:
 
-- **Once tokens are in circulation**, **face value**, **kind** and **VAT rate** are locked (for a single-purpose voucher also the item selection). You can always change name, colour, active and buy-back. If you need a different value, create a new token type.
+- **Once tokens are in circulation**, **face value**, **kind** and **VAT rate** are locked (for a single-purpose voucher also the event and selection). You can always change name, colour, active and buy-back. If you need a different value, create a new token type.
 - **Deleting** only works while no token of the type has been sold or accepted. After that you **deactivate** it.
 - An **organization-wide** token type (without an event) is valid at every event as long as it is active. If you change tokens every season, create a new type for it (see [Tips](#tipps)).
 

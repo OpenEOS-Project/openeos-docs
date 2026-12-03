@@ -8,6 +8,10 @@ description: Issue a hospitality receipt (Bewirtungsbeleg) at the till – what 
 
 In Germany, anyone who entertains business partners or customers can deduct 70 % of the cost as a business expense – but only with a proper receipt. OpenEOS issues this **hospitality receipt** (Bewirtungsbeleg) at the till: an invoice with its own number, all details printed by the system, followed by blank lines for what the guest adds themselves.
 
+:::info[German rules]
+The rules on this page apply in Germany. The till can issue the receipt in other countries as well; whether it is sufficient proof there is something to check with your tax advisor.
+:::
+
 :::tip[Thanks]
 The idea came from [till-mueller](https://github.com/till-mueller) ([openeos-web#9](https://github.com/OpenEOS-Project/openeos-web/issues/9)).
 :::

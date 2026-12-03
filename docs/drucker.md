@@ -6,7 +6,7 @@ description: Drucker-Agent installieren (Windows-Installer, Linux), Fenster und 
 
 # Drucker
 
-Im Bereich **Drucker** verbindest du deine Bondrucker mit OpenEOS und legst fest, wie und wohin gedruckt wird. Der Bereich hat drei Reiter: **Drucker**, **Vorlagen** und **Bon-Workflows**.
+Im Bereich **Drucker** (Seitenleiste, Gruppe **Kasse & Geräte**) verbindest du deine Bondrucker mit OpenEOS und legst fest, wie und wohin gedruckt wird. Der Bereich hat drei Reiter: **Drucker**, **Vorlagen** und **Bon-Workflows**.
 
 OpenEOS druckt auf gängigen **ESC/POS-Bondruckern** – Epson, Star, Bixolon und die meisten No-Name-Geräte mit 58 oder 80 mm Papier – per USB oder über das Netzwerk. Die Verbindung zwischen Drucker und OpenEOS stellt der **Drucker-Agent** her. Diese Seite führt dich einmal durch: Agent installieren, verbinden, Drucker übernehmen, Testdruck, Zuordnung.
 
@@ -70,6 +70,8 @@ cd openeos-printer-agent
 # openeos-printer-agent-linux-x64 und openeos-printer-agent-ui-linux-x64 hierher herunterladen
 sudo ./install.sh --binary ./openeos-printer-agent-linux-x64
 ```
+
+Das Skript fragt nach der Adresse der API; für app.openeos.de bestätigst du den Vorschlag `https://api.openeos.de/api` mit **Enter**. Betreibst du OpenEOS selbst, trägst du deine eigene ein oder gibst sie gleich mit `--server-url https://<dein-host>/api` an.
 
 Danach findest du **OpenEOS Drucker-Agent** im Anwendungsmenü; nach der nächsten Anmeldung startet es von selbst im Infobereich. Das Fenster ist dasselbe wie unter Windows:
 
@@ -215,7 +217,7 @@ Ein übernommener Drucker druckt erst, wenn etwas an ihn gerichtet wird. Drei St
 
 - **Standorte** – jeder [Standort](./standorte.md) (Küche, Grill, Ausgabe) hat seinen Drucker; dort landen die Küchenbons der Produkte, die über Kategorie oder Produkt zu diesem Standort gehören.
 - **Bon-Workflows** – im Reiter [Bon-Workflows](#bon-workflows) bestimmst du, welche Bon-Arten automatisch gedruckt werden, und kannst je Bon-Art einen festen Drucker setzen.
-- **Kassen-Gerät** – im Reiter **Drucker** eines [Geräts](./geraete.md#drucker) wählst du den **Standarddrucker** der Kasse (für Kassenbons und als Rückfall, wenn kein Standort passt) und unter **Kassenschublade** den Drucker, an dem die Kassenlade hängt.
+- **Kassen-Gerät** – im Reiter **Drucker** eines [Geräts](./geraete.md#drucker) wählst du den **Standarddrucker** der Kasse (für Kassenbons und als Rückfall, wenn kein Standort passt) und unter **Kassenlade** den Drucker, an dem die Lade hängt.
 
 ![Standort anlegen mit ausgewähltem Drucker „Küche“](/img/screens/de/stations-dialog-printer.png)
 
@@ -234,6 +236,10 @@ Aufträge, die der Agent schon angenommen hat, gehen bei einem Neustart nicht ve
 Die Seite funktioniert auch auf dem Telefon – praktisch, um am Festtag kurz nachzusehen, ob alles Online ist:
 
 <img src="/img/screens/de/printers-phone.png" alt="Die Seite „Drucker“ auf dem Telefon mit Agent und Drucker online" width="320" />
+
+### Hinweis, wenn nicht gedruckt wird {/* #druckwarnung */}
+
+Warten Bons länger als 30 Sekunden auf den Druck, sind in den letzten Minuten Bons fehlgeschlagen oder ist ein Agent bzw. Drucker offline, zeigen das **Dashboard** und die Seite **Drucker** oben einen Hinweis, etwa „Küche offline – 3 Bons warten“. Er nennt den betroffenen Drucker und was zu prüfen ist; im Dashboard führt **Zu den Druckern** hierher (für alle, die Geräte verwalten dürfen). Wartende Bons druckt OpenEOS von selbst, sobald alles wieder läuft; fehlgeschlagene druckst du an der Kasse im [Bestellverlauf](./kasse.md#bestellverlauf) nach. Die Kasse zeigt dasselbe als [Druckwarnung](./kasse.md#kopf) im Kopf.
 
 ## Agent entfernen
 

@@ -16,7 +16,7 @@ The page is reserved for **administrators**. Members see neither the catalog nor
 
 ## View and activate an integration
 
-1. Open **Integrations** in the sidebar.
+1. In the sidebar, under **Organization**, click **Integrations**.
 2. Click an integration. A window shows what it does, what you need for it, a few pictures and a link to the matching page in this handbook.
 3. Click **Activate**.
 
@@ -26,7 +26,7 @@ The integration then appears as its own entry directly below **Integrations** in
 
 ## Switching off
 
-Switch an integration off again with **Deactivate**, either in the same window or on its settings page. The sidebar entry disappears and the integration's features are no longer available — for SumUp, card payment at the till.
+Switch an integration off again with **Deactivate**, either in the same window or on its settings page. The sidebar entry disappears and the integration's features are no longer available — for SumUp, card payment at the till and online payment in the shop.
 
 Your settings are kept. If you activate the integration again later, everything is set up as before.
 
@@ -48,8 +48,8 @@ Every card in the catalog shows the state of the integration:
 
 | Integration | Purpose | Status |
 |---|---|---|
-| [SumUp](./sumup.md) | Card payment with SumUp card readers at the till | available |
-| Stripe | Online payments | Coming soon |
+| [SumUp](./sumup.md) | Card payment with SumUp card readers at the till, online payment in the shop and for QR ordering | available |
+| Stripe | Online payments in the shop | Coming soon |
 | [Cloud TSE](./cloud-tse.md) | Fiscal security under the German KassenSichV – required for cash in Germany | Germany only; while it is being rolled out, the catalog lists it as **Coming soon** (see [Coming soon](./cloud-tse.md#bald-verfuegbar)) |
 
 <TseComingSoon />

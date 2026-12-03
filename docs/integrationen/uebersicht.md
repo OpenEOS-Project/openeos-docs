@@ -16,7 +16,7 @@ Die Seite ist **Administratoren** vorbehalten. Mitglieder sehen weder den Katalo
 
 ## Eine Integration ansehen und aktivieren
 
-1. In der Seitenleiste **Integrationen** öffnen.
+1. In der Seitenleiste unter **Organisation** auf **Integrationen** klicken.
 2. Auf eine Integration klicken. Ein Fenster zeigt, was sie kann, was du dafür brauchst, ein paar Bilder und einen Link auf die passende Seite in diesem Handbuch.
 3. Auf **Aktivieren** klicken.
 
@@ -26,7 +26,7 @@ Danach erscheint die Integration als eigener Eintrag direkt unter **Integratione
 
 ## Abschalten
 
-Eine Integration schaltest du im selben Fenster oder auf ihrer Einstellungsseite mit **Deaktivieren** wieder ab. Der Eintrag in der Seitenleiste verschwindet, und die Funktionen der Integration stehen nicht mehr zur Verfügung — bei SumUp etwa die Kartenzahlung an der Kasse.
+Eine Integration schaltest du im selben Fenster oder auf ihrer Einstellungsseite mit **Deaktivieren** wieder ab. Der Eintrag in der Seitenleiste verschwindet, und die Funktionen der Integration stehen nicht mehr zur Verfügung — bei SumUp etwa die Kartenzahlung an der Kasse und die Online-Zahlung im Shop.
 
 Deine Einstellungen bleiben dabei erhalten. Wenn du die Integration später wieder aktivierst, ist alles wie vorher eingerichtet.
 
@@ -48,8 +48,8 @@ Jede Karte im Katalog zeigt, wie es um die Integration steht:
 
 | Integration | Wofür | Stand |
 |---|---|---|
-| [SumUp](./sumup.md) | Kartenzahlung mit SumUp-Kartenlesern an der Kasse | verfügbar |
-| Stripe | Online-Zahlungen | Bald verfügbar |
+| [SumUp](./sumup.md) | Kartenzahlung mit SumUp-Kartenlesern an der Kasse, Online-Zahlung im Shop und bei der QR-Bestellung | verfügbar |
+| Stripe | Online-Zahlungen im Shop | Bald verfügbar |
 | [Cloud-TSE](./cloud-tse.md) | Kassensicherung nach KassenSichV – Voraussetzung für Bargeld in Deutschland | nur Deutschland; solange sie eingeführt wird, steht sie als **Bald verfügbar** im Katalog (siehe [Bald verfügbar](./cloud-tse.md#bald-verfuegbar)) |
 
 <TseComingSoon />

@@ -1,16 +1,19 @@
 ---
 title: SumUp
-description: Kartenzahlung mit SumUp an der Kasse — Integration aktivieren, Zugangsdaten hinterlegen und Kartenleser koppeln.
+description: Kartenzahlung mit SumUp an der Kasse und Online-Zahlung im Shop — Integration aktivieren, Zugangsdaten hinterlegen und Kartenleser koppeln.
 ---
 
 # SumUp
 
-Mit der **SumUp**-Integration nimmst du an der Kasse Kartenzahlungen über dein eigenes SumUp-Konto an. Der Betrag geht direkt an deinen SumUp-Kartenleser, der Gast zahlt dort mit Karte oder Handy, und die Kasse verbucht die Zahlung, sobald sie bestätigt ist.
+Mit der **SumUp**-Integration nimmst du Zahlungen über dein eigenes SumUp-Konto an:
+
+- **an der Kasse:** Der Betrag geht direkt an deinen SumUp-Kartenleser, der Gast zahlt dort mit Karte oder Handy, und die Kasse verbucht die Zahlung, sobald sie bestätigt ist.
+- **im Online-Shop und bei der QR-Bestellung am Tisch** (SumUp Online): Der Gast bezahlt auf der Bezahlseite von SumUp mit Karte, Google Pay oder Apple Pay, siehe [Online-Zahlung](#online).
 
 ## Was du brauchst
 
 - ein **SumUp-Händlerkonto**,
-- einen **SumUp-Kartenleser**, der sich über das Internet koppeln lässt (z. B. **SumUp Solo**),
+- für die Kasse einen **SumUp-Kartenleser**, der sich über das Internet koppeln lässt (z. B. **SumUp Solo**); für die Online-Zahlung brauchst du keinen,
 - **API-Key** und **Merchant Code** aus deinem SumUp-Konto.
 
 :::info[Wo bekomme ich die SumUp-Zugangsdaten?]
@@ -19,7 +22,7 @@ API-Key und Merchant Code findest du in deinem SumUp-Konto im Entwickler- bzw. A
 
 ## 1. Integration aktivieren
 
-1. In der Seitenleiste **Integrationen** öffnen und auf **SumUp** klicken.
+1. In der Seitenleiste unter **Organisation** auf **Integrationen** und dann auf **SumUp** klicken.
 2. Im Fenster auf **Aktivieren** klicken.
 
 In der Seitenleiste erscheint jetzt der Eintrag **SumUp**.
@@ -30,7 +33,7 @@ Auf der Seite **SumUp**:
 
 - **API-Key** – dein SumUp API-Key (Format `sup_sk_…`).
 - **Merchant Code** – dein SumUp Merchant Code (z. B. `MXXXXXXXX`).
-- **Affiliate Key** und **App ID** – optional, nur für den Terminal-Checkout über die Solo Cloud API.
+- **Affiliate Key** und **App ID** – optional, nur für den Terminal-Checkout über die Solo Cloud API (Kartenleser an der Kasse). Die Online-Zahlung braucht nur API-Key und Merchant Code.
 
 Mit **Verbindung testen** prüfst du die Angaben, mit **Speichern** übernimmst du sie. OpenEOS speichert API-Key und Affiliate Key verschlüsselt und zeigt sie danach nur noch gekürzt an (`****1234`).
 
@@ -52,9 +55,15 @@ Im **Testmodus** einer Veranstaltung löst die Kasse keine echten SumUp-Kartenza
 
 ![Kasse mit Kartenzahlung](/img/screens/de/pos-card.png)
 
+## Online-Zahlung im Shop und per QR-Code {/* #online */}
+
+Ist SumUp aktiv und sind API-Key und Merchant Code hinterlegt, bezahlen deine Gäste Bestellungen im [Online-Shop](../veranstaltungen.md#shop-gaeste) und per QR-Code am Tisch vorab über SumUp Online – mit Karte, Google Pay oder Apple Pay. Einen Kartenleser brauchst du dafür nicht. Fehlen die Zugangsdaten, kann der Gast nicht bezahlen und bekommt den Hinweis, sich an den Veranstalter zu wenden.
+
+In der Betriebsart [Nur Bons](../betriebsarten.md#nur-bons) gibt es keine Online-Zahlung. Im **Testmodus** leitet der Shop nicht zu SumUp weiter, sondern bucht eine **Testzahlung** ohne Geld (siehe [Testzahlungen im Testmodus](../betriebsarten.md#testzahlungen)).
+
 ## Abschalten
 
-Mit **Deaktivieren** auf der SumUp-Seite oder im Fenster unter **Integrationen** schaltest du SumUp ab. Die Kartenzahlung verschwindet von der Kasse. Zugangsdaten und gekoppelte Leser bleiben gespeichert und sind nach dem erneuten Aktivieren sofort wieder da.
+Mit **Deaktivieren** auf der SumUp-Seite oder im Fenster unter **Integrationen** schaltest du SumUp ab. Die Kartenzahlung verschwindet von der Kasse, und Shop und QR-Bestellung nehmen keine neuen Online-Zahlungen mehr an. Zugangsdaten und gekoppelte Leser bleiben gespeichert und sind nach dem erneuten Aktivieren sofort wieder da.
 
 :::tip[Kartenzahlung funktioniert nicht?]
 - Ist die Integration unter **Integrationen** als **Aktiv** markiert?

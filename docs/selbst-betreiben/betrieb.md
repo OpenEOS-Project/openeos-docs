@@ -19,10 +19,16 @@ mkdir -p backups
 sudo docker compose exec -T postgres \
   pg_dump --clean --if-exists -U openeos openeos | gzip > backups/db-$(date +%F).sql.gz
 
-# Dateien (Produkt- und Kategoriebilder, Profilbilder, mit Cloud-TSE die TSE-Exporte)
+# Öffentliche Dateien (Produkt- und Kategoriebilder, Profilbilder)
 sudo docker run --rm \
   -v openeos_uploads:/from -v "$PWD/backups":/to alpine \
   tar czf /to/uploads-$(date +%F).tar.gz -C /from .
+
+# Private Ablage (mit Cloud-TSE die TSE-Exporte und das DSFinV-K-Archiv,
+# 10 Jahre aufzubewahren; dazu Speisekarten-Importe des Assistenten)
+sudo docker run --rm \
+  -v openeos_private_storage:/from -v "$PWD/backups":/to alpine \
+  tar czf /to/private-$(date +%F).tar.gz -C /from .
 ```
 
 Sichere zusätzlich die Datei `.env` — ohne
@@ -215,21 +221,18 @@ Danach den API-Dienst neu starten
 
 Mit `OPERATOR_EMERGENCY_PHONE` beim Dienst `api` hinterlegst du eine
 Rufnummer für kritische Störungen, zum Beispiel die deiner Technik. Sie
-erscheint, solange eine Veranstaltung geplant ist oder läuft, im Dashboard,
+erscheint, solange eine aktivierte Veranstaltung geplant ist oder läuft, im Dashboard,
 bei den Veranstaltungen und an der Kasse im Menü unter **Notfall-Support**.
 Leer gelassen erscheint sie nirgends.
 
-## Ticketsystem (optional)
+## Ticketsystem
 
 Die gehostete Version leitet Support-Anfragen aus der App und die Formulare
-der Website als Tickets an [Zammad](https://zammad.org) weiter. Auf einer
-eigenen Installation ist das **aus**, solange `ZAMMAD_URL` und
-`ZAMMAD_TOKEN` leer sind – dann bleibt alles wie bisher. Wer einen eigenen
-Zammad anbinden will, setzt beim Dienst `api` `ZAMMAD_URL` (REST-Adresse,
-z. B. `https://zammad.example.org/api/v1`), `ZAMMAD_TOKEN` (Token eines
-Agenten, der nur die Support-Gruppe sieht) und bei Bedarf `ZAMMAD_GROUP`.
-Alle Variablen und die nötigen Zammad-Trigger stehen in der README der API
-unter „Support über Zammad“.
+der Website als Tickets an [Zammad](https://zammad.org) weiter. Das gehört
+zum gehosteten Support: Auf einer eigenen Installation gibt es den
+Menüpunkt **Hilfe & Support** nicht, und du lässt `ZAMMAD_URL` und `ZAMMAD_TOKEN`
+leer. Die Variablen sind in der README der API unter „Support über Zammad“
+beschrieben.
 
 ## Aufbewahrung und Löschung
 
@@ -259,8 +262,11 @@ nicht dein Server — es betrifft also nur eingeschaltete Mailbenachrichtigungen
 
 ## Hilfe
 
-Der Support-Chat gehört zum gehosteten Angebot und ist hier nicht verfügbar.
+Support-Anfragen an uns (Menüpunkt **Hilfe & Support**) gehören zum gehosteten Angebot;
+auf einer eigenen Installation gibt es den Menüpunkt nicht.
 Für selbst betriebene Installationen:
 
 - **Fehler und Fragen**: [GitHub Issues](https://github.com/OpenEOS-Project)
-- **Handbuch**: die übrigen Kapitel gelten unverändert
+- **Handbuch**: die übrigen Kapitel gelten auch hier – ohne Freischaltung,
+  Abrechnung, Cloud-TSE und automatische Kassenmeldung (siehe
+  [Gehostet oder selbst betreiben](./gehostet-oder-selbst.md))

@@ -137,6 +137,9 @@ services:
       EMAIL_ENABLED: 'false'
     volumes:
       - uploads:/app/uploads
+      # Private storage (menu imports, TSE exports, DSFinV-K archive),
+      # never served publicly – include it in your backups
+      - private_storage:/app/private
     depends_on:
       postgres: { condition: service_healthy }
       redis: { condition: service_healthy }
@@ -157,6 +160,7 @@ volumes:
   postgres_data:
   redis_data:
   uploads:
+  private_storage:
 EOF
 ```
 

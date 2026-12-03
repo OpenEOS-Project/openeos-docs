@@ -26,7 +26,7 @@ Two rules apply to everything that writes:
 
 ## Preparation: create a token
 
-The agent signs in with an API token of your organization. As an **admin**, you create it under **Settings → Organization → Access** – step by step under [API access](./api-zugaenge.md#creating-a-token).
+The agent signs in with an API token of your organization. As an **admin**, you create it under **Settings → Organization → Access** – step by step under [API access](./api-zugaenge.md#token-anlegen).
 
 Give the token a name you will recognize (for example "Claude Desktop") and pick only the scopes the agent needs. The agent sees exactly the tools the token allows:
 

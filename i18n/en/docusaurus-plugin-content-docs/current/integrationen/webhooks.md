@@ -18,7 +18,7 @@ The [REST API](../api-zugaenge.md) and webhooks complement each other:
 | Direction | Your program **asks** OpenEOS (pull) | OpenEOS **notifies** your program (push) |
 | Good for | Reading and changing data whenever you want: maintaining products, fetching reports, exporting orders | Reacting right away when something happens: paid order, refund, phase change |
 | Drawback | Waiting for changes means asking regularly, which uses up the [limits](../api-zugaenge.md#limits) | You need a publicly reachable HTTPS address that accepts requests |
-| Credentials | [API token](../api-zugaenge.md#creating-a-token) (`oeos_…`) | A secret per webhook (`whsec_…`) to verify the signature |
+| Credentials | [API token](../api-zugaenge.md#token-anlegen) (`oeos_…`) | A secret per webhook (`whsec_…`) to verify the signature |
 
 Often you combine both: the webhook tells you **that** something changed; if you need more data or the current state, you fetch it through the API.
 

@@ -1,0 +1,14 @@
+import { call, state, save, login } from './lib.mjs';
+await login();
+const o = state.orgId, a = state.agentId;
+const disc = await call('GET', `/organizations/${o}/printer-agents/${a}/discovered`);
+const find = (n) => disc.find((d) => d.displayName.startsWith(n));
+state.printers ??= {};
+if (!state.printers.kueche) state.printers.kueche = (await call('POST', `/organizations/${o}/printer-agents/${a}/discovered/${find('EPSON').id}/adopt`, { name: 'Küche', type: 'kitchen', paperWidth: 80, hasCashDrawer: false })).id;
+if (!state.printers.theke) state.printers.theke = (await call('POST', `/organizations/${o}/printer-agents/${a}/discovered/${find('Star').id}/adopt`, { name: 'Theke', type: 'receipt', paperWidth: 80, hasCashDrawer: true })).id;
+save();
+await call('PATCH', `/events/${state.eventWm}/production-stations/${state.stations['Küche']}`, { printerId: state.printers.kueche });
+await call('PATCH', `/events/${state.eventWm}/production-stations/${state.stations.Grill}`, { printerId: state.printers.kueche });
+await call('PATCH', `/events/${state.eventWm}/production-stations/${state.stations.Theke}`, { printerId: state.printers.theke });
+const pr = await call('GET', `/organizations/${o}/printers`);
+console.log(JSON.stringify((pr.items ?? pr).map((p) => [p.name, p.type, p.isOnline ?? p.status])));

@@ -21,7 +21,7 @@ Below it, notices can appear:
 - **Printing problems** – if receipts are not printing right now (printer agent offline, receipts waiting or failed), this is shown at the very top, with a link to the [printers](./drucker.md).
 - **Country and operating mode** – admins see here when the organization's country is missing or the [operating mode](./betriebsarten.md#bestand) still has to be chosen.
 - **Emergency support on your event day** – once your organization has booked an event, the phone number for critical problems is shown here as long as the event is **Planned** or **Active**. See [Support](./support.md#emergency-support).
-- **Small business limit** – if your organization does not charge VAT (switch under **Settings → Organization → General**), the dashboard warns you when your revenue in OpenEOS reaches 80 % of the €100,000 limit for the current year, or when a limit (€100,000 in the current year, €25,000 in the previous year) is exceeded. Only revenue in OpenEOS is counted; revenue outside of it counts too. Everyone with the **Reports** permission sees the notice; it does not appear in [Orders only](./betriebsarten.md#nur-bons).
+- **Small business limit** (only for organizations in Germany, § 19 UStG) – if your organization does not charge VAT (switch under **Settings → Organization → General**), the dashboard warns you when your revenue in OpenEOS reaches 80 % of the €100,000 limit for the current year, or when a limit (€100,000 in the current year, €25,000 in the previous year) is exceeded. Only revenue in OpenEOS is counted; revenue outside of it counts too. Everyone with the **Reports** permission sees the notice; it does not appear in [Orders only](./betriebsarten.md#nur-bons).
 
 ## Period
 

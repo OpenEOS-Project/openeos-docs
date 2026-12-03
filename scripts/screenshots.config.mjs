@@ -82,14 +82,18 @@ async function schreibschutz(seite) {
   });
 }
 
+/* Beispiel-Schichtplan: auf Staging „Helfer Sommerfest 2026“, im lokalen
+   Stack „Helfer Sommerfest 2027“ (DOKU_SCHICHTPLAN, siehe README). */
+const SCHICHTPLAN = process.env.DOKU_SCHICHTPLAN ?? 'Helfer Sommerfest 2026';
+
 /**
- * Schichtplan „Helfer Sommerfest 2026“ öffnen, optional auf einem Reiter.
+ * Beispiel-Schichtplan öffnen, optional auf einem Reiter.
  *
  * Über die Karte statt über eine feste Adresse: die ID des Plans ist auf
  * jedem Staging-Stand eine andere, der Name bleibt.
  */
 async function schichtplanOeffnen(seite, reiter) {
-  await seite.locator('div', { hasText: 'Helfer Sommerfest 2026' })
+  await seite.locator('div', { hasText: SCHICHTPLAN })
     .getByRole('button', { name: /^(Bearbeiten|Edit)$/ }).last().click();
   await seite.waitForURL(/\/shifts\/[0-9a-f-]{36}/);
   if (reiter) {
@@ -100,7 +104,9 @@ async function schichtplanOeffnen(seite, reiter) {
 }
 
 /** Öffentliche Helferseite des Beispielplans (Adresse aus dem Plan-Namen). */
-const HELFERSEITE = '/s/helfer-sommerfest-2026-ygif';
+const HELFERSEITE = process.env.DOKU_HELFERSEITE ?? '/s/helfer-sommerfest-2026-ygif';
+/** Tag, für den der Schicht-Generator im Bild Schichten vorschlägt (Tag nach dem Plan). */
+const GENERATOR_TAG = process.env.DOKU_GENERATOR_TAG ?? '2026-09-13';
 
 /** Auf der Helferseite zwei Schichten auswählen: Grill 14–18 und Kasse 18–22. */
 async function schichtenWaehlen(seite) {
@@ -294,7 +300,8 @@ export const AUFNAHMEN = [
     datei: 'events',
     pfad: '/events',
     hinweise: [
-      { auf: 'button:has-text("Veranstaltung erstellen"), button:has-text("Create event")', text: { de: 'Neue Veranstaltung anlegen', en: 'Create a new event' } },
+      /* Seit den Listen-Köpfen mit Symbolknöpfen steht der Text nur noch im aria-label. */
+      { auf: ['button[aria-label="Demo-Veranstaltung anlegen"], button[aria-label="Create demo event"], button:has-text("Demo-Veranstaltung anlegen"), button:has-text("Create demo event")', 'button[aria-label="Veranstaltung erstellen"], button[aria-label="Create Event"]'], text: { de: 'Demo mit Beispieldaten anlegen; daneben neue Veranstaltung', en: 'Create a demo with sample data; next to it, a new event' } },
     ],
   },
   {
@@ -341,7 +348,8 @@ export const AUFNAHMEN = [
     routen: schreibschutz,
     // Nur eintragen, nicht suchen: der Code ist eine Attrappe.
     async vorbereiten(seite) {
-      await seite.locator('input#code').first().fill('573080');
+      // Kopplungscodes sind achtstellig.
+      await seite.locator('input#code').first().fill('57308012');
       await seite.locator('h1, h2').first().click().catch(() => {});
       await seite.waitForTimeout(300);
     },
@@ -378,7 +386,7 @@ export const AUFNAHMEN = [
     routen: listeNachstellen('**/pfand-types', BEISPIEL_PFAND),
     hinweise: [
       {
-        auf: ['.app-card__head button:has-text("Einstellungen"), .app-card__head button:has-text("Settings")', '.app-card__head button:has-text("Pfand-Typ"), .app-card__head button:has-text("deposit type")'],
+        auf: ['button[aria-label="Einstellungen"], button[aria-label="Settings"]', 'button[aria-label="Pfand-Typ erstellen"], button[aria-label="Create deposit type"]'],
         text: { de: '„Einstellungen“: wann Pfand berechnet wird; daneben neuen Pfand-Typ anlegen', en: '“Settings”: when deposit is charged; next to it, create a deposit type' },
       },
     ],
@@ -389,7 +397,7 @@ export const AUFNAHMEN = [
     pfad: '/pfand',
     routen: listeNachstellen('**/pfand-types', BEISPIEL_PFAND),
     async vorbereiten(seite) {
-      await seite.locator('.app-card__head').getByRole('button', { name: /^(Einstellungen|Settings)$/ }).click();
+      await seite.locator('button[aria-label="Einstellungen"], button[aria-label="Settings"]').first().click();
       await seite.waitForTimeout(800);
     },
   },
@@ -588,8 +596,8 @@ export const AUFNAHMEN = [
       await seite.locator('button[title="Schicht-Generator für alle Arbeiten"], button[title="Shift generator for all jobs"]').click();
       await seite.waitForTimeout(600);
       const datum = seite.locator('input[type="date"]');
-      await datum.nth(0).fill('2026-09-13');
-      await datum.nth(1).fill('2026-09-13');
+      await datum.nth(0).fill(GENERATOR_TAG);
+      await datum.nth(1).fill(GENERATOR_TAG);
       await seite.getByRole('button', { name: /^(Weiter|Next)/ }).click();
       await seite.waitForTimeout(400);
       const zeit = seite.locator('input[type="time"]');
@@ -746,8 +754,8 @@ export const AUFNAHMEN = [
     pfad: '/events',
     routen: schreibschutz,
     async vorbereiten(seite) {
-      // Die laufende Veranstaltung (Staging: Sommerfest, lokal: Martinimarkt).
-      const lokal = seite.locator('tr', { hasText: 'Martinimarkt' });
+      // Die laufende Veranstaltung (Staging: Sommerfest, lokal: DOKU_VERANSTALTUNG).
+      const lokal = seite.locator('tr', { hasText: process.env.DOKU_VERANSTALTUNG ?? 'Martinimarkt' });
       const zeile = (await lokal.count()) ? lokal.first() : seite.locator('tr', { hasText: 'Sommerfest' }).first();
       await zeile.getByRole('button', { name: /^(Bearbeiten|Edit)$/ }).click();
       await seite.waitForTimeout(1200);
@@ -800,7 +808,7 @@ export const AUFNAHMEN = [
     datei: 'waiters',
     pfad: '/waiters',
     hinweise: [
-      { auf: ['button:has-text("Mehrere anlegen"), button:has-text("Add several")', 'button:has-text("Bedienung anlegen"), button:has-text("Add server")'], text: { de: 'Einzeln anlegen oder eine ganze Namensliste', en: 'Add one at a time or a whole list of names' } },
+      { auf: ['button[aria-label="Mehrere anlegen"], button[aria-label="Add several"]', 'button[aria-label="Bedienung anlegen"], button[aria-label="Add server"]'], text: { de: 'Eine ganze Namensliste oder einzeln anlegen', en: 'Add a whole list of names or one at a time' } },
       { auf: 'table tbody tr >> nth=0 >> td >> nth=-1', text: { de: 'Abrechnen, Bearbeiten, Neue PIN, Deaktivieren, Auskunft, Löschen', en: 'Settle, edit, new PIN, deactivate, data export, delete' } },
     ],
   },
@@ -984,11 +992,19 @@ export const AUFNAHMEN = [
     },
   },
   { datei: 'legal', pfad: '/legal' },
+  /* Seit dem Ticketsystem (Zammad): Liste links, Verlauf rechts. Lokal
+     beantwortet eine kleine Ersatz-Instanz (openeos-api
+     scripts/fake-zammad.mjs) die Anfragen; die erste ist geöffnet. */
   {
     datei: 'support',
     pfad: '/support',
+    async vorbereiten(seite) {
+      await seite.locator('[data-testid="ticket-row"]').first().click().catch(() => {});
+      await seite.waitForTimeout(1200);
+    },
     hinweise: [
-      { auf: '.oe-banner, [role=status]', text: { de: 'Notfall-Support: Rufnummer bei gebuchter Veranstaltung', en: 'Emergency support: phone number with a booked event' } },
+      { auf: '[data-testid="emergency-support"] .oe-banner', text: { de: 'Notfall-Support: Rufnummer bei gebuchter Veranstaltung', en: 'Emergency support: phone number with a booked event' } },
+      { auf: '[data-testid="ticket-row"] >> nth=0', text: { de: 'Deine Anfragen: offene oben, mit Stand und Nummer', en: 'Your requests: open ones on top, with status and number' } },
     ],
   },
   {
@@ -1008,7 +1024,7 @@ export const AUFNAHMEN = [
     },
     async vorbereiten(seite) {
       // Nur bis zur Zusammenfassung, nie „Kostenpflichtig buchen“.
-      await seite.locator('tr', { hasText: /Jugendturnier|Youth tournament/ }).getByRole('button', { name: /^(Aktivieren|Activate)$/ }).click();
+      await seite.locator('tr', { hasText: /Jugendturnier|Youth tournament/ }).getByRole('button', { name: /^(Aktivieren|Activate)$/ }).first().click();
       await seite.waitForTimeout(1200);
       await seite.getByRole('button', { name: /^(Weiter|Next|Continue)$/ }).click().catch(() => {});
       await seite.waitForTimeout(1000);
@@ -1028,7 +1044,7 @@ export const AUFNAHMEN = [
       await seite.getByRole('tab', { name: /^(Vorlagen|Templates)$/ }).first().click()
         .catch(() => seite.getByText(/^(Vorlagen|Templates)$/).first().click());
       await seite.waitForTimeout(900);
-      const element = seite.locator('[aria-roledescription=draggable]:has(> span:text-is("Bedienung")), [aria-roledescription=draggable]:has(> span:text-is("Waiter"))').first();
+      const element = seite.locator('[aria-roledescription=draggable]:has(> span:text-is("Bedienung")), [aria-roledescription=draggable]:has(> span:text-is("Server"))').first();
       await element.scrollIntoViewIfNeeded();
       await element.click();
       await seite.waitForTimeout(800);
@@ -1036,7 +1052,7 @@ export const AUFNAHMEN = [
       await seite.waitForTimeout(300);
     },
     hinweise: [
-      { auf: ['[aria-roledescription=draggable]:has(> span:text-is("Bedienung")), [aria-roledescription=draggable]:has(> span:text-is("Waiter"))', '[aria-roledescription=draggable]:has(> span:text-is("Gerät")), [aria-roledescription=draggable]:has(> span:text-is("Device"))'], text: { de: 'Neu in der Gruppe Bestellung: Bedienung und Gerät', en: 'New in the order group: server and device' } },
+      { auf: ['[aria-roledescription=draggable]:has(> span:text-is("Bedienung")), [aria-roledescription=draggable]:has(> span:text-is("Server"))', '[aria-roledescription=draggable]:has(> span:text-is("Gerät")), [aria-roledescription=draggable]:has(> span:text-is("Device"))'], text: { de: 'Neu in der Gruppe Bestellung: Bedienung und Gerät', en: 'New in the order group: server and device' } },
     ],
   },
   // --- Assistent (lokal mit Ersatzmodell, siehe README) ---
@@ -1114,6 +1130,210 @@ export const AUFNAHMEN = [
       await seite.waitForTimeout(1000);
       await seite.getByRole('button', { name: /Produkt-Icon (wählen|ändern)|(Choose|Change) product icon/i }).first().click();
       await seite.waitForTimeout(800);
+    },
+  },
+
+  // --- Früher von Hand, seit 2026-12 im Skript (Fenster 1440×900 wie zuvor) ---
+  /* Drucker: im lokalen Stack zwei simulierte Agents (openeos-web
+     scripts/dev/printer-agent-sim.mjs): „Drucker-Agent Vereinsheim“ mit den
+     Druckern Küche und Theke, „Raspberry Pi Grillstand“ ohne übernommene
+     Drucker (für „Gefundene Drucker“ und „Übernehmen“). */
+  {
+    datei: 'printers-empty',
+    pfad: '/printers',
+    ansicht: { breite: 1440, hoehe: 900 },
+    async routen(seite) {
+      await schreibschutz(seite);
+      // Leere Liste nachgestellt: so sieht die Seite vor dem ersten Agent aus.
+      await seite.route(/\/organizations\/[^/]+\/(printer-agents|printers)(\?.*)?$/, (route) =>
+        route.request().method() === 'GET'
+          ? route.fulfill({ contentType: 'application/json', headers: { 'access-control-allow-origin': route.request().headers().origin ?? '*', 'access-control-allow-credentials': 'true' }, body: JSON.stringify({ data: [] }) })
+          : route.fallback());
+    },
+  },
+  {
+    datei: 'printers-connect-agent',
+    pfad: '/printers',
+    ansicht: { breite: 1440, hoehe: 900 },
+    routen: schreibschutz,
+    async vorbereiten(seite) {
+      await seite.getByRole('button', { name: /^(Drucker-Agent verbinden|Connect printer agent)$/ }).first().click();
+      await seite.waitForTimeout(700);
+      await seite.locator('[role=dialog] input').last().fill('69203417');
+      await seite.locator('[role=dialog] h2').first().click();
+      await seite.waitForTimeout(300);
+    },
+  },
+  {
+    datei: 'printers-agent-online',
+    pfad: '/printers',
+    ansicht: { breite: 1440, hoehe: 900 },
+  },
+  {
+    datei: 'printers-agent-discovered',
+    pfad: '/printers',
+    ansicht: { breite: 1440, hoehe: 900 },
+    async vorbereiten(seite) {
+      await karteOben(seite, '.printer-agent:has-text("Raspberry Pi Grillstand")');
+    },
+  },
+  {
+    datei: 'printers-adopt-dialog',
+    pfad: '/printers',
+    ansicht: { breite: 1440, hoehe: 900 },
+    routen: schreibschutz,
+    async vorbereiten(seite) {
+      const agent = seite.locator('.printer-agent:has-text("Raspberry Pi Grillstand")');
+      await agent.getByRole('button', { name: /^(Übernehmen|Adopt)$/ }).first().click();
+      await seite.waitForTimeout(800);
+    },
+  },
+  {
+    datei: 'printers-test-print',
+    pfad: '/printers',
+    ansicht: { breite: 1440, hoehe: 900 },
+    // Der Testdruck geht echt an den simulierten Agent; es druckt nichts.
+    async vorbereiten(seite) {
+      await seite.locator('.printer-agent').first().getByRole('button', { name: /^(Testdruck|Test print)$/ }).first().click();
+      await seite.waitForTimeout(900);
+    },
+  },
+  {
+    datei: 'printers-phone',
+    pfad: '/printers',
+    ansicht: { breite: 390, hoehe: 844 },
+  },
+  {
+    datei: 'stations-dialog-printer',
+    pfad: '/production-stations',
+    ansicht: { breite: 1440, hoehe: 900 },
+    routen: schreibschutz,
+    async vorbereiten(seite) {
+      await seite.locator('tr', { hasText: /Küche|Kitchen/ }).first().getByRole('button', { name: /^(Bearbeiten|Edit)$/ }).first().click();
+      await seite.waitForTimeout(900);
+    },
+  },
+  {
+    datei: 'events-duplicate',
+    pfad: '/events',
+    ansicht: { breite: 1440, hoehe: 900 },
+    routen: schreibschutz,
+    async vorbereiten(seite) {
+      const zeile = seite.locator('tr', { hasText: process.env.DOKU_VERANSTALTUNG ?? 'Martinimarkt' }).first();
+      await zeile.getByRole('button', { name: /^(Weitere Aktionen|More actions)$/ }).click();
+      await seite.waitForTimeout(400);
+      await seite.getByRole('menuitem', { name: /^(Veranstaltung duplizieren|Duplicate event)$/ }).click();
+      await seite.waitForTimeout(900);
+      // Nur ausfüllen, nicht duplizieren: dieselbe Veranstaltung ein Jahr später.
+      const datum = seite.locator('[role=dialog] input[type="date"]');
+      const [von, bis] = (process.env.DOKU_DUPLIKAT_TAGE ?? '2027-12-02,2027-12-05').split(',');
+      await datum.nth(0).fill(von);
+      await datum.nth(1).fill(bis);
+      await seite.locator('[role=dialog] h2').first().click();
+      await seite.waitForTimeout(400);
+    },
+  },
+  {
+    datei: 'products-copy-from',
+    pfad: '/products',
+    ansicht: { breite: 1440, hoehe: 900 },
+    routen: schreibschutz,
+    async vorbereiten(seite) {
+      await seite.getByRole('button', { name: /^(Aus Veranstaltung übernehmen|Take over from event)$/ }).first().click();
+      await seite.waitForTimeout(900);
+      const auswahl = seite.locator('[role=dialog] select').first();
+      if (await auswahl.count()) {
+        const werte = await auswahl.locator('option').evaluateAll((os) => os.map((o) => o.value).filter(Boolean));
+        if (werte.length) await auswahl.selectOption(werte[0]);
+      }
+      await seite.waitForTimeout(1200);
+    },
+  },
+
+  // --- Cloud-TSE (lokal mit API-Einstellung „TSE eingerichtet“, siehe README) ---
+  /* Einrichtung mit Fristprüfung: eigene Beispielorganisation (Musikverein
+     Talheim, Weihnachtskonzert am 19.12.) — aufnehmen mit deren ZUGANG. */
+  {
+    datei: 'integrations-tse-setup',
+    pfad: '/integrations/tse',
+    nurLokal: true,
+    ansicht: { breite: 1440, hoehe: 900 },
+    routen: schreibschutz,
+  },
+  /* Aktive TSE: Stand, Ausfallprotokoll und Vorgänge sind nachgestellt
+     (eine echte TSE gibt es nur gegen die Swissbit-Entwicklungsumgebung).
+     Die Seite liest nur nachgestellte Antworten. */
+  {
+    datei: 'integrations-tse',
+    pfad: '/integrations/tse',
+    nurLokal: true,
+    async routen(seite) {
+      await schreibschutz(seite);
+      const jetzt = process.env.DOKU_UHRZEIT ? new Date(process.env.DOKU_UHRZEIT).getTime() : Date.now();
+      const zeit = (minuten) => new Date(jetzt - minuten * 60000).toISOString();
+      const seriennummer = '2d38954f7b7307eb0f90abe12fc4c75fb0e67c51528a47e39f3690b4b9fb162a';
+      const kunde = 'OEOS-2BDA366D6B8D';
+      const kopf = (route) => ({ 'access-control-allow-origin': route.request().headers().origin ?? '*', 'access-control-allow-credentials': 'true' });
+      const antwort = (route, data) => route.fulfill({ contentType: 'application/json', headers: kopf(route), body: JSON.stringify({ data }) });
+      const vorgang = (nr, minuten, status, betrag, extra = {}) => ({
+        id: `doku-tx-${nr}`, kind: 'receipt', status, training: false,
+        notice: status === 'failed' ? 'TSE nicht erreichbar – Beleg ohne Signatur' : null,
+        processType: 'Kassenbeleg-V1', processData: `Beleg^${betrag}_0.00_0.00_0.00_0.00^${betrag}:Bar`,
+        serialNumber: seriennummer, clientId: kunde,
+        transactionNumber: status === 'signed' ? nr : null, signatureCounter: status === 'signed' ? nr + 100 : null,
+        startTime: zeit(minuten), finishTime: status === 'signed' ? zeit(minuten) : null,
+        signatureValue: status === 'signed' ? 'MEQCIGbS8wJp1z4Yq3kQyQe1g3Vw5l9rC0X8tYp2mN7a0bKcAiB2y6Jt0Qm4N8sV1x3Z5c7E9g2H4j6L8n0P2r4T6v8X0A==' : null,
+        signatureAlgorithm: 'ecdsa-plain-SHA384', logTimeFormat: 'unixTime', publicKey: null, qrCode: null,
+        errorCode: status === 'failed' ? 'E_NETWORK' : null, terminal: 'c9f0fa0b-df98-4974-8e52-206d74d0a29f',
+        createdAt: zeit(minuten), ...extra,
+      });
+      await seite.route(/\/organizations\/[^/]+\/tse(\?.*)?$/, async (route) => {
+        if (route.request().method() !== 'GET') return route.fallback();
+        /* Ganz nachgestellt, ohne die echte Antwort zu holen: route.fetch()
+           ginge an der Umleitung aus LOKALER_STACK vorbei an den echten Server. */
+        const daten = { lifecycle: 'monthly', country: 'DE', integrationEnabledAuto: null, history: [] };
+        const monatsende = new Date(jetzt); monatsende.setMonth(monatsende.getMonth() + 1, 0); monatsende.setHours(20, 0, 0, 0);
+        const antwortDaten = {
+          ...daten,
+          available: true, availability: 'available', integrationEnabled: true,
+          eligibility: { ok: true, reason: null, availableFrom: null, event: null },
+          unit: {
+            id: 'doku-tse', provider: 'swissbit', state: 'active', serialNumber: seriennummer, clientId: kunde,
+            productType: 'M', trigger: 'auto', triggerEventId: null, createdAt: zeit(60 * 30), activatedAt: zeit(60 * 30),
+            failedAt: null, deactivatedAt: null, deactivationReason: null, certificationId: 'BSI-K-TR-0490-2024',
+            certificateExpiresAt: '2034-11-03T00:00:00.000Z', signatureAlgorithm: 'ecdsa-plain-SHA384', logTimeFormat: 'unixTime',
+            publicKey: null, lastError: null, plannedDeactivationAt: monatsende.toISOString(), postponements: [], keeps: [],
+            lifecycleOutlook: { expectedDeactivationAt: monatsende.toISOString(), keepWindowMonths: 3, months: [] },
+          },
+          live: {
+            fetchedAt: zeit(1), healthState: 'PASSED', initializationState: 'INITIALIZED', storageUsed: 1024, storageCapacity: 25 * 1024 * 1024,
+            signaturesThisMonth: 170, transactionSignaturesPerMonth: null,
+            productTypeUsage: { mode: 'slowdown', billingPeriodMonths: 1, signaturesCurrentMonth: 170, signatureDuration: null, signatureLimit: 20000, signaturesRemainingUntilNextLimit: 19830, topUpAmount: null, topUpsCurrentMonth: null, slowdownActive: false },
+            numStartedTransactions: 0, maxStartedTransactions: 512, numRegisteredClients: 3, maxRegisteredClients: 100,
+            certificationId: 'BSI-K-TR-0490-2024', certificateExpiresAt: '2034-11-03T00:00:00.000Z', softwareVersion: '2.4.1',
+          },
+          liveError: null, outage: null,
+          counts: { signed: 168, training: 4, failed: 1, pending: 0 },
+          exports: { lastDownloadedAt: zeit(60 * 9), pending: 0 },
+        };
+        antwortDaten.history = [antwortDaten.unit];
+        return antwort(route, antwortDaten);
+      });
+      await seite.route(/\/organizations\/[^/]+\/tse\/outages/, (route) => antwort(route, [
+        { id: 'doku-ausfall', tseUnitId: 'doku-tse', startedAt: zeit(185), endedAt: zeit(183), reason: 'E_NETWORK', lastErrorMessage: 'Swissbit startTransaction failed: E_NETWORK (no response) – Verbindung zum TSE-Dienst unterbrochen', failedCount: 1 },
+      ]));
+      await seite.route(/\/organizations\/[^/]+\/tse\/transactions/, (route) => antwort(route, {
+        total: 5,
+        items: [
+          vorgang(171, 4, 'signed', '12.50'),
+          vorgang(170, 21, 'signed', '8.00'),
+          vorgang(169, 47, 'signed', '23.50'),
+          vorgang(0, 184, 'failed', '12.50'),
+          vorgang(168, 190, 'signed', '4.00', { training: true, notice: 'TRAININGSBUCHUNG – KEIN VERKAUF' }),
+        ],
+      }));
+      await seite.route(/\/organizations\/[^/]+\/tse\/exports(\?.*)?$/, (route) =>
+        route.request().method() === 'GET' ? antwort(route, []) : route.fallback());
     },
   },
 ];

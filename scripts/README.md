@@ -145,84 +145,148 @@ Seit 1.6 legt die Geräteeinstellung `tableSelectView` fest, ob die Kasse
 Nummer, Liste oder Karte zeigt. Die Kassenbilder setzen sie über
 `kassenRouten({ tischwahl: 'number' | 'list' | 'map' })`.
 
-## Lokal aufnehmen (Stand 1.8)
+## Lokal aufnehmen (Stand 2026-12)
 
-Seit 1.8 entstehen die Bilder gegen einen **lokalen Stack** aus `dev`
+Die Bilder entstehen gegen einen **lokalen Stack** aus `dev`
 (openeos-api + openeos-web, eigene Postgres/Redis-Container) mit
-Beispieldaten. So lassen sich auch Bilder machen, die auf Staging etwas
-anlegen würden (Assistent, Pfand-Rückgabe, Anmeldung einer Bedienung).
+Beispieldaten aus `scripts/beispieldaten/`. So lassen sich auch Bilder
+machen, die auf Staging etwas anlegen würden (Assistent, Pfand-Rückgabe,
+Anmeldung einer Bedienung), und nie steht ein Kunde im Bild.
 
-- **Adressen wie gehostet:** Eine kleine TLS-Weiche (selbst signiert) nimmt
-  `app.openeos.de` und `api.openeos.de` lokal an; Chromium leitet die
-  Namen dorthin um. Im Bild steht dann nie `localhost`.
+### Stack
 
-  ```bash
-  APP_URL=https://app.openeos.de \
-  LOKALER_STACK="MAP app.openeos.de 127.0.0.1:<web-tls>, MAP api.openeos.de 127.0.0.1:<api-tls>" \
-  DOKU_KASSE="Kasse Zelt A" DOKU_KASSE_TOKEN=<Kasse Theke> DOKU_BEDIENUNG_TOKEN=<Kasse Zelt A> \
-  DOKU_ANZEIGE_TOKEN=<Kundendisplay> DOKU_PIN=<PIN einer Bedienung> \
-  ZUGANG="mail:passwort" node scripts/screenshots.mjs
-  ```
+- **Container:** `postgres:16-alpine` (Name `openeos-doku-pg`, für die
+  Beispieldaten-Skripte, sonst `DOKU_PG_CONTAINER`) und `redis:7-alpine`.
+- **API** (`pnpm build`, `node dist/src/main`) mit
+  `APP_URL=https://app.openeos.de`, `CORS_ORIGINS=https://app.openeos.de`,
+  `DATABASE_MIGRATIONS_RUN=true`, `EMAIL_ENABLED=false`, Dummy-
+  `STRIPE_SECRET_KEY` (sonst zeigt „Buchen“ „Online-Zahlung ist derzeit
+  nicht verfügbar“; gebucht wird nie), `TSE_PROVIDER=none` und
+  `TSE_COMING_SOON=true` (wie gehostet), `OPERATOR_EMERGENCY_PHONE` mit
+  einer ausgedachten Nummer (Bilder 2026: `+49 30 23125456` aus dem
+  Bereich für Film und Fernsehen).
+- **Ersatzdienste** statt echter Anbieter, alle aus den Repos:
+  - Assistent: `AI_PROVIDER=openai`, `OPENAI_BASE_URL` auf
+    `openeos-web/scripts/dev/fake-openai.mjs` (feste Speisekarte,
+    Icon-Vorschläge per Stichwort).
+  - Support-Tickets: `ZAMMAD_URL`/`ZAMMAD_TOKEN` auf
+    `openeos-api/scripts/fake-zammad.mjs`; die Antwort des Supports kommt
+    über `POST /_fake/tickets/<id>/agent-reply`. Die Instanz hält alles im
+    Speicher – nicht neu starten, solange aufgenommen wird.
+  - Drucker: zwei Agents aus `openeos-web/scripts/dev/printer-agent-sim.mjs`
+    („Drucker-Agent Vereinsheim“, Windows, mit den übernommenen Druckern
+    Küche und Theke; „Raspberry Pi Grillstand“, Linux, ohne übernommene
+    Drucker). Die Kopplungscodes gibt `11-printers.mjs <code>` ein.
+- **Oberfläche** (`pnpm build` – baut auch `public/pos-icons/`; ohne sie
+  zeigen Kasse und Produkte nur Platzhalter) mit `next start` und
+  `API_URL=https://api.openeos.de/api`. Der Next-Server bekommt per
+  `NODE_OPTIONS=--require …` einen kleinen Vorlader, der `fetch` an
+  `https://api.openeos.de` auf die lokale API umschreibt und jede andere
+  Adresse unter `openeos.de` abweist – serverseitiges Rendern landet so
+  nie bei der echten API.
+- **Adressen wie gehostet:** Eine kleine TLS-Weiche (selbst signiert,
+  `tls.createServer`, Verbindung roh weitergereicht, damit auch der
+  WebSocket geht) nimmt `app.openeos.de` und `api.openeos.de` lokal an;
+  Chromium leitet die Namen dorthin um. Im Bild steht dann nie `localhost`.
 
-  Web mit `API_URL=https://api.openeos.de/api` starten, API mit
-  `APP_URL=https://app.openeos.de` und dieser Adresse in `CORS_ORIGINS`.
+```bash
+APP_URL=https://app.openeos.de \
+LOKALER_STACK="MAP app.openeos.de 127.0.0.1:<web-tls>, MAP api.openeos.de 127.0.0.1:<api-tls>" \
+DOKU_KASSE="Kasse Zelt A" DOKU_KASSE_TOKEN=<Kasse Theke> DOKU_BEDIENUNG_TOKEN=<Kasse Zelt A> \
+DOKU_ANZEIGE_TOKEN=<Kundendisplay> DOKU_PIN=<PIN von Anna Becker> \
+DOKU_VERANSTALTUNG=Weihnachtsmarkt DOKU_SCHICHTPLAN="Helfer Sommerfest 2027" \
+DOKU_HELFERSEITE=/s/helfer-sommerfest-2027 DOKU_GENERATOR_TAG=2027-07-11 \
+DOKU_UHRZEIT=$(cat .lokal/uhrzeit) \
+ZUGANG="lena.hoffmann@tsv-musterstadt.example:$(cat .lokal/passwort)" node scripts/screenshots.mjs
+```
+
+Tokens und PINs stehen nach dem Anlegen in `.lokal/stand.json`.
+
 - **`LOKALER_STACK` gesetzt** heißt außerdem: Listen werden nicht
-  nachgestellt (`listeNachstellen`), und Aufnahmen mit `nurLokal` laufen
-  (Kopplungsseite, Assistent, Bedienung an der Kasse, Pfand-Rückgabe,
-  Kassenbuch der Kasse). Ohne lokalen Stack werden sie übersprungen.
-- **Assistent:** `AI_PROVIDER=openai` mit `OPENAI_BASE_URL` auf ein
-  Ersatzmodell, das die Testdatei der API
-  (`test/fixtures/menu/speisekarte.extraction.json`) zurückgibt und
-  Icon-Vorschläge per Stichwort wählt. Es geht nichts an einen echten
-  Anbieter.
-- **Buchen mit Zusammenfassung:** braucht einen (Dummy-)`STRIPE_SECRET_KEY`,
-  sonst zeigt der Dialog „Online-Zahlung ist derzeit nicht verfügbar“.
-  Gebucht wird nie.
-- **Cloud-TSE:** `TSE_PROVIDER=none` und `TSE_COMING_SOON=true` – so wie
-  gehostet bis zum Start („Bald verfügbar“).
-- **Beleg nach dem Bezahlen (seit 1.8):** `pos-done` zeigt den QR-Code des
-  digitalen Belegs; `/device-api/receipts/link` ist in `kassenRouten`
-  nachgestellt (Link auf `app.openeos.de/beleg/…`), es entsteht kein Beleg.
-- **`pos-tse-receipt`** ist kein Skriptbild: Ausschnitt (nur der Bon) aus
-  einer Aufnahme gegen die Swissbit-Entwicklungsumgebung. Ein neues braucht
-  eine echte TSE.
-- **Notfall-Support:** `OPERATOR_EMERGENCY_PHONE` mit einer ausgedachten
-  Nummer (Bilder 2026: `+49 30 23125456` aus dem Bereich für Film und
-  Fernsehen).
+  nachgestellt (`listeNachstellen`), und Aufnahmen mit `nurLokal` laufen.
+  Ohne lokalen Stack werden sie übersprungen.
+- **`route.fetch()` geht an der Umleitung vorbei** (Playwright fragt dann
+  den echten Server). Nachgestellte Antworten entweder ganz selbst bauen
+  oder die Adresse umschreiben wie `abrufen()` in `screenshots.kasse.mjs`.
 
-### Beispieldaten
+### Uhrzeit (`DOKU_UHRZEIT`)
 
-Angelegt über die API (Registrierung, danach als Admin und an den Geräten):
+Aufgenommen wird meist abends oder nachts. Damit Kassenuhr, „vor 5 Min.“
+und die Stundenkurve wie an einem Markttag aussehen, verteilt
+`99-retime.mjs` die echten Bestellungen über den laufenden Geschäftstag
+(11 bis 19:15 Uhr) und schreibt die Aufnahmezeit 19:30 nach
+`.lokal/uhrzeit`; die Oberfläche bekommt sie per `clock.setFixedTime`, die
+nachgestellten Daten der Kasse rechnen von ihr aus. Nur aufnehmen, wenn die
+echte Zeit **nach** 19:30 und **vor** 6 Uhr liegt (sonst wechselt der
+Geschäftstag bzw. Sitzungen sehen abgelaufen aus). `99-retime.mjs` vor
+jedem Lauf ausführen; es räumt auch die Sitzungen der Anlage-Skripte weg
+(sonst stehen sie unter „Aktive Sitzungen“).
+
+### Beispieldaten (`scripts/beispieldaten/`)
+
+Der Reihe nach ausführen (`node scripts/beispieldaten/01-account.mjs` usw.,
+`DOKU_API` zeigt auf die lokale API). Sie legen über die API an und
+korrigieren, wo die API es nicht anbietet, direkt in der Datenbank
+(E-Mail bestätigt, Freischaltung „bezahlt“, Betriebsart „Bestand“):
 
 - Organisation **TSV Musterstadt e. V.** (DE, „Alle Funktionen
   (Bestand)“, damit Bargeld, Kassenbuch und Pfand-Auszahlung echt zu sehen
-  sind; der Bestand-Hinweis wird in `dashboard` ausgeblendet), Admin
-  **Lena Hoffmann**, Steuernummer, Anschrift, Impressum/Datenschutz als Link,
-  SumUp aktiv mit Demo-Zugang, Assistent an.
-- Veranstaltungen **Martinimarkt 2026** (aktiv, Tische vordefiniert),
-  **Weihnachtsmarkt 2026**, **Sommerfest 2026** (freigeschaltet),
-  **Jugendturnier 2027** (noch nicht freigeschaltet – für `events-checkout`).
-- Bereiche **Zelt A** (A01–A12, Bühne, Theke, Küche, Notausgang) und
-  **Biergarten** (B01–B06); Standorte Theke, Grill, Küchenzelt; vier
-  Kategorien mit Produkten und POS-Icons; Pfand Mehrwegbecher (19 %),
-  Glühweintasse (19 %), Teller (7 %); drei Rabatt-Bons.
-- Bedienungen Anna Becker, Jonas Weber, Marie Klein, Sophie Wagner und
-  Tom Schulz (Schichtleitung); Geräte **Kasse Theke** (ohne Bedienung),
+  sind; der Bestand-Hinweis wird in `dashboard` ausgeblendet),
+  umsatzsteuerpflichtig, Admin **Lena Hoffmann**, Steuernummer,
+  Anschrift, Impressum/Datenschutz als Link, SumUp aktiv mit Demo-Zugang,
+  Assistent an.
+- Zuerst die **Demo-Veranstaltung** („Mit Beispieldaten ausprobieren“);
+  aus ihr übernehmen **Weihnachtsmarkt 2026** (aktiv, 03.–06.12., Tische
+  vordefiniert, „Auf Deckel buchen“) und **Sommerfest 2027**
+  (freigeschaltet) Karte, Kategorien und Standorte. Danach wird die Demo
+  wieder gelöscht – so zeigt `events` den Knopf „Demo-Veranstaltung
+  anlegen“, und es stehen keine „(Demo)“-Einträge in den Listen.
+  **Jugendturnier 2027** ist nicht freigeschaltet (für `events-checkout`).
+- Kategorie Heißgetränke (Glühwein, Kinderpunsch mit Bestand, Heiße
+  Schokolade), Standorte Küche, Theke, Grill; Pfand Mehrwegbecher (19 %),
+  Glühweintasse (19 %), Teller (7 %); Bereiche **Zelt A** (A01–A12,
+  Bühne, Theke, Küche, Notausgang) und **Biergarten** (B01–B06).
+- Bedienungen Anna Becker, Jonas Weber, Marie Klein (Arbeitnehmer),
+  Sophie Wagner, Tom Schulz (Schichtleitung); Geräte **Kasse Theke**,
   **Kasse Zelt A** (gemeinsame Kasse, Namenskacheln), **Handy Biergarten**
-  (feste Bedienung), Küchenanzeige, Kundendisplay, Drucker-Agent mit zwei
-  Druckern.
-- Rund 90 Bestellungen am Aufnahmetag (bar und Karte, an der Theke und an
-  Tischen, einige Tische offen), Pfand-Rückgaben, Kassenbuch mit
-  Anfangsbestand/Einlage/Entnahme, eine Erstattung, eine Abrechnung,
-  zwei Inventuren, Webhooks mit Zustellprotokoll, zwei API-Zugänge, ein
-  Schichtplan, eine Support-Nachricht mit Antwort.
+  (feste Bedienung), Küchenanzeige, Kundendisplay.
+- 55 Thekenbestellungen (bar und Karte) und 14 Tischbestellungen, einige
+  Tische offen, Pfand-Rückgaben, Kassenbuch, eine Erstattung, eine
+  Abrechnung, zwei Inventuren, drei Rabatt-Bons, zwei API-Zugänge, zwei
+  Webhooks (ausgedachte Adressen; das Zustellprotokoll legt
+  `13-webhook-log.mjs` an), zwei Support-Anfragen, der Schichtplan
+  **„Helfer Sommerfest 2027“** (`/s/helfer-sommerfest-2027`) mit vier
+  Anmeldungen.
 
 `settings-operating-mode` wird für eine neue Organisation aufgenommen
-(Betriebsart **Bargeldlos**, „Alle Funktionen“ bald verfügbar): dafür die
-Beispielorganisation für diese eine Aufnahme auf `cashless` stellen.
+(Betriebsart **Bargeldlos**): dafür die Beispielorganisation für diese eine
+Aufnahme auf `cashless` (ohne Bestand) stellen und danach zurück.
 
-Nicht im lokalen Lauf: die Schichtplan-Bilder (`shift*`, `public-*`)
-brauchen weiterhin den Plan auf Staging (siehe oben); die Drucker-Bilder
-des Agents (`printer*`, `printers-*` außer `printers`, `printers-templates`,
-`printers-workflows`, `printers-template-waiter`) sind von Hand gegen einen
-laufenden Agent entstanden.
+### Cloud-TSE
+
+- `integrations-tse-setup` (Einrichtung mit Fristprüfung) braucht eine
+  API, die die Cloud-TSE anbietet, aber keinen Anbieter erreicht:
+  `TSE_PROVIDER=swissbit`, `TSE_COMING_SOON=false`, Swissbit-Zugang mit
+  Platzhaltern und **`SWISSBIT_BASE_URL=http://127.0.0.1:9`** (ohne
+  Adresse nähme die API den Produktivdienst von Swissbit). Aufgenommen
+  wird mit der zweiten Beispielorganisation **Musikverein Talheim e. V.**
+  (`20-tse-org.mjs`, Weihnachtskonzert am 19.12., noch kostenlos
+  stornierbar) und deren `ZUGANG`.
+- `integrations-tse` (aktive TSE mit Stand und Vorgängen) ist ganz
+  nachgestellt; die Integration der TSV muss dafür eingeschaltet sein und
+  wird danach wieder ausgeschaltet.
+- **`pos-tse-receipt`** ist kein Skriptbild: Ausschnitt (nur der Bon) aus
+  einer Aufnahme gegen die Swissbit-Entwicklungsumgebung. Ein neues braucht
+  eine echte TSE.
+
+### Nicht im Skript
+
+- Die Fenster des Drucker-Agents (`printer-agent-*`: Fenster, Setup,
+  Infobereich, Linux) sind von Hand gegen einen laufenden Agent auf Windows
+  bzw. Linux entstanden; sie hängen nicht an der Weboberfläche.
+- `pos-tse-receipt`, siehe oben.
+
+Alle anderen Bilder, auch die früher von Hand gemachten (`printers-*`,
+`stations-dialog-printer`, `events-duplicate`, `products-copy-from`,
+`integrations-tse*`), kommen aus dem Skript – im Fenster 1440×900 wie
+zuvor.

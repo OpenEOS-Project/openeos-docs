@@ -215,6 +215,11 @@ async function neuerKontext(browser, sprache, ansicht = {}) {
     // Der lokale Stack hat ein selbst signiertes Zertifikat.
     ignoreHTTPSErrors: !!LOKALER_STACK,
   });
+  /* DOKU_UHRZEIT (ISO-Zeit): Die Oberfläche sieht diese feste Uhrzeit,
+     Zeitgeber laufen weiter. So zeigt eine Aufnahme nach Mitternacht die
+     Kassenuhr und „vor 5 Min.“ wie an einem Festabend. Nur verwenden,
+     wenn die echte Zeit danach liegt (sonst wirken Sitzungen abgelaufen). */
+  if (process.env.DOKU_UHRZEIT) await kontext.clock.setFixedTime(new Date(process.env.DOKU_UHRZEIT));
   return { kontext, ansicht: a };
 }
 

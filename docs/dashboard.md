@@ -21,7 +21,7 @@ Darunter können Hinweise erscheinen:
 - **Druckprobleme** – werden Bons gerade nicht gedruckt (Drucker-Agent offline, Bons warten oder sind fehlgeschlagen), steht das ganz oben, mit einem Link zu den [Druckern](./drucker.md).
 - **Land und Betriebsart** – Admins sehen hier, wenn das Land der Organisation fehlt oder die [Betriebsart](./betriebsarten.md#bestand) noch gewählt werden muss.
 - **Notfall-Support am Veranstaltungstag** – hat deine Organisation eine Veranstaltung gebucht, steht hier die Telefonnummer für kritische Störungen, solange die Veranstaltung **Geplant** oder **Aktiv** ist. Siehe [Support](./support.md#notfall-support).
-- **Kleinunternehmergrenze** – weist deine Organisation keine Umsatzsteuer aus (Schalter unter **Einstellungen → Organisation → Allgemein**), warnt das Dashboard, wenn dein Umsatz in OpenEOS 80 % der Grenze von 100.000 € im laufenden Jahr erreicht oder eine Grenze (100.000 € im laufenden, 25.000 € im Vorjahr) überschritten ist. Gezählt wird nur der Umsatz in OpenEOS; Umsätze außerhalb zählen auch. Den Hinweis sehen alle mit dem Recht **Auswertung**, in [Nur Bons](./betriebsarten.md#nur-bons) erscheint er nicht.
+- **Kleinunternehmergrenze** (nur für Organisationen in Deutschland, § 19 UStG) – weist deine Organisation keine Umsatzsteuer aus (Schalter unter **Einstellungen → Organisation → Allgemein**), warnt das Dashboard, wenn dein Umsatz in OpenEOS 80 % der Grenze von 100.000 € im laufenden Jahr erreicht oder eine Grenze (100.000 € im laufenden, 25.000 € im Vorjahr) überschritten ist. Gezählt wird nur der Umsatz in OpenEOS; Umsätze außerhalb zählen auch. Den Hinweis sehen alle mit dem Recht **Auswertung**, in [Nur Bons](./betriebsarten.md#nur-bons) erscheint er nicht.
 
 ## Zeitraum
 

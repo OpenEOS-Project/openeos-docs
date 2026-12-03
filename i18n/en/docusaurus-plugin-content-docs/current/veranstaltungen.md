@@ -210,7 +210,7 @@ Organizations that have bought before are only asked for what is still missing a
 
 ### Paying
 
-Activation is paid in advance through our payment provider **Stripe** – **by card or direct debit** or with another payment method the payment page offers (for example Apple Pay or Google Pay):
+Activation is paid in advance through our payment provider **Stripe**. The payment page shows which payment methods you can use – for example **card**, **Apple Pay**, **Google Pay**, **Link**, **EPS** (Austria), **Wero** (in Germany, France, Belgium, Luxembourg and the Netherlands; still in preview) and **SEPA direct debit**:
 
 ![Activate event: summary and “Book with obligation to pay”](/img/screens/en/events-checkout.png)
 
@@ -218,7 +218,7 @@ Activation is paid in advance through our payment provider **Stripe** – **by c
 2. Under **Your booking** you see everything at a glance before paying: **Event**, **Period**, **Service**, **Billed days**, any **Discount**, **Total**, the VAT note and a link to the terms and conditions.
 3. Click **Book with obligation to pay**. You are taken to a secure payment page.
 
-If details about your organization are still missing, the step from [Details at your first purchase](#pflichtangaben) comes first. As soon as the payment has arrived, the event is activated and the invoice arrives by email automatically. With a card this happens right away. With **direct debit**, Stripe only reports the payment after a few days – until then the event shows that the payment is still being processed. Keep this in mind if your event starts soon.
+If details about your organization are still missing, the step from [Details at your first purchase](#pflichtangaben) comes first. As soon as the payment has arrived, the event is activated and the invoice arrives by email automatically. With card, Apple Pay, Google Pay and Link this happens right away, and also with EPS and Wero – there you confirm the payment directly with your bank. With **direct debit**, the event is only activated after confirmation: Stripe reports the payment after a few days – until then the event shows that the payment is still being processed. Keep this in mind if your event starts soon.
 
 Admins find all invoices in the sidebar under **Organization → Invoices**: with number, date, item, amount, status (e.g. *Paid*) and the **PDF** to download. They are issued through Stripe. If you cancel an activation, the **credit note** for the original invoice appears there as well.
 

@@ -30,8 +30,10 @@ you choose between:
 | **Permanent operation** (*Dauerbetrieb*) | start date only | clubhouse, kiosk, canteen, small bar |
 
 Everything else – menu, checkout mode, tables, shop – you set up like for any
-other event. In the event list and in the event switcher at the top of the
-sidebar it carries the badge **Permanent operation**.
+other event. Instead of opening hours per day you set opening hours per
+weekday for the shop. In the event list it carries the badge **Permanent
+operation** and shows "since …" instead of a period; at the top of the sidebar
+it says **Permanent operation**.
 
 A [demo event](../veranstaltungen.md#demo) can never run in permanent
 operation. [Test mode](../veranstaltungen.md#test-first-pay-later) works as
@@ -74,18 +76,19 @@ missing:
 
 ## Ending permanent operation {/* #beenden */}
 
-If the clubhouse closes or the tenant changes, open the event with **Edit**
-and click **End permanent operation**. Today is suggested as the last business
-day; you can pick another day.
+If the clubhouse closes or the tenant changes, choose **End permanent
+operation** in the **⋯** menu of the event's row in the event list. Today's
+business day is suggested as the last one; you can pick another day.
 
 After that the event behaves like a normal event that ends: after the last
 business day the [grace period](../veranstaltungen.md#verkaufsende) still runs
 (`EVENT_GRACE_HOURS`, default 6 hours), then it takes no new orders. You can
 still settle open tables and issue refunds.
 
-- **Reopen:** remove the end again and permanent operation continues.
-- **Switch to a time period:** with **Time period** it becomes a normal event;
-  this needs an end date.
+- **Reopen:** **Reopen permanent operation** in the **⋯** menu (or **Reopen**
+  under **Edit**) removes the end and permanent operation continues.
+- **Switch to a time period:** under **Edit** choose **Time period** for
+  **Type**; it then becomes a normal event with an end date.
 - The marker stays: even after ending, the lists still show that the event ran
   in permanent operation.
 

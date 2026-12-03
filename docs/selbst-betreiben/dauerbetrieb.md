@@ -29,8 +29,10 @@ wählst du zwischen:
 | **Dauerbetrieb** | nur Startdatum | Vereinsheim, Kiosk, Kantine, kleines Lokal |
 
 Alles andere – Karte, Kassiermodus, Tische, Shop – stellst du ein wie bei jeder
-anderen Veranstaltung. In der Liste der Veranstaltungen und in der Auswahl oben
-in der Seitenleiste trägt sie das Abzeichen **Dauerbetrieb**.
+anderen Veranstaltung. Statt Öffnungszeiten je Tag stellst du für den Shop
+Öffnungszeiten je Wochentag ein. In der Liste der Veranstaltungen trägt sie das
+Abzeichen **Dauerbetrieb** und zeigt „seit …“ statt eines Zeitraums; oben in der
+Seitenleiste steht **Dauerbetrieb läuft**.
 
 Eine [Demo-Veranstaltung](../veranstaltungen.md#demo) kann nie im Dauerbetrieb
 laufen. Den [Testmodus](../veranstaltungen.md#erst-testen-dann-bezahlen) gibt
@@ -74,10 +76,10 @@ wie jede andere – nur das Ende fehlt:
 
 ## Dauerbetrieb beenden {/* #beenden */}
 
-Schließt das Vereinsheim oder wechselt der Pächter, öffnest du die
-Veranstaltung mit **Bearbeiten** und klickst auf **Dauerbetrieb beenden**.
-Vorgeschlagen ist heute als letzter Geschäftstag; du kannst auch einen
-anderen Tag wählen.
+Schließt das Vereinsheim oder wechselt der Pächter, wählst du in der Liste der
+Veranstaltungen im Menü **⋯** der Zeile **Dauerbetrieb beenden**. Vorgeschlagen
+ist der heutige Geschäftstag als letzter; du kannst auch einen anderen Tag
+wählen.
 
 Danach verhält sich die Veranstaltung wie eine normale, die endet: Nach dem
 letzten Geschäftstag läuft noch die [Kulanz](../veranstaltungen.md#verkaufsende)
@@ -85,9 +87,11 @@ letzten Geschäftstag läuft noch die [Kulanz](../veranstaltungen.md#verkaufsend
 Bestellungen mehr an. Offene Tische kassierst du weiterhin ab, Erstatten geht
 ebenfalls.
 
-- **Wieder öffnen:** Entfernst du das Ende wieder, läuft der Dauerbetrieb weiter.
-- **Auf Zeitraum umstellen:** Mit **Zeitraum** wird daraus eine normale
-  Veranstaltung; dafür brauchst du ein Enddatum.
+- **Wieder öffnen:** Mit **Dauerbetrieb wieder öffnen** im Menü **⋯** (oder
+  **Wieder öffnen** unter **Bearbeiten**) entfernst du das Ende, der
+  Dauerbetrieb läuft weiter.
+- **Auf Zeitraum umstellen:** Unter **Bearbeiten** wählst du bei **Art** den
+  **Zeitraum**; dann wird daraus eine normale Veranstaltung mit Enddatum.
 - Die Kennzeichnung bleibt: Auch nach dem Beenden sieht man in den Listen,
   dass die Veranstaltung im Dauerbetrieb lief.
 

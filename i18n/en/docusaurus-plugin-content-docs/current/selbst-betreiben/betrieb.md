@@ -217,6 +217,17 @@ planned or running, it appears in the dashboard, on the events page and at the
 till in the menu under **Emergency support**. If left empty, it appears
 nowhere.
 
+## Ticket system (optional)
+
+The hosted version forwards support requests from the app and the website
+forms as tickets to [Zammad](https://zammad.org). On your own installation
+this is **off** as long as `ZAMMAD_URL` and `ZAMMAD_TOKEN` are empty – then
+everything stays as before. To connect your own Zammad, set `ZAMMAD_URL`
+(REST address, e.g. `https://zammad.example.org/api/v1`), `ZAMMAD_TOKEN`
+(token of an agent who only sees the support group) and, if needed,
+`ZAMMAD_GROUP` for the `api` service. All variables and the Zammad triggers
+you need are in the API README under "Support über Zammad".
+
 ## Retention and deletion
 
 The nightly automatic deletion of personal data (guest data, shift

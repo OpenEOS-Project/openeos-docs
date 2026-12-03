@@ -219,6 +219,18 @@ erscheint, solange eine Veranstaltung geplant ist oder läuft, im Dashboard,
 bei den Veranstaltungen und an der Kasse im Menü unter **Notfall-Support**.
 Leer gelassen erscheint sie nirgends.
 
+## Ticketsystem (optional)
+
+Die gehostete Version leitet Support-Anfragen aus der App und die Formulare
+der Website als Tickets an [Zammad](https://zammad.org) weiter. Auf einer
+eigenen Installation ist das **aus**, solange `ZAMMAD_URL` und
+`ZAMMAD_TOKEN` leer sind – dann bleibt alles wie bisher. Wer einen eigenen
+Zammad anbinden will, setzt beim Dienst `api` `ZAMMAD_URL` (REST-Adresse,
+z. B. `https://zammad.example.org/api/v1`), `ZAMMAD_TOKEN` (Token eines
+Agenten, der nur die Support-Gruppe sieht) und bei Bedarf `ZAMMAD_GROUP`.
+Alle Variablen und die nötigen Zammad-Trigger stehen in der README der API
+unter „Support über Zammad“.
+
 ## Aufbewahrung und Löschung
 
 Die nächtliche automatische Löschung personenbezogener Daten (Gästedaten,

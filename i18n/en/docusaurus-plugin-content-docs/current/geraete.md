@@ -8,7 +8,7 @@ description: Register and manage smartphones and tablets as tills.
 
 **Devices** are the smartphones and tablets you register to use as a till (POS). OpenEOS requires no special hardware — any modern device with a browser can become a mobile till. Devices belong to the **organization** and are therefore available for all events.
 
-You can reach this section via **Devices** in the sidebar.
+You can reach this section via **Devices** in the sidebar (group **Till & devices**).
 
 ![Device overview with QR code](/img/screens/en/devices.png)
 

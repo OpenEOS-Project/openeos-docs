@@ -14,6 +14,8 @@ Die **Auswertung** zeigt Umsatz, Bestellungen und Produktanalysen im Überblick.
 
 Oben filterst du die Auswertung nach **Veranstaltung** und **Zeitraum**; voreingestellt ist die aktive Veranstaltung. Für den Zeitraum stehen Schnellauswahlen **Heute**, **Gestern** und **Gesamt** zur Verfügung; alternativ wählst du ein **Von**- und **Bis**-Datum. Mit **Alle Veranstaltungen** fehlen die Bestellungen der [Demo-Veranstaltung](./veranstaltungen.md#demo); wählst du die Demo aus, siehst du ihre Testbestellungen.
 
+Bei einer Veranstaltung im [Dauerbetrieb](./selbst-betreiben/dauerbetrieb.md#auswertung) (nur auf einer eigenen Installation) wählst du stattdessen **Heute**, **Gestern**, **Diese Woche**, **Dieser Monat** oder einen eigenen Zeitraum – jeweils in Geschäftstagen (Standard 6 bis 6 Uhr).
+
 ## Kennzahlen
 
 | Kennzahl | Bedeutung |

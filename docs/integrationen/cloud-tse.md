@@ -65,7 +65,7 @@ Die Cloud-TSE nimmst du beim Kauf einer Veranstaltung ausdrücklich dazu: In der
 - **Ausnahme:** Läuft zum Abmeldetermin gerade eine bezahlte Veranstaltung – auch nur ihr Geschäftstag (6 bis 6 Uhr), etwa ein Fest am Monatsletzten oder über den Monatswechsel –, bleibt die TSE bis zum Ende des **nächsten** Monats. Den zusätzlichen Monat trägt OpenEOS, dir wird dafür nichts berechnet; auf der Seite steht dann *Verschoben, weil „…“ über das Monatsende läuft*.
 
 :::note[Eigene Installation]
-Auf einer [eigenen Installation](../selbst-betreiben/intro.md) legt der Betreiber das Fenster mit `TSE_KEEP_WINDOW_MONTHS` fest: Standard `3`, erlaubt `0` bis `12`. `1` heißt: nur eine Veranstaltung im direkt folgenden Monat hält die TSE, `0`: nie (nur die Ausnahme unten gilt).
+Auf einer [eigenen Installation](../selbst-betreiben/intro.md) legt der Betreiber das Fenster mit `TSE_KEEP_WINDOW_MONTHS` fest: Standard `3`, erlaubt `0` bis `12`. `1` heißt: nur eine Veranstaltung im direkt folgenden Monat hält die TSE, `0`: nie (nur die Ausnahme unten gilt). Mit `TSE_LIFECYCLE=persistent` bleibt die TSE ohne Monatsrhythmus aktiv – empfohlen für den [Dauerbetrieb](../selbst-betreiben/dauerbetrieb.md#tse).
 :::
 
 ### Freischaltung storniert {/* #storno */}

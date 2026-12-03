@@ -16,6 +16,7 @@ assistant, SumUp and email work there with your own credentials.
 |---|---|---|
 | **Till, orders, kitchen, shop, displays, reports, webhooks, API** | ✓ | ✓ |
 | **Cost** | per event | free (your own server) |
+| **[Permanent operation](./dauerbetrieb.md)** (event without an end, e.g. clubhouse or kiosk) | – | ✓ |
 | **Certified cloud TSE** | ✓ via the OpenEOS contract | – not included, see [below](#cloud-tse) |
 | **Cash in Germany** | with an active cloud TSE | only with a TSE – see [Cash and TSE](#bargeld-und-tse) |
 | **Till notification to the tax office (ELSTER)** | automatic with your mandate, see [Notification to the tax office](../integrationen/cloud-tse.md#mitteilung) | manually in Mein ELSTER, see [below](#kassenmeldung) |

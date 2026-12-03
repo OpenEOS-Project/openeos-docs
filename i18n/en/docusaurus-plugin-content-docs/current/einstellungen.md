@@ -86,7 +86,7 @@ Under **Notifications** you decide which **event reminders** OpenEOS sends to al
 - **After the event – “Thank you! This is how your event went”:** orders, revenue (quantities only with “Orders only”) and the three best-selling products, without test orders, with links to reports, CSV export and server settlements.
 - **Not activated yet:** 10 days before, if the event is still in test mode, with a link to activate it and the cancellation deadline. This early so that you can still cancel free of charge after booking (until 7 days before the start); if it was missed, it is sent at the latest 8 days before.
 
-The e-mails go out at fixed times (usually 9 am) and are sent later if a run was missed, as long as they still make sense. If you move an event to another day, the reminders come again for the new date. To turn them off just for you, use **Personal → Preferences → Event reminders**; with **E-mail notifications** off you don't get them either. On a self-hosted installation the e-mails need configured e-mail delivery, and “Not activated yet” does not exist.
+The e-mails go out at fixed times (usually 9 am) and are sent later if a run was missed, as long as they still make sense. If you move an event to another day, the reminders come again for the new date. To turn them off just for you, use **Personal → Preferences → Event reminders**; with **E-mail notifications** off you don't get them either. On a self-hosted installation the e-mails need configured e-mail delivery, and “Not activated yet” does not exist; events in [permanent operation](./selbst-betreiben/dauerbetrieb.md#benachrichtigungen) get neither reminders nor the review.
 
 ### Legal information {/* #rechtliche-angaben */}
 

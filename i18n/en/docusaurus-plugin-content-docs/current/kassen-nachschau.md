@@ -57,13 +57,13 @@ For a complete closing, record the **change money** at the start and **skimming*
 - **TSE outages**: transactions without a signature are included with the note "TSE ausgefallen" (TSE failed) — as the DSFinV-K requires. If the signature only arrived after printing, the transaction is included with the signature data and the note „Signatur nach Belegausgabe“ (see [Cloud TSE](./integrationen/cloud-tse.md#spaete-signatur)).
 - **VAT keys**: 1 (19 %), 2 (7 %), 5 (not taxable: cash book, tips of employed servers, deposit returns against the [old balance](./pfand.md#altsaldo), multi-purpose tokens) and 6 for [small businesses](./integrationen/cloud-tse.md#kleinunternehmer).
 
-For a complete export you need the **tax number** or **VAT ID** and the address in the [organization settings](./organisation.md#steuerangaben). Without them the Cloud TSE cannot be set up.
+For a complete export you need the **tax number** and the address in the [organization settings](./organisation.md#steuerangaben); the VAT ID does not replace the tax number. Without them you can't buy an event with the Cloud TSE.
 
 ## Tips {/* #trinkgeld */}
 
 Since November 2026 the server who checks out decides who the tip belongs to: tips belong to the club (DSFinV-K "TrinkgeldAG", at the rate of the goods) unless the server is marked **„Arbeitnehmer (Lohnkonto)“** (employee, payroll; DSFinV-K "TrinkgeldAN"). Details and a worked example are under [Tips](./trinkgeld.md).
 
-The former setting **Tips go to** (**Club** or **Helpers**) under **Cash audit (Kassen-Nachschau)** only applies to older transactions that were signed that way.
+The former setting **Tips go to** (**Club** or **Helpers**) no longer exists. Older transactions stay in the export as they were signed back then. In the **Cash audit (Kassen-Nachschau)** section, the box **Tips in the export** explains today's rule.
 
 ## Retention {/* #aufbewahrung */}
 

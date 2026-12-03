@@ -6,17 +6,17 @@ description: Delete your account, unsubscribe from news by email and what happen
 
 # Account, newsletter and deletion
 
-This page explains how to delete your account, subscribe to or unsubscribe from news by email, what happens to the data when an organization is deleted, and which data OpenEOS [deletes on its own](#fristen). The legal basis is in the [terms and conditions](https://openeos.de/en/agb) (sections 10.4, 15.10 and 20.5), the [data processing agreement](https://openeos.de/en/avv) (section 10) and the [privacy policy](https://openeos.de/en/datenschutz).
+This page explains how to delete your account, subscribe to or unsubscribe from news by email, what happens to the data when an organization is deleted, and which data OpenEOS [deletes on its own](#fristen). The legal basis is in the [terms and conditions](https://openeos.de/en/agb) (sections 10.4 and 15.10), the [data processing agreement](https://openeos.de/en/avv) (section 10) and the [privacy policy](https://openeos.de/en/datenschutz).
 
 ## News by email {/* #newsletter */}
 
-When you register you can optionally tick that you'd like to receive occasional news about OpenEOS. Under **Settings → Personal → Account → News by email** you can give or withdraw this consent at any time with the switch. Below it you see when you consented or withdrew; we keep both timestamps as proof.
+When you register you can optionally tick that you'd like to receive occasional news about OpenEOS. In the menu under your name at the bottom left, under **Personal settings → Account → News by email** you can give or withdraw this consent at any time with the switch. Below it you see when you consented or withdrew; we keep both timestamps as proof.
 
 Every news email also contains an unsubscribe link. It opens a page where you withdraw with **Unsubscribe** – no sign-in needed. Emails about your account (for example sign-in links, invoices or deletion notices) keep coming.
 
 ## Delete your account {/* #konto-loeschen */}
 
-Under **Settings → Personal → Account → Delete account** you delete your user account yourself.
+Under **Personal settings → Account → Delete account** you delete your user account yourself.
 
 ![Delete account in your personal settings](/img/screens/en/settings-account.png)
 
@@ -48,7 +48,7 @@ Until then:
 - The organization is read-only – you can view and export everything as described under [30 days read-only](#nur-lesend).
 - You can no longer create or join organizations. Memberships in other organizations and your API tokens are removed right away.
 - You get a confirmation with the date right away and a reminder by email **10 days** and **one day** before.
-- **Cancel deletion** in the notice at the top (or under **Settings → Personal → Account**) brings account and organization back as long as they aren't permanently deleted yet. Removed memberships in other organizations and API tokens don't come back.
+- **Cancel deletion** in the notice at the top (or under **Personal settings → Account**) brings account and organization back as long as they aren't permanently deleted yet. Removed memberships in other organizations and API tokens don't come back.
 
 On the date we permanently delete the organization's data (see [Final deletion](#endgueltig)) and then your account. You get a last confirmation by email.
 
@@ -108,7 +108,7 @@ On [app.openeos.de](https://app.openeos.de) OpenEOS deletes some data on its own
 - **Servers**: according to the periods under [Servers → Automatic deletion](./bedienungen.md#loeschfristen).
 - **Menu imports** of the [assistant](./assistent.md#privacy): uploaded files after 24 hours at the latest, the recognized suggestion after 30 days.
 - **Delivery log** of [webhooks](./integrationen/webhooks.md#protokoll): after 30 days.
-- **Support chat**: 12 months after the last message and the end of use.
+- **Earlier support chat** (under **Support → Earlier**): 12 months after the last message and the end of use.
 - **Accounts without an organization** that have not been used for 24 months: we announce this by email and anonymize the account 30 days later at the earliest. If you sign in before then, it is kept.
 
 OpenEOS closes organizations without a booking after 24 months, as described under [Delete an organization](#organisation-loeschen). Anything else you want to keep, export in good time. If you run OpenEOS yourself, you set the periods yourself.

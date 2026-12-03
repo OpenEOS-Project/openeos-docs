@@ -39,7 +39,7 @@ Auf einer [eigenen Installation](../selbst-betreiben/intro.md) ohne Vertrag mit 
 
 ## Beim Kauf einer Veranstaltung dazunehmen {/* #automatisch */}
 
-Die Cloud-TSE nimmst du beim Kauf einer Veranstaltung ausdrücklich dazu: In der Betriebsart **Alle Funktionen** fragt der Bezahldialog *Mit Cloud-TSE (Bargeld rechtssicher)?* – vorausgewählt ist **Nein, ohne Cloud-TSE**. Nur mit **Ja, mit Cloud-TSE** schaltet OpenEOS beim Freischalten (bezahlt, auf Rechnung oder vom Support erlassen) die Integration **Cloud-TSE** selbst ein; auf der Seite **Cloud-TSE** steht danach *Automatisch eingeschaltet beim Kauf von „…“*. Ohne „Ja“ gibt es keine TSE und keinen Aufschlag – deine Kassen nehmen dann Karte und online, aber kein Bargeld. Die TSE selbst wird zum ersten Veranstaltungstag eingerichtet (siehe [Einrichtung](#einrichtung)) – sofort, wenn die Veranstaltung schon läuft.
+Die Cloud-TSE nimmst du beim Kauf einer Veranstaltung ausdrücklich dazu: In der Betriebsart **Alle Funktionen** fragt der Bezahldialog *Mit Cloud-TSE (Bargeld rechtssicher)?* – vorausgewählt ist **Nein, ohne Cloud-TSE**. Nur mit **Ja, mit Cloud-TSE** schaltet OpenEOS beim Freischalten (bezahlt oder vom Support erlassen) die Integration **Cloud-TSE** selbst ein; auf der Seite **Cloud-TSE** steht danach *Automatisch eingeschaltet beim Kauf von „…“*. Ohne „Ja“ gibt es keine TSE und keinen Aufschlag – deine Kassen nehmen dann Karte und online, aber kein Bargeld. Die TSE selbst wird zum ersten Veranstaltungstag eingerichtet (siehe [Einrichtung](#einrichtung)) – sofort, wenn die Veranstaltung schon läuft.
 
 - **Alle Funktionen (Bestand):** Dieselbe Frage. Mit **Ja** wird deine Betriebsart beim Freischalten zu **Alle Funktionen** und die TSE folgt automatisch. Mit **Nein** bleibt alles, wie es ist.
 - **Bargeldlos:** Zu **Alle Funktionen** wechselst du jederzeit. Steht eine Veranstaltung an, die du **mit Cloud-TSE** gekauft hast, schaltet OpenEOS die Integration dabei selbst ein (siehe [Betriebsarten](../betriebsarten.md#alle-funktionen)).
@@ -55,7 +55,7 @@ Die Cloud-TSE nimmst du beim Kauf einer Veranstaltung ausdrücklich dazu: In der
 - Am **letzten Tag des Monats um 20:00 Uhr** meldet OpenEOS die TSE ab. Vorher holt es den Abschlussexport ab und schließt die abgelaufenen Geschäftstage ab (Kassenabschluss). Den Rest exportiert die TSE beim Abmelden selbst; OpenEOS holt ihn ab und archiviert ihn.
 - Die Seite **Cloud-TSE** zeigt den Termin unter **Automatische Abmeldung**. Die Admins bekommen nach dem Abmelden eine E-Mail.
 - Danach nehmen deine Kassen in Deutschland **kein Bargeld** an, bis die nächste bezahlte Veranstaltung beginnt. Für sie richtet OpenEOS automatisch eine **neue TSE** mit neuer Seriennummer ein. Bons und Exporte der alten TSE bleiben abrufbar.
-- **Nächste Veranstaltung in den nächsten 3 Monaten:** Beginnt deine nächste **bezahlte Veranstaltung** (bezahlt oder auf Rechnung freigeschaltet) in einem der **nächsten drei Kalendermonate**, bleibt die TSE einfach aktiv, statt abgemeldet und neu eingerichtet zu werden. Seriennummer und Kasse bleiben gleich.
+- **Nächste Veranstaltung in den nächsten 3 Monaten:** Beginnt deine nächste **bezahlte Veranstaltung** in einem der **nächsten drei Kalendermonate**, bleibt die TSE einfach aktiv, statt abgemeldet und neu eingerichtet zu werden. Seriennummer und Kasse bleiben gleich.
   - **Warum:** Eine neue TSE kostet bei unserem Anbieter einmalig 10 € Aktivierung, jeder aktive Monat 3,90 €. Ein oder zwei Monate ohne Veranstaltung zu überbrücken ist damit günstiger als eine neue TSE. Diese Leermonate trägt OpenEOS – **dir wird dafür nichts berechnet**.
   - **Beispiele** (Fest im November): nächste Veranstaltung im Dezember, Januar oder Februar → die TSE bleibt bis dahin aktiv. Nächste Veranstaltung erst im März → die TSE wird Ende November abgemeldet, für März richtet OpenEOS eine neue ein.
   - Entschieden wird **jeden Monat neu** am Monatsletzten um 20:00 Uhr. Buchst du die Veranstaltung erst an diesem Tag, zählt sie noch, wenn sie bis dahin bezahlt bzw. freigeschaltet ist.
@@ -110,7 +110,7 @@ Dann steht auf der Seite **Einrichtung fehlgeschlagen** mit dem Fehler. Mit **Er
 - **Cloud-TSE**: Zustand (**Aktiv** oder **Gestört**), Seriennummer (gekürzt, mit Kopierknopf), die Kasse (Client-ID `OEOS-…`), Produkt, die **automatische Abmeldung** zum Monatsende, Speicher, Signaturen im Monat, Ablauf des Zertifikats und der letzte Export.
 - **Ausfallprotokoll**: Zeiträume, in denen die TSE nicht signiert hat.
 - **Vorgänge**: alle signierten, ausgefallenen und Trainingsbuchungen. Ein Klick zeigt die TSE-Angaben mit QR-Code, so wie auf dem Bon.
-- **Kassen-Nachschau**: DSFinV-K- und TSE-Export für einen Zeitraum, die Kassenabschlüsse und die frühere Einstellung zum Trinkgeld (nur noch für ältere Vorgänge, siehe [Trinkgeld](../trinkgeld.md#bestand)) – siehe [Kassen-Nachschau und DSFinV-K](../kassen-nachschau.md).
+- **Kassen-Nachschau**: DSFinV-K- und TSE-Export für einen Zeitraum und wie Trinkgeld im Export steht; darunter die **Kassenabschlüsse** – siehe [Kassen-Nachschau und DSFinV-K](../kassen-nachschau.md).
 - **Exporte**: die archivierten TSE-Daten zum Herunterladen.
 - **Gefahrenzone**: die TSE endgültig deaktivieren.
 
@@ -235,7 +235,7 @@ Solange die automatische Meldung noch nicht verfügbar ist – oder wenn du den 
 
 ### Eigene Installation {/* #mitteilung-selbst-betrieben */}
 
-Auf einer [eigenen Installation](../selbst-betreiben/intro.md) übermittelt OpenEOS die Mitteilung nur, wenn der Betreiber **selbst bei ELSTER als Softwarehersteller registriert** ist und eigene Zugangsdaten für die ELSTER-Schnittstelle (ERiC) einrichtet – die Schnittstelle von openeos.de darf nicht weitergegeben werden. Ohne diese Registrierung meldest du [selbst in Mein ELSTER](#mitteilung-manuell); die Seite **Angaben für die Finanzamt-Meldung (ELSTER)** gibt es auch dort.
+Eine [eigene Installation](../selbst-betreiben/intro.md) meldet nicht automatisch: Dafür bräuchte der Betreiber eine **eigene Registrierung bei ELSTER als Softwarehersteller** und eine eigene Anbindung der ELSTER-Schnittstelle (ERiC) – die Schnittstelle von openeos.de darf nicht weitergegeben werden, und eine fertige Einstellung dafür gibt es nicht. Du meldest deshalb [selbst in Mein ELSTER](#mitteilung-manuell); die Seite **Angaben für die Finanzamt-Meldung (ELSTER)** gibt es auch dort.
 
 ### Steuernummer-Formate {/* #steuernummer-formate */}
 

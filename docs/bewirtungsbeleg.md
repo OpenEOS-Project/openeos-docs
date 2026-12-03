@@ -8,6 +8,10 @@ description: Bewirtungsbeleg an der Kasse ausstellen – was draufsteht, was der
 
 Wer Geschäftspartner oder Kunden bewirtet, kann die Kosten zu 70 % als Betriebsausgabe absetzen – aber nur mit einem ordentlichen Beleg. OpenEOS stellt diesen **Bewirtungsbeleg** an der Kasse aus: eine Rechnung mit eigener Nummer, alle Angaben maschinell gedruckt, darunter Leerzeilen für das, was der Gast selbst ergänzt.
 
+:::info[Regeln aus Deutschland]
+Die Regeln auf dieser Seite gelten in Deutschland. Den Beleg kann die Kasse auch in anderen Ländern ausstellen; ob er dort als Nachweis genügt, klärst du mit deiner Steuerberatung.
+:::
+
 :::tip[Danke]
 Die Idee kam von [till-mueller](https://github.com/till-mueller) ([openeos-web#9](https://github.com/OpenEOS-Project/openeos-web/issues/9)).
 :::

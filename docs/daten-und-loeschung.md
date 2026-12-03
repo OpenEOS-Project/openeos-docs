@@ -6,17 +6,17 @@ description: Konto löschen, Neuigkeiten per E-Mail abbestellen und was passiert
 
 # Konto, Newsletter und Löschung
 
-Hier steht, wie du dein Konto löschst, Neuigkeiten per E-Mail an- oder abbestellst, was mit den Daten passiert, wenn eine Organisation gelöscht wird, und welche Daten OpenEOS [von selbst löscht](#fristen). Die rechtlichen Grundlagen findest du in den [AGB](https://openeos.de/agb) (Ziffer 10.4, 15.10 und 20.5), im [Auftragsverarbeitungsvertrag](https://openeos.de/avv) (Ziffer 10) und in der [Datenschutzerklärung](https://openeos.de/datenschutz).
+Hier steht, wie du dein Konto löschst, Neuigkeiten per E-Mail an- oder abbestellst, was mit den Daten passiert, wenn eine Organisation gelöscht wird, und welche Daten OpenEOS [von selbst löscht](#fristen). Die rechtlichen Grundlagen findest du in den [AGB](https://openeos.de/agb) (Ziffer 10.4 und 15.10), im [Auftragsverarbeitungsvertrag](https://openeos.de/avv) (Ziffer 10) und in der [Datenschutzerklärung](https://openeos.de/datenschutz).
 
 ## Neuigkeiten per E-Mail {/* #newsletter */}
 
-Bei der Registrierung kannst du freiwillig ankreuzen, dass du gelegentlich Neuigkeiten zu OpenEOS bekommen möchtest. Unter **Einstellungen → Persönlich → Konto → Neuigkeiten per E-Mail** gibst du diese Einwilligung jederzeit oder widerrufst sie mit dem Schalter. Darunter siehst du, wann du eingewilligt bzw. widerrufen hast; beide Zeitpunkte speichern wir als Nachweis.
+Bei der Registrierung kannst du freiwillig ankreuzen, dass du gelegentlich Neuigkeiten zu OpenEOS bekommen möchtest. Im Menü unter deinem Namen unten links unter **Persönliche Einstellungen → Konto → Neuigkeiten per E-Mail** gibst du diese Einwilligung jederzeit oder widerrufst sie mit dem Schalter. Darunter siehst du, wann du eingewilligt bzw. widerrufen hast; beide Zeitpunkte speichern wir als Nachweis.
 
 Jede Neuigkeiten-Mail enthält außerdem einen Abmeldelink. Er führt auf eine Seite, auf der du mit **Abmelden** widerrufst – auch ohne Anmeldung. E-Mails zu deinem Konto (zum Beispiel Anmeldelinks, Rechnungen oder Löschankündigungen) bekommst du weiterhin.
 
 ## Konto löschen {/* #konto-loeschen */}
 
-Unter **Einstellungen → Persönlich → Konto → Konto löschen** löschst du dein Benutzerkonto selbst.
+Unter **Persönliche Einstellungen → Konto → Konto löschen** löschst du dein Benutzerkonto selbst.
 
 ![Konto löschen in den persönlichen Einstellungen](/img/screens/de/settings-account.png)
 
@@ -48,7 +48,7 @@ Bis dahin gilt:
 - Die Organisation ist nur noch lesend nutzbar – du kannst alles ansehen und exportieren, wie unter [30 Tage nur lesend](#nur-lesend) beschrieben.
 - Neue Organisationen anlegen oder anderen beitreten kannst du nicht mehr. Mitgliedschaften in anderen Organisationen und deine API-Tokens entfernen wir sofort.
 - Du bekommst gleich eine Bestätigung mit dem Termin und **10 Tage** sowie **einen Tag** vorher eine Erinnerung per E-Mail.
-- Mit **Löschung abbrechen** im Hinweis oben (oder unter **Einstellungen → Persönlich → Konto**) holst du Konto und Organisation zurück, solange sie noch nicht endgültig gelöscht sind. Entfernte Mitgliedschaften in anderen Organisationen und API-Tokens kommen dabei nicht zurück.
+- Mit **Löschung abbrechen** im Hinweis oben (oder unter **Persönliche Einstellungen → Konto**) holst du Konto und Organisation zurück, solange sie noch nicht endgültig gelöscht sind. Entfernte Mitgliedschaften in anderen Organisationen und API-Tokens kommen dabei nicht zurück.
 
 Am Termin löschen wir die Daten der Organisation endgültig (siehe [Endgültige Löschung](#endgueltig)) und danach dein Konto. Du bekommst eine letzte Bestätigung per E-Mail.
 
@@ -108,7 +108,7 @@ Manche Daten löscht OpenEOS auf [app.openeos.de](https://app.openeos.de) nach f
 - **Bedienungen**: nach den Fristen unter [Bedienungen → Automatisch löschen](./bedienungen.md#loeschfristen).
 - **Speisekarten-Importe** des [Assistenten](./assistent.md#datenschutz): hochgeladene Dateien nach spätestens 24 Stunden, der erkannte Vorschlag nach 30 Tagen.
 - **Zustellprotokoll** der [Webhooks](./integrationen/webhooks.md#protokoll): nach 30 Tagen.
-- **Support-Chat**: 12 Monate nach der letzten Nachricht und dem Ende der Nutzung.
+- **Früherer Support-Chat** (unter **Support → Früher**): 12 Monate nach der letzten Nachricht und dem Ende der Nutzung.
 - **Konten ohne Organisation**, die 24 Monate nicht genutzt wurden: Wir kündigen das per E-Mail an und anonymisieren das Konto frühestens 30 Tage später. Meldest du dich vorher an, bleibt es bestehen.
 
 Organisationen ohne Buchung schließt OpenEOS nach 24 Monaten, wie unter [Organisation löschen](#organisation-loeschen) beschrieben. Was du darüber hinaus selbst exportieren willst, exportiere rechtzeitig. Wer OpenEOS selbst betreibt, legt die Fristen selbst fest.

@@ -9,13 +9,13 @@ description: Das Sortiment gliedern — über den Dialog „Kategorien bearbeite
 Kategorien gliedern dein Sortiment. An der Kasse erscheinen sie als Spalte links (am Telefon als Leiste oben); ein Tipp darauf zeigt die zugehörigen Produkte. Typisch sind *Getränke*, *Speisen*, *Kuchen*. Über allen Kategorien steht an der Kasse **Favoriten**, sobald du Produkte als [Favorit](./produkte.md#favoriten) markierst.
 
 :::info[Kein eigener Menüpunkt mehr]
-Kategorien wurden früher über einen eigenen Eintrag in der Navigation gepflegt. Sie liegen jetzt dort, wo man sie braucht: auf der **Produktseite**.
+In der Seitenleiste gibt es nur den Eintrag **Produkte** (Gruppe **Veranstaltung**). Die Kategorien erreichst du dort über den Reiter **Kategorien** oder über das Symbol **Kategorien bearbeiten**.
 :::
 
 ## Kategorien bearbeiten
 
 1. Öffne **Produkte**.
-2. Klicke oben rechts auf das Symbol **Kategorien bearbeiten**.
+2. Klicke oben rechts auf das Symbol **Kategorien bearbeiten**. Alternativ öffnest du den Reiter **Kategorien**: Dort stehen alle Kategorien als Liste mit **Kategorie erstellen**, **Bearbeiten** und **Löschen**.
 3. Im Dialog **Kategorien** legst du mit **Kategorie erstellen** neue Kategorien an, bearbeitest oder löschst bestehende und änderst die Reihenfolge, indem du eine Zeile am Griff ziehst.
 
 ![Der Dialog „Kategorien bearbeiten“ auf der Produktseite](/img/screens/de/categories-dialog.png)

@@ -9,13 +9,13 @@ description: Structure your range — through the "Edit categories" dialog on th
 Categories structure your range. At the till they appear as the left-hand column (as a bar at the top on a phone); tapping one shows its products. Typical ones are *Drinks*, *Food*, *Cakes*. Above all categories the till shows **Favorites** as soon as you mark products as [favorites](./produkte.md#favoriten).
 
 :::info[No longer its own menu entry]
-Categories used to have their own entry in the navigation. They now live where they are needed: on the **products page**.
+The sidebar only has the **Products** entry (group **Event**). There you reach the categories through the **Categories** tab or the **Edit categories** icon.
 :::
 
 ## Editing categories
 
 1. Open **Products**.
-2. Click the **Edit categories** icon at the top right.
+2. Click the **Edit categories** icon at the top right. Alternatively, open the **Categories** tab: it lists all categories with **Create category**, **Edit** and **Delete**.
 3. In the **Categories** dialog, **Create category** adds new categories; you can edit or delete existing ones and change the order by dragging a row by its handle.
 
 ![The "Edit categories" dialog on the products page](/img/screens/en/categories-dialog.png)

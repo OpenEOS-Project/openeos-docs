@@ -8,7 +8,7 @@ description: Create areas and tables, design the floor plan and enable them for 
 
 Under **Tables** you define where your guests sit: which **tables** stand in which **areas** (for example *Tent A*, *Hall*, *Beer garden*) and how they are arranged on the **floor plan**. The till later shows these tables as a list and as a map, colored for "free", "open" and "waiting for service".
 
-You reach the page via **Tables** in the sidebar. Administrators and members with the events permission can edit it.
+You reach the page via **Tables** in the sidebar (group **Till & devices**). Administrators and members with the events permission can edit it.
 
 :::info[Set up once, use at every event]
 Areas and tables belong to the **organization**, not to an event. Your marquee is set up the same way every year — you draw it once and reuse the plan at every event. **Whether** an event works with tables and **which areas** it uses is set in the [event](./veranstaltungen.md#tische).

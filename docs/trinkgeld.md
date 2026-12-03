@@ -57,7 +57,7 @@ Kartentrinkgeld landet auf dem Konto des Vereins. Einer **angestellten** Bedienu
 - **Wer bekommt es:** nur Bedienungen mit „Arbeitnehmer (Lohnkonto)“. Bei allen anderen lehnt OpenEOS die Auszahlung ab: Bei Ehrenamtlichen gehört das Kartentrinkgeld dem Verein. Gäbe der Verein es weiter, wäre das kein Trinkgeld, sondern eine Zuwendung des Vereins (mögliche Vergütung bzw. Mittelverwendung).
 - **Wie viel:** höchstens das offene Kartentrinkgeld der Bedienung, also ihr Kartentrinkgeld abzüglich dessen, was schon ausgezahlt ist.
 - **Wer zahlt aus:** eine Schichtleitung an der Kasse oder ein Admin in der Verwaltung, auch direkt bei der [Abrechnung](./bedienungen.md#abrechnen).
-- **Nur mit Bargeld:** Die Auszahlung geht nur, wo die Kasse Bargeld annehmen darf (Betriebsart [Alle Funktionen](./betriebsarten.md#alle-funktionen)).
+- **Nur mit Bargeld:** Die Auszahlung geht nur, wo die Kasse Bargeld annehmen darf (Betriebsart [Alle Funktionen](./betriebsarten.md#alle-funktionen), in Deutschland nur mit aktiver Cloud-TSE).
 - **Beleg und Quittung:** Jede Auszahlung ist ein eigener Kassenbeleg, mit [Cloud-TSE](./integrationen/cloud-tse.md) signiert: `TrinkgeldAN` und Bar jeweils negativ, Empfängerin bzw. Empfänger im Beleg. Dazu druckt OpenEOS eine Quittung mit Unterschriftszeile. Die Auszahlung lässt sich nicht ändern oder löschen.
 - **Kassenbuch:** Das ausgezahlte Geld mindert den Soll-Bestand der Schublade, aus der es kommt (siehe [Kassenbuch](./kassenbuch.md)).
 
@@ -73,7 +73,7 @@ Trinkgeld, das ohne Bon gegeben wird – etwa ins **Trinkgeldglas** an der Theke
 
 ## Ältere Vorgänge {/* #bestand */}
 
-Bis November 2026 hat OpenEOS Trinkgeld immer mit 0 % gebucht und für die ganze Organisation festgelegt, ob es an den Verein oder an die Helfer geht (Einstellung unter **Cloud-TSE → Kassen-Nachschau**). Vorgänge aus dieser Zeit bleiben so, wie sie signiert wurden. Für neue Vorgänge zählt nur noch das Kennzeichen der Bedienung.
+Bis November 2026 hat OpenEOS Trinkgeld immer mit 0 % gebucht und für die ganze Organisation festgelegt, ob es an den Verein oder an die Helfer geht (früher eine Einstellung unter **Cloud-TSE → Kassen-Nachschau**, die es nicht mehr gibt). Vorgänge aus dieser Zeit bleiben so, wie sie signiert wurden. Für neue Vorgänge zählt nur noch das Kennzeichen der Bedienung.
 
 ## Siehe auch
 

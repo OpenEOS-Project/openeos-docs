@@ -8,7 +8,7 @@ description: Configure discount vouchers that can be redeemed at the till.
 
 **Discount vouchers** are discounts or perks that till staff can select during checkout — for example a volunteer discount or a free-drink voucher. You configure the available vouchers centrally so they are consistently available at all tills.
 
-You can find this section via **Discount vouchers** in the sidebar.
+You can find this section via **Discount vouchers** in the sidebar (group **Payments**; in the [Orders only](./betriebsarten.md#nur-bons) operating mode the group is hidden).
 
 ![Discount Vouchers](/img/screens/en/discounts.png)
 

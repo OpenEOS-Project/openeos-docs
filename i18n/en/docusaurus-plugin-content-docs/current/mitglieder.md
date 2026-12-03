@@ -6,7 +6,7 @@ description: Invite members and assign module-based permissions.
 
 # Members & Permissions
 
-Under **Members** you manage your organization's team. You invite new members and define which areas each member is allowed to access.
+Under **Members** (sidebar, group **Organization**) you manage your organization's team. You invite new members and define which areas each member is allowed to access.
 
 ![Members overview](/img/screens/en/members.png)
 
@@ -49,7 +49,7 @@ Contact support – we raise the maximum for your organization. The same applies
 
 The following modules can be enabled individually for members:
 
-- **Products** (this includes **Stations**)
+- **Products** (this includes **Categories**, **Stations** and **Tokens**)
 - **Events** (this includes **Tables**)
 - **Devices** (this includes **Printers**)
 - **Members** – see the member list with names and e-mail addresses, invite and assign permissions

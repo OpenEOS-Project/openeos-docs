@@ -6,7 +6,10 @@ description: Manage personal settings and organization settings.
 
 # Settings
 
-Under **Settings** you manage your personal data as well as your organization's settings. You reach them through the menu under your name at the bottom left of the sidebar. The section is divided into two tabs: **Personal** and **Organization**.
+Under **Settings** you manage your personal data as well as your organization's settings. The section is divided into two tabs: **Personal** and **Organization**. There are two ways in:
+
+- **Settings** in the sidebar (group **Organization**) opens the **Organization** tab directly.
+- **Personal settings** in the menu under your name at the bottom left opens the **Personal** tab.
 
 Every sub-tab consists of cards with the same header: an icon, the title and a short explanation of what you set there.
 
@@ -43,7 +46,7 @@ Basic information about your organization:
 - **Logo** – displayed on the public [volunteer schedule page](./schichtplaene.md) and in the shop (PNG, JPG, or WEBP, max. 5 MB).
 - **Name** – appears on invoices and receipts.
 - **Description** – optional additional text.
-- **No VAT** – for associations and small businesses (§ 19 UStG). When on, all products carry 0 % and no tax rate can be chosen. Receipts, refund receipts and deposit returns then carry the notice „Steuerfrei nach § 19 Abs. 1 UStG (Kleinunternehmer)“ (tax-exempt as a small business) and never a VAT amount. When your revenue in OpenEOS reaches 80 % of the 100,000 € limit, the dashboard warns you. Once your organization has transactions with the [Cloud TSE](./integrationen/cloud-tse.md#kleinunternehmer), you no longer change the tax status with this switch but via **Change tax status**: OpenEOS creates a cash point closing first.
+- **No VAT** – for associations and small businesses (in Germany under § 19 UStG). When on, all products carry 0 % and no tax rate can be chosen. Receipts, refund receipts and deposit returns then never carry a VAT amount but a notice: in Germany „Steuerfrei nach § 19 Abs. 1 UStG (Kleinunternehmer)“ (tax-exempt as a small business), in other countries „Steuerbefreit – keine Umsatzsteuer ausgewiesen“ (tax-exempt, no VAT shown). When off, the product form offers the VAT rates of your organization's country (see [Products](./produkte.md#produkt-erstellen)). When your revenue in OpenEOS reaches 80 % of the 100,000 € limit, the dashboard warns you. Once your organization has a [Cloud TSE](./integrationen/cloud-tse.md#kleinunternehmer), the switch opens a dialog: **Create closing and switch** first creates a cash point closing, then switches.
 - **Delete organization** – a card of its own below the details, administrators only. Afterwards the organization is read-only for 30 days so you can export all data; then it is permanently deleted. Emails come beforehand (announcement, 10 days and one day before), and until then you can cancel the deletion. See [Account, newsletter and deletion](./daten-und-loeschung.md#organisation-loeschen).
 
 ![Organization settings – General](/img/screens/en/settings-organisation.png)
@@ -56,7 +59,7 @@ The address is also the billing address when you [pay for an event](./veranstalt
 
 ### Tax details {/* #steuerangaben */}
 
-Under **Tax details** you enter the **Official name** (if it differs from the organization's name), the **Tax number** and/or the **VAT ID**. One of the two numbers is enough. For the [Cloud TSE](./integrationen/cloud-tse.md) the tax number or VAT ID is required, together with the address under **Contact**, see [Organization: Tax details](./organisation.md#steuerangaben).
+Under **Tax details** you enter the **Official name** (if it differs from the organization's name), the **Tax number** and/or the **VAT ID**. German organizations also get **Federal state of the tax office** (derived automatically from the 13-digit ELSTER format) and **W-IdNr. (optional)**, plus the **Tax office notification** block. Outside Germany one of the two numbers is enough. For the [Cloud TSE](./integrationen/cloud-tse.md) in Germany the **tax number** and the address under **Contact** are required; the VAT ID does not replace the tax number there, see [Organization: Tax details](./organisation.md#steuerangaben).
 
 ### Operating mode {/* #betriebsart */}
 
@@ -128,12 +131,12 @@ Earlier versions had more sub-tabs. These settings now live where they are neede
 
 - **Checkout mode** (**Pay immediately** or **Run a tab**) and the **tables** are set per event, in the [event](./veranstaltungen.md) dialog. How this looks at the till is described under [Till](./kasse.md#senden-oder-kassieren).
 - **SumUp** is set up as an [integration](./integrationen/sumup.md): activate it under **Integrations**, then configure it on its own **SumUp** page.
-- **Invoices** are under **Invoices** in the sidebar. The billing address is the address under [Contact](#contact).
+- **Invoices** are under **Invoices** in the sidebar (group **Organization**, admins only). The billing address is the address under [Contact](#contact).
 - **Cashless mode** from the former **Payments** sub-tab no longer exists as a separate switch. It is now the **Cashless** operating mode under [Operating mode](#betriebsart).
 
 ## Legal {/* #rechtliches */}
 
-In the menu under your name at the bottom left, next to **Settings**, there is the entry **Legal**. There you find:
+**Legal** is in the sidebar in the **Organization** group. There you find:
 
 ![Legal: contracts, ELSTER details, template for the shop](/img/screens/en/legal.png)
 
@@ -146,7 +149,7 @@ You accept the current AGB and AVV at registration and with every paid booking. 
 
 ## Appearance and language
 
-The menu under your name at the bottom left is quicker than the settings:
+The menu under your name at the bottom left is quicker than the settings. It also holds **Personal settings** and **Sign out**:
 
 - **Appearance:** **Light**, **Dark** or **System** (follows your device).
 - **Language:** **Deutsch** or **English**.

@@ -12,15 +12,15 @@ Mit dem **Pfand**-Modul erhebst du Pfand auf Becher, Flaschen oder Geschirr. Du 
 
 ## Pfand-Typ erstellen
 
-Klicke auf **Pfand-Typ erstellen** und lege einen Pfand-Typ an: **Name** (z. B. „Mehrwegbecher“) und **Pfandbetrag (€)** (z. B. 2,00). Unter **Mehrwertsteuer** wählst du den Steuersatz der Getränke bzw. Waren, für die dieses Pfand gilt – meist 19 %. Nur **aktive** Pfand-Typen sind an der Kasse nutzbar. Anschließend weist du den Pfand-Typ im Dialog deiner Getränke- bzw. Geschirr-[Produkte](./produkte.md) zu.
+Klicke auf **Pfand-Typ erstellen** und lege einen Pfand-Typ an: **Name** (z. B. „Mehrwegbecher“) und **Pfandbetrag (€)** (z. B. 2,00). Unter **Mehrwertsteuer** wählst du den Steuersatz der Getränke bzw. Waren, für die dieses Pfand gilt – meist den Regelsatz (in Deutschland 19 %). Zur Auswahl stehen die Sätze des [Landes deiner Organisation](./betriebsarten.md#land); voreingestellt ist dessen Regelsatz. Für Länder ohne hinterlegte Sätze gibt es nur 0 %. Weist deine Organisation keine Umsatzsteuer aus, ist das Feld gesperrt. Nur **aktive** Pfand-Typen sind an der Kasse nutzbar. Anschließend weist du den Pfand-Typ im Dialog deiner Getränke- bzw. Geschirr-[Produkte](./produkte.md) zu.
 
 ![Pfand-Typ erstellen](/img/screens/de/pfand-dialog.png)
 
 ## Pfand und Umsatzsteuer {/* #umsatzsteuer */}
 
-Pfand gehört steuerlich zum Entgelt (Abschn. 10.1 Abs. 8 UStAE): Es wird mit dem Steuersatz der Ware versteuert, für die es erhoben wird, und eine Pfandrückgabe mindert Umsatz und Umsatzsteuer wieder zum selben Satz (§ 17 UStG). OpenEOS rechnet deshalb so:
+In Deutschland gehört Pfand steuerlich zum Entgelt (Abschn. 10.1 Abs. 8 UStAE): Es wird mit dem Steuersatz der Ware versteuert, für die es erhoben wird, und eine Pfandrückgabe mindert Umsatz und Umsatzsteuer wieder zum selben Satz (§ 17 UStG). OpenEOS rechnet deshalb so:
 
-- Jeder Pfand-Typ hat **einen** Steuersatz (19 %, 7 % oder 0 %, voreingestellt 19 %). Gibst du Pfand für Waren mit unterschiedlichem Satz aus, lege dafür getrennte Pfand-Typen an. Üblich sind:
+- Jeder Pfand-Typ hat **einen** Steuersatz (in Deutschland 19 %, 7 % oder 0 %, voreingestellt 19 %). Gibst du Pfand für Waren mit unterschiedlichem Satz aus, lege dafür getrennte Pfand-Typen an. In Deutschland üblich sind:
 
   | Pfand-Typ | Satz | Warum |
   |---|---|---|
@@ -43,7 +43,7 @@ Deshalb führt OpenEOS je Organisation einen **Altsaldo**: Pfand, das vor der Um
 
 - Dieser Teil steht auf dem Beleg als „Pfandrückgabe … (Altsaldo vor USt-Umstellung)“, ohne MwSt-Zeile, in der TSE und im DSFinV-K-Export als nicht steuerbar (USt-Schlüssel 5) und im Bericht **Umsatzsteuer** bei 0 %.
 - Erst wenn der Altsaldo aufgebraucht ist, mindert eine Rückgabe Umsatz und Umsatzsteuer zum Satz des Pfand-Typs.
-- Den offenen Altsaldo zeigt OpenEOS bei den Pfand-Einstellungen.
+- Den offenen Altsaldo zeigt OpenEOS als Hinweis über der Liste auf der Seite **Pfand**.
 
 :::tip[Altsaldo mit der Steuerberatung klären]
 Statt den Altsaldo nach und nach abzubauen, kann man ihn auch einmalig zum Umstellungszeitpunkt nachversteuern; danach mindert jede Rückgabe die Steuer zum vollen Satz. Das bildet OpenEOS nicht ab – stimm es mit deiner Steuerberatung ab. Pfand ohne Umsatzsteuer ohne genehmigtes Saldierungsverfahren war für umsatzsteuerpflichtige Vereine nicht richtig; für frühere Zeiträume kann eine Berichtigung nach § 153 AO nötig sein.
@@ -51,7 +51,7 @@ Statt den Altsaldo nach und nach abzubauen, kann man ihn auch einmalig zum Umste
 
 ### Kleinunternehmer {/* #kleinunternehmer */}
 
-Ist deine Organisation **ohne Umsatzsteuer** (Kleinunternehmer nach § 19 UStG, Einstellung in der [Organisation](./einstellungen.md#allgemein)), weist OpenEOS weiterhin keine MwSt aus, und der Steuersatz des Pfand-Typs wirkt nicht. Pfand steht dann wie alle Umsätze als steuerfrei (USt-Schlüssel 6) im Export; es zählt zum Gesamtumsatz nach § 19 UStG, Rückgaben mindern ihn. Der Altsaldo spielt für Kleinunternehmer keine Rolle und wird nicht verbraucht.
+Ist deine Organisation **ohne Umsatzsteuer** (z. B. Kleinunternehmer nach § 19 UStG, Einstellung in der [Organisation](./einstellungen.md#allgemein)), weist OpenEOS weiterhin keine MwSt aus, und der Steuersatz des Pfand-Typs wirkt nicht. Pfand steht dann wie alle Umsätze als steuerfrei (USt-Schlüssel 6) im Export; es zählt zum Gesamtumsatz nach § 19 UStG, Rückgaben mindern ihn. Der Altsaldo spielt für Kleinunternehmer keine Rolle und wird nicht verbraucht.
 
 :::note
 Das ist keine Steuerberatung. Prüfe die Sätze für deinen Verein selbst bzw. mit deiner Steuerberatung.

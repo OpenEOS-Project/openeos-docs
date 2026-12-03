@@ -8,7 +8,7 @@ description: Rabatt-Bons konfigurieren, die an der Kasse eingelöst werden könn
 
 **Rabatt-Bons** sind Gutscheine oder Vergünstigungen, die das Kassenpersonal beim Bezahlen auswählen kann – etwa ein Helfer-Rabatt oder ein Freigetränk-Bon. Du konfigurierst die verfügbaren Bons zentral, damit sie an allen Kassen einheitlich zur Verfügung stehen.
 
-Du findest den Bereich über **Rabatt-Bons** in der Seitenleiste.
+Du findest den Bereich über **Rabatt-Bons** in der Seitenleiste (Gruppe **Bezahlen**; in der Betriebsart [Nur Bons](./betriebsarten.md#nur-bons) fehlt die Gruppe).
 
 ![Rabatt-Bons](/img/screens/de/discounts.png)
 

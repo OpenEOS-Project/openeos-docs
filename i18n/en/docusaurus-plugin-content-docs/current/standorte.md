@@ -8,7 +8,7 @@ description: Production stations for routing orders to the kitchen, bar, or serv
 
 **Production stations** (or just stations) determine where orders are routed — for example to the **kitchen**, **bar**, or **serving area**. This way, a sausage order goes to the grill and a beer order goes to the bar. Combined with printers and displays, stations keep operations running smoothly behind the scenes.
 
-You can reach this section via **Stations** in the sidebar. Stations relate to the active event.
+You can reach this section via **Stations** in the sidebar (group **Event**). Stations relate to the active event.
 
 ![Production stations](/img/screens/en/stations.png)
 

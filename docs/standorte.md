@@ -8,7 +8,7 @@ description: Produktionsstandorte für die gezielte Weiterleitung von Bestellung
 
 **Produktionsstandorte** (kurz: Standorte) bestimmen, wohin Bestellungen weitergeleitet werden – etwa an **Küche**, **Bar** oder **Ausgabe**. So landet eine Bratwurst-Bestellung am Grill und ein Bier an der Theke. In Verbindung mit Druckern und Displays sorgen Standorte für reibungslose Abläufe im Hintergrund.
 
-Du erreichst den Bereich über **Standorte** in der Seitenleiste. Auch Standorte beziehen sich auf die aktive Veranstaltung.
+Du erreichst den Bereich über **Standorte** in der Seitenleiste (Gruppe **Veranstaltung**). Auch Standorte beziehen sich auf die aktive Veranstaltung.
 
 ![Produktionsstandorte](/img/screens/de/stations.png)
 

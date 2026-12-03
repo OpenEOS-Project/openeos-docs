@@ -12,7 +12,7 @@ Die **Auswertung** zeigt Umsatz, Bestellungen und Produktanalysen im Überblick.
 
 ## Zeitraum und Veranstaltung wählen
 
-Oben filterst du die Auswertung nach **Veranstaltung** und **Zeitraum**; voreingestellt ist die aktive Veranstaltung. Für den Zeitraum stehen Schnellauswahlen **Heute**, **Gestern** und **Gesamt** zur Verfügung; alternativ wählst du ein **Von**- und **Bis**-Datum.
+Oben filterst du die Auswertung nach **Veranstaltung** und **Zeitraum**; voreingestellt ist die aktive Veranstaltung. Für den Zeitraum stehen Schnellauswahlen **Heute**, **Gestern** und **Gesamt** zur Verfügung; alternativ wählst du ein **Von**- und **Bis**-Datum. Mit **Alle Veranstaltungen** fehlen die Bestellungen der [Demo-Veranstaltung](./veranstaltungen.md#demo); wählst du die Demo aus, siehst du ihre Testbestellungen.
 
 ## Kennzahlen
 
@@ -40,7 +40,7 @@ Top-Produkte und Top-Kategorien rechnen **netto**: Stornos und erstattete Mengen
 
 ## Umsatzsteuer {/* #umsatzsteuer */}
 
-Die Karte **Umsatzsteuer** zeigt je **Steuersatz** die Spalten **Ware**, **Pfand**, **Pfand-Rückgabe**, **Brutto**, **Netto** und **Umsatzsteuer**, darunter die **Summe**. Pfand gehört zum Entgelt und steht beim Satz seines [Pfand-Typs](./pfand.md#umsatzsteuer); Pfand-Rückgaben mindern ihn. [Trinkgeld](./trinkgeld.md) an den Verein gehört seit November 2026 ebenfalls zum Entgelt und wird anteilig beim Satz der Ware versteuert; Trinkgeld angestellter Bedienungen ist kein Entgelt des Vereins.
+Die Karte **Umsatzsteuer** zeigt je **Steuersatz** die Spalten **Ware**, **Pfand**, **Pfand-Rückgabe**, **Trinkgeld**, **Brutto**, **Netto** und **Umsatzsteuer**, darunter die **Summe**. Pfand gehört zum Entgelt und steht beim Satz seines [Pfand-Typs](./pfand.md#umsatzsteuer); Pfand-Rückgaben mindern ihn. [Trinkgeld](./trinkgeld.md) an den Verein gehört seit November 2026 ebenfalls zum Entgelt und wird anteilig beim Satz der Ware versteuert; Trinkgeld angestellter Bedienungen ist kein Entgelt des Vereins; die Karte nennt es in einer eigenen Zeile („nicht steuerbar“).
 
 ![Auswertung: Umsatzsteuer je Satz](/img/screens/de/reports-vat.png)
 

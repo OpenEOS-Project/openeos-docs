@@ -6,7 +6,7 @@ description: Monitor, filter, and track all orders in your organization.
 
 # Orders
 
-Under **Orders** you get an overview of all orders in your organization — regardless of whether they were placed at the till, at a table, or online. Each row shows number, table (if any), channel and till, items, status, payment, amount and time. The section is used for live monitoring during operations and for tracing individual transactions.
+Under **Orders** (in the sidebar, in the event's group) you get an overview of all orders in your organization — regardless of whether they were placed at the till, at a table, or online. Each row shows number, table (if any), channel and till, items, status, payment, amount and time. The section is used for live monitoring during operations and for tracing individual transactions.
 
 ![Orders overview](/img/screens/en/orders.png)
 
@@ -30,9 +30,9 @@ Use the fields to narrow the list by:
 - **Payments** – cash, card, SumUp or discount voucher
 - **Channels** – **Table service**, **Counter** or **Online**
 - **Date range** – **From (date)** and **To (date)** (calendar days)
-- **Events** – by event
+- **Events** – by event. The active event is preselected; **All events** shows every event.
 
-The key metrics at the top and the export follow the same filters. Use the **Refresh** icon to reload the list.
+The key metrics at the top and the export follow the same filters. In [Orders only](./betriebsarten.md#nur-bons) the **Payments** filter and the **Payment** and **Total** columns are hidden. Use the **Refresh** icon to reload the list.
 
 ## Export as CSV
 

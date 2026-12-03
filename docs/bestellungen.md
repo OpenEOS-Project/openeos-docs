@@ -6,7 +6,7 @@ description: Alle Bestellungen der Organisation überwachen, filtern und nachver
 
 # Bestellungen
 
-Unter **Bestellungen** siehst du alle Bestellungen deiner Organisation im Überblick – unabhängig davon, ob sie an der Kasse, am Tisch oder online aufgegeben wurden. Jede Zeile zeigt Nummer, Tisch (falls vorhanden), Kanal und Kasse, Artikel, Status, Zahlung, Betrag und Zeit. Der Bereich dient der Live-Überwachung während des Betriebs und der Nachverfolgung einzelner Vorgänge.
+Unter **Bestellungen** (in der Seitenleiste in der Gruppe der Veranstaltung) siehst du alle Bestellungen deiner Organisation im Überblick – unabhängig davon, ob sie an der Kasse, am Tisch oder online aufgegeben wurden. Jede Zeile zeigt Nummer, Tisch (falls vorhanden), Kanal und Kasse, Artikel, Status, Zahlung, Betrag und Zeit. Der Bereich dient der Live-Überwachung während des Betriebs und der Nachverfolgung einzelner Vorgänge.
 
 ![Bestellübersicht](/img/screens/de/orders.png)
 
@@ -30,9 +30,9 @@ Am oberen Rand siehst du zusammengefasst:
 - **Zahlungen** – bar, Karte, SumUp oder Rabatt-Bon
 - **Kanäle** – **Bedienung** (am Tisch), **Bon-Kasse** (an der Theke) oder **Online**
 - **Zeitraum** – **Von (Datum)** und **Bis (Datum)** (Kalendertage)
-- **Veranstaltungen** – nach Veranstaltung
+- **Veranstaltungen** – nach Veranstaltung. Voreingestellt ist die aktive Veranstaltung; mit **Alle Veranstaltungen** siehst du alle.
 
-Die Kennzahlen oben und der Export richten sich nach denselben Filtern. Mit dem Symbol **Aktualisieren** lädst du die Liste neu.
+Die Kennzahlen oben und der Export richten sich nach denselben Filtern. In [Nur Bons](./betriebsarten.md#nur-bons) fehlen der Filter **Zahlungen** und die Spalten **Zahlung** und **Gesamt**. Mit dem Symbol **Aktualisieren** lädst du die Liste neu.
 
 ## Als CSV exportieren
 

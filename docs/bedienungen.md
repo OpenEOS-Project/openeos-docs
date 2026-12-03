@@ -18,7 +18,7 @@ Eine **Bedienung** ist ein Kassenprofil ohne Konto und ohne E-Mail. Es besteht a
 
 ## Wer Bedienungen verwaltet {/* #verwalten */}
 
-Bedienungen verwalten **Administratoren** und Mitglieder mit der Berechtigung **Bedienungen** (vergeben unter [Mitglieder](./mitglieder.md#modulbasierte-berechtigungen)). Du erreichst den Bereich über **Bedienungen** in der Seitenleiste.
+Bedienungen verwalten **Administratoren** und Mitglieder mit der Berechtigung **Bedienungen** (vergeben unter [Mitglieder](./mitglieder.md#modulbasierte-berechtigungen)). Du erreichst den Bereich über **Bedienungen** in der Seitenleiste (Gruppe **Kasse & Geräte**).
 
 ![Bedienungen: Liste mit Rolle, PIN, Status und Aktionen](/img/screens/de/waiters.png)
 

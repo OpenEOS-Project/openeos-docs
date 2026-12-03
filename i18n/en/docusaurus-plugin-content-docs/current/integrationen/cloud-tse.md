@@ -56,7 +56,7 @@ You add the cloud TSE explicitly when you buy an event: in the operating mode **
 - The **Cloud TSE** page shows the date under **Automatic deactivation**. The admins get an e-mail after the deactivation.
 - Afterwards your tills in Germany accept **no cash** until the next paid event starts. For it, OpenEOS automatically sets up a **new TSE** with a new serial number. Receipts and exports of the old TSE stay available.
 - **Next event within the next 3 months:** if your next **paid event** starts in one of the **next three calendar months**, the TSE simply stays active instead of being deactivated and set up again. Serial number and till stay the same.
-  - **Why:** a new TSE costs a one-time 10 € activation with our provider, every active month 3.90 €. Bridging one or two months without an event is cheaper than a new TSE. OpenEOS bears these idle months – **you are not charged for them**.
+  - **Why:** bridging one or two months without an event is cheaper than setting up a new TSE. OpenEOS bears these idle months – **you are not charged for them**.
   - **Examples** (event in November): next event in December, January or February → the TSE stays active until then. Next event only in March → the TSE is deactivated at the end of November, and OpenEOS sets up a new one for March.
   - The decision is made **again every month** on the last day of the month at 8 pm. An event booked on that day still counts if it is paid or unlocked by then.
   - If you cancel the event the TSE is kept for, [Activation cancelled](#storno) applies: unless another paid event is coming up within the next three months, OpenEOS deactivates the TSE.

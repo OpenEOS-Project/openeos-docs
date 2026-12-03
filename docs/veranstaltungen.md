@@ -210,7 +210,7 @@ Organisationen, die schon gekauft haben, fragt der Dialog beim nächsten Kauf mi
 
 ### Bezahlen
 
-Freigeschaltet wird per Vorkasse über unseren Zahlungsdienstleister **Stripe** – per **Karte oder Lastschrift** oder mit einer anderen Zahlart, die die Bezahlseite anbietet (z. B. Apple Pay oder Google Pay):
+Freigeschaltet wird per Vorkasse über unseren Zahlungsdienstleister **Stripe**. Welche Zahlarten du siehst, zeigt die Bezahlseite – z. B. **Karte**, **Apple Pay**, **Google Pay**, **Link**, **EPS** (Österreich), **Wero** (in Deutschland, Frankreich, Belgien, Luxemburg und den Niederlanden; noch in der Vorschau) und **SEPA-Lastschrift**:
 
 ![Veranstaltung aktivieren: Zusammenfassung und „Kostenpflichtig buchen“](/img/screens/de/events-checkout.png)
 
@@ -218,7 +218,7 @@ Freigeschaltet wird per Vorkasse über unseren Zahlungsdienstleister **Stripe** 
 2. Unter **Deine Buchung** siehst du vor dem Bezahlen alles auf einen Blick: **Veranstaltung**, **Zeitraum**, **Leistung**, **Abgerechnete Tage**, gegebenenfalls **Rabatt**, **Gesamt**, den Hinweis zur Umsatzsteuer und einen Link zu den AGB.
 3. Klicke auf **Kostenpflichtig buchen**. Du wirst zur gesicherten Zahlungsseite weitergeleitet.
 
-Fehlen noch Angaben zu deiner Organisation, kommt vorher der Schritt aus [Angaben beim ersten Kauf](#pflichtangaben). Sobald die Zahlung eingegangen ist, ist die Veranstaltung freigeschaltet, und die Rechnung kommt automatisch per E-Mail. Bei Karte geht das sofort. Bei **Lastschrift** meldet Stripe den Zahlungseingang erst nach einigen Tagen – bis dahin steht dort, dass die Zahlung noch verarbeitet wird. Plane das ein, wenn dein Fest bald beginnt.
+Fehlen noch Angaben zu deiner Organisation, kommt vorher der Schritt aus [Angaben beim ersten Kauf](#pflichtangaben). Sobald die Zahlung eingegangen ist, ist die Veranstaltung freigeschaltet, und die Rechnung kommt automatisch per E-Mail. Bei Karte, Apple Pay, Google Pay und Link geht das sofort, ebenso bei EPS und Wero – dort bestätigst du die Zahlung direkt bei deiner Bank. Bei **Lastschrift** wird erst nach Bestätigung freigeschaltet: Stripe meldet den Zahlungseingang nach einigen Tagen – bis dahin steht dort, dass die Zahlung noch verarbeitet wird. Plane das ein, wenn dein Fest bald beginnt.
 
 Alle Rechnungen findest du als Admin in der Seitenleiste unter **Organisation → Rechnungen**: mit Nummer, Datum, Position, Betrag, Status (z. B. *Bezahlt*) und dem **PDF** zum Herunterladen. Ausgestellt werden sie über Stripe. Stornierst du eine Freischaltung, steht dort auch die **Stornorechnung** zur ursprünglichen Rechnung.
 

@@ -104,7 +104,7 @@ Nobody has to sign in on the printer PC. The agent shows a number, you enter it 
 
 As long as no agent is connected, the **Printers** tab shows the steps and the download links.
 
-![Printers tab without an agent: steps and download links](/img/screens/de/printers-empty.png)
+![Printers tab without an agent: steps and download links](/img/screens/en/printers-empty.png)
 
 1. Click **Connect printer agent**.
 2. Enter the code and click **Find device**.
@@ -126,7 +126,7 @@ Under each agent, the **Printers** tab shows a **Discovered printers** area: eve
 
 Only **ESC/POS receipt printers** work. The list therefore hides office printers (laser, inkjet) and devices that do not answer the agent's model query, showing just a hint such as "2 more devices hidden". **Show all discovered devices** reveals those entries too, marked **Not a receipt printer** – you can still adopt them, at your own risk.
 
-![Agent online with the "Discovered printers" area](/img/screens/de/printers-agent-discovered.png)
+![Agent online with the "Discovered printers" area](/img/screens/en/printers-agent-discovered.png)
 
 The agent scans at start and every five minutes after that. **Search again** triggers a scan right away. If you also switch on **Also scan the network (port 9100)**, the agent additionally probes every address on its network on port 9100 — that finds network printers that do not announce themselves, but takes a few seconds longer.
 
@@ -142,7 +142,7 @@ A discovered printer cannot be used yet. Only **Adopt** turns it into one of you
 4. Choose the **paper width** (58 or 80 mm) and switch on **Cash drawer connected** if a cash drawer is attached to the printer. Only then can the till open the drawer on cash payments through this printer.
 5. Confirm with **Adopt**. The printer appears in its agent's list.
 
-![The "Adopt printer" dialog with name, type and paper width](/img/screens/de/printers-adopt-dialog.png)
+![The "Adopt printer" dialog with name, type and paper width](/img/screens/en/printers-adopt-dialog.png)
 
 Printers that are already adopted are marked **Adopted** in the **Discovered printers** area.
 
@@ -156,7 +156,7 @@ Only network printers can be added manually. USB and Windows printers can only b
 
 Next to every adopted printer there is **Test print**. OpenEOS sends a short ticket through the agent to the printer; if it comes out, the whole chain of agent, connection and printer works. Do a test print after adopting and once more before the event if printers have moved.
 
-![Adopted printer online, test print sent](/img/screens/de/printers-test-print.png)
+![Adopted printer online, test print sent](/img/screens/en/printers-test-print.png)
 
 You can start the same test print right at the PC: in the agent's window via **Test print** next to the printer. It comes out without a detour through the server – handy during setup to check which printer is which.
 
@@ -217,7 +217,7 @@ An adopted printer only prints once something is directed at it. Three places de
 - **Print workflows** — in the [Print Workflows](#print-workflows) tab you decide which ticket types are printed automatically and can set a fixed printer per ticket type.
 - **Till device** — in the **Printer** tab of a [device](./geraete.md#drucker) you choose the till's **Default Printer** (for receipts and as the fallback when no station matches) and, under **Cash drawer**, the printer the cash drawer is attached to.
 
-![Create station with the printer "Küche" selected](/img/screens/de/stations-dialog-printer.png)
+![Create station with the printer "Küche" selected](/img/screens/en/stations-dialog-printer.png)
 
 :::tip[Station printers need "1 ticket per location"]
 A station's printer is only used when the kitchen ticket in the **Print Workflows** tab runs in the mode **1 ticket per location** (or **1 ticket per product with barcode**). In the mode **1 ticket per order** the whole ticket goes to the till's default printer or the override printer — the station printers stay silent.
@@ -233,7 +233,7 @@ Jobs the agent has already accepted are not lost on a restart; it prints them as
 
 The page works on a phone as well — handy for a quick check on the day that everything is online:
 
-<img src="/img/screens/de/printers-phone.png" alt="The Printers page on a phone with the agent and printer online" width="320" />
+<img src="/img/screens/en/printers-phone.png" alt="The Printers page on a phone with the agent and printer online" width="320" />
 
 ### Notice when tickets are not printing {/* #druckwarnung */}
 

@@ -11,7 +11,7 @@ Anwenderdokumentation für das OpenEOS Kassensystem – als [Docusaurus](https:/
 - `docusaurus.config.ts` – Site-Konfiguration (Branding, i18n)
 - `static/openapi/openeos-api.json` – öffentliche OpenAPI-Beschreibung der API (`docs/openapi.public.json` aus openeos-api), Quelle der Seite `/api`
 - `scripts/openapi-sync.mjs` – holt diese Datei aus openeos-api (`pnpm openapi:sync`)
-- `_capture/` – Playwright-Skripte, mit denen die Screenshots erzeugt wurden (nicht Teil der Website)
+- `scripts/screenshots.mjs` – nimmt die Screenshots auf, Beispieldaten in `scripts/beispieldaten/` (siehe `scripts/README.md`)
 
 ## Entwicklung
 
@@ -65,10 +65,10 @@ Actions to create and approve pull requests" aktiv sein.
 
 ## Screenshots aktualisieren
 
-Die Screenshots wurden mit Playwright gegen <https://app.openeos.de> erzeugt
-(siehe Skripte in `_capture/`). Zum Neuerstellen Playwright-Chromium bzw. das
-System-Chromium nutzen und die Skripte ausführen; die Ergebnisse anschließend
-nach `static/img/screens/{de,en}/` kopieren.
+Die Screenshots nimmt `scripts/screenshots.mjs` mit Playwright auf – gegen
+einen lokalen Stack mit Beispieldaten oder gegen Staging, nie gegen
+Produktion. Ablauf, Beispieldaten und die wenigen Bilder, die nicht aus dem
+Skript kommen, stehen in [`scripts/README.md`](scripts/README.md).
 
 ## Automatisches Deployment
 

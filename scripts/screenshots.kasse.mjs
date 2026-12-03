@@ -56,7 +56,9 @@ const json = (route, data, status = 200) =>
     body: JSON.stringify({ data }),
   });
 
-const vor = (minuten) => new Date(Date.now() - minuten * 60000).toISOString();
+/* Bezugszeit der nachgestellten Daten: die Uhr der Oberfläche (DOKU_UHRZEIT), sonst jetzt. */
+const jetzt = () => (process.env.DOKU_UHRZEIT ? new Date(process.env.DOKU_UHRZEIT).getTime() : Date.now());
+const vor = (minuten) => new Date(jetzt() - minuten * 60000).toISOString();
 
 const TEXTE = {
   de: {
@@ -512,7 +514,7 @@ async function stationsRouten(seite, { sprache }) {
     const treffer = pfad.match(/^\/device-api\/station\/items\/([^/]+)\/ready$/);
     if (methode === 'POST' && treffer) {
       fertig.add(treffer[1]);
-      return json(route, { items: [{ id: treffer[1], status: 'ready', readyAt: new Date().toISOString() }] }, 201);
+      return json(route, { items: [{ id: treffer[1], status: 'ready', readyAt: new Date(jetzt()).toISOString() }] }, 201);
     }
     return route.fallback();
   });
@@ -777,7 +779,7 @@ export const GERAETE_AUFNAHMEN = [
         const pfad = new URL(route.request().url()).pathname;
         if (route.request().method() === 'OPTIONS') return route.fulfill({ status: 204, headers: cors(route) });
         if (pfad.endsWith('/devices/init')) {
-          return json(route, { deviceId: 'doku', deviceToken: 'doku', verificationCode: '573080' }, 201);
+          return json(route, { deviceId: 'doku', deviceToken: 'doku', verificationCode: '57308012' }, 201);
         }
         if (pfad.endsWith('/devices/status')) return json(route, { status: 'pending', deviceId: 'doku' });
         console.warn(`    abgefangen: ${route.request().method()} ${pfad}`);

@@ -142,6 +142,8 @@ Testzahlungen sind Simulationen, kein Geld:
 
 Der Server nimmt Testzahlungen nur für Testbestellungen an. Echtes Bargeld auf Testbestellungen folgt den normalen Regeln, in Deutschland also nur mit aktiver Cloud-TSE.
 
+Auch der **Online-Shop** schließt Bestellungen im Testmodus mit einer Testzahlung ab, ohne SumUp und ohne Geld (siehe [Was Gäste im Shop sehen](./veranstaltungen.md#shop-gaeste)). In der Phase *Geplant* gilt das für den Shop nicht.
+
 Warum eine Simulation: In Deutschland müssten auch Trainingsbuchungen mit echtem Bargeld von einer TSE abgesichert werden (KassenSichV). Ohne TSE bietet OpenEOS deshalb keine Bargeldfunktion an, sondern eine deutlich gekennzeichnete Simulation.
 
 ## Online-Bestellungen {/* #online */}

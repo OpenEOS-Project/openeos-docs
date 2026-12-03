@@ -29,11 +29,12 @@ It contains everything you need to try things out:
 
 Next to the events list, the guide **How to try it** appears:
 
-1. Open the till on this device and pair it.
-2. Sign in with a PIN and take payment with **Cash (test)** or **Card (test)**.
-3. Pair a second device as a kitchen display.
-4. Look at the ordering page on your phone via the QR code.
-5. Have a look at tables, the helper plan and statistics.
+1. **Open the till:** open the till on this or another device and pair it.
+2. **Sign in as a server:** sign in with a PIN and take payment with **Cash (test)** or **Card (test)**.
+3. **Kitchen display:** pair a second device as a display for the station "Küche" (kitchen).
+4. **Order by phone:** look at the ordering page on your phone via the QR code.
+5. Have a look at **tables and the helper plan**.
+6. **Statistics:** look at the dashboard and reports with the test orders.
 
 The demo is marked **Demo** everywhere: in the list, in the sidebar and on the till.
 
@@ -135,7 +136,9 @@ You open your event's shop with **Open shop** in the list of events; pass the li
 2. They choose **Abholung (To Go)** (pickup) or – if offered – delivery to the table with a table number, and enter **email**, **first and last name**. The order confirmation goes to the email address.
 3. Above the order button it says who they are ordering from ("Du bestellst bei …"), with a link to your privacy notice. The button reads **Zahlungspflichtig bestellen** (order with obligation to pay), as § 312j BGB requires. Payment is made online via [SumUp](./integrationen/sumup.md) with card, Google Pay or Apple Pay.
 
-**Service fee:** if you have entered a service fee, it is added as a flat amount to every shop order. On the receipt and the digital receipt it appears as its own line "Servicegebühr" and is taxed as a separate service at 19 % – the same in the DSFinV-K export and in the [VAT](./auswertung.md#umsatzsteuer) report. If your organization does not charge VAT, the § 19 UStG note applies as before.
+**In test mode** the shop shows a banner "Testmodus – kein echtes Geld" (test mode – no real money) at the top. Instead of SumUp the guest pays with a **test payment**; the button reads **Testbestellung abschicken** (send test order). The order goes to the kitchen and stations as a test order, nothing is charged and no order confirmation is e-mailed. It counts towards the 25 test orders and is deleted with the other test orders when you activate the event. This only applies in test mode, not in the [Planned](#phasen) phase.
+
+**Service fee:** if you have entered a service fee, it is added as a flat amount to every shop order. On the receipt and the digital receipt it appears as its own line "Servicegebühr" and is taxed as a separate service at the standard rate of your organization's country (19 % in Germany) – the same in the DSFinV-K export and in the [VAT](./auswertung.md#umsatzsteuer) report. If your organization does not charge VAT, only the note on the VAT exemption appears (in Germany under § 19 UStG).
 
 Depending on the phase and settings, the shop shows a notice instead of the cart:
 
@@ -161,7 +164,7 @@ OpenEOS is billed **per event day** — not per order, and not as a subscription
 
 Change the dates and the amount follows.
 
-In Germany the [cloud TSE](./integrationen/cloud-tse.md#automatisch) for cash (operating mode **All features**) is currently **included** – there is just this one price. You add it explicitly when you buy (*With cloud TSE?* – “No” is preselected); OpenEOS then sets it up automatically after activation. The TSE runs for the month of your event and is deactivated automatically at the end of the month – unless you already have a paid event next month, then it stays active (see [cloud TSE lifetime](./integrationen/cloud-tse.md#laufzeit)).
+In Germany the [cloud TSE](./integrationen/cloud-tse.md#automatisch) for cash (operating mode **All features**) is currently **included** – there is just this one price. You add it explicitly when you buy (*With cloud TSE?* – “No” is preselected); OpenEOS then sets it up automatically for the first day of the event. The TSE runs for the month of your event and is deactivated automatically at the end of the month – unless your next paid event starts within the next three calendar months, then it stays active (see [cloud TSE lifetime](./integrationen/cloud-tse.md#laufzeit)).
 
 <TseComingSoon />
 
@@ -207,7 +210,7 @@ Organizations that have bought before are only asked for what is still missing a
 
 ### Paying
 
-Activation is paid **by card or direct debit**:
+Activation is paid in advance through our payment provider **Stripe** – **by card or direct debit** or with another payment method the payment page offers (for example Apple Pay or Google Pay):
 
 ![Activate event: summary and “Book with obligation to pay”](/img/screens/en/events-checkout.png)
 
@@ -215,30 +218,11 @@ Activation is paid **by card or direct debit**:
 2. Under **Your booking** you see everything at a glance before paying: **Event**, **Period**, **Service**, **Billed days**, any **Discount**, **Total**, the VAT note and a link to the terms and conditions.
 3. Click **Book with obligation to pay**. You are taken to a secure payment page.
 
-If details about your organization are still missing, the step from [Details at your first purchase](#pflichtangaben) comes first. The invoice arrives by email automatically and is also available under **Invoices**.
+If details about your organization are still missing, the step from [Details at your first purchase](#pflichtangaben) comes first. As soon as the payment has arrived, the event is activated and the invoice arrives by email automatically. With a card this happens right away. With **direct debit**, Stripe only reports the payment after a few days – until then the event shows that the payment is still being processed. Keep this in mind if your event starts soon.
+
+Admins find all invoices in the sidebar under **Organization → Invoices**: with number, date, item, amount, status (e.g. *Paid*) and the **PDF** to download. They are issued through Stripe. If you cancel an activation, the **credit note** for the original invoice appears there as well.
 
 If you close the payment page without paying, it expires after 24 hours. The event is then **not activated** again, and you get a "Payment not completed" e-mail (to the billing e-mail, otherwise to the admins). The same applies if a direct debit is returned — the e-mail then names the bank's reason where known. You can activate the event again at any time.
-
-### Paying by invoice {/* #auf-rechnung */}
-
-If your organization is set up to pay **by invoice** (the OpenEOS team sets this up on request), activation works like this:
-
-1. In the **Activate event** dialog you enter **Name/Company**, **Billing email** and address and confirm that the details are correct. The dialog shows the payment term, for example *payable within 14 days*, and the **Your booking** summary below it.
-2. After **Book with obligation to pay** the event is **activated right away**. You don't have to wait for the payment to arrive.
-3. The invoice is sent to the billing email. It is issued through our payment provider **Stripe** and lists the event days, any discount as a separate line, the due date and the bank details for the transfer.
-4. You pay **by bank transfer** to the IBAN on the invoice, or online by card or direct debit via the **Pay invoice** link.
-
-:::tip[Transfers that match themselves]
-Use the **invoice number as the payment reference**, and the payment is matched automatically. The IBAN on the invoice belongs to your organization only and stays the same for all invoices.
-:::
-
-Under **Invoices** you see every invoice with its status (*open*, *paid*, *overdue*, *cancelled*), due date and PDF. While an invoice is open, **Pay** takes you straight to the payment page. The payment status also appears in the activation overview (badge icon in the list of events).
-
-If the invoice is still open after the due date, it is shown as **overdue** and you may get a payment reminder by email. The activation stays in place. If you have questions about the invoice, contact support.
-
-If an online payment via the invoice page fails (card declined, direct debit returned), you get the e-mail "Invoice payment failed". Nothing was charged, the invoice stays open, and you can try again via the same link – including by bank transfer.
-
-If the OpenEOS team closes an invoice (voids it or writes it off), you no longer have to pay it. If the event has no real orders yet, the activation is lifted as well and the event continues in test mode; if there are orders already, it stays activated and support sorts out the next steps with you. You get an e-mail either way.
 
 ### Cancelling an activation {/* #stornieren */}
 
@@ -250,10 +234,9 @@ In the list of events, the **Activation** icon (badge with a check mark) opens t
 |---|---|
 | **Card** | The full amount goes back to the same card, usually within 5–10 business days. |
 | **Direct debit** | The full amount is transferred back to the same account, usually within 5 business days. |
-| **Invoice, not paid yet** | The invoice is cancelled and shown as *cancelled* under **Invoices**. You don't owe anything. |
-| **Invoice, already paid** | You get a credit note. If you paid by card or direct debit, the amount goes back automatically. If you paid by bank transfer, Stripe sends you an email asking for the bank account to transfer the money back to. |
+| **Other payment method** (e.g. Apple Pay) | The full amount goes back to the same payment method. |
 
-If you had paid, a **credit note** for the original invoice appears under **Invoices**, and a confirmation goes to the billing email.
+A **credit note** for the original invoice appears under **Invoices**, and a confirmation goes to the billing email (otherwise to the admins).
 
 After cancelling:
 
@@ -281,7 +264,7 @@ Newly created events are initially **Inactive**. In the table each row has icons
 | **Duplicate event** | creates a copy for a new date, see [above](#duplizieren) |
 | **Delete** | deletes the event after asking once more |
 
-Activate the desired event — it then appears with its phase (for example **Planned** or **Active**) and is displayed as the active event in the top left of the sidebar. Only after activation can you maintain products and record orders.
+Activate the desired event — it then appears with its phase (for example **Planned** or **Active**) and is shown at the top of the sidebar as the active event; the group with products, stations, orders and reports carries its name. Only after activation can you maintain products and record orders.
 
 :::info[Only one active event at a time]
 The active event controls which products appear at the till and which event orders are assigned to. When you switch the active event, the context in products, stations, and stock management switches with it.
@@ -328,7 +311,7 @@ Without billing the phases apply the same way – test operation before, no sale
 
 ## Emergency support {/* #notfall-support */}
 
-Once your organization has booked an event, the box **Emergency support on your event day** with a phone number appears above the list of events (and on the [dashboard](./dashboard.md)) – as long as the event is **Planned** or **Active**. The number is only for critical problems, for example when the till fails; for everything else use the support chat or email. There is no emergency support in test mode. More under [Support](./support.md#emergency-support).
+Once your organization has booked an event, the box **Emergency support on your event day** with a phone number appears above the list of events (and on the [dashboard](./dashboard.md)) – as long as the event is **Planned** or **Active**. The number is only for critical problems, for example when the till fails; for everything else send a request under **Help & support** or an email. There is no emergency support in test mode. More under [Support](./support.md#emergency-support).
 
 ## Status & date
 

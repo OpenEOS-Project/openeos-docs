@@ -144,6 +144,8 @@ Test payments are simulations, not money:
 
 The server only accepts test payments for test orders. Real cash on test orders follows the normal rules, so in Germany only with an active Cloud TSE.
 
+The **online shop** also completes orders in test mode with a test payment, without SumUp and without money (see [What guests see in the shop](./veranstaltungen.md#shop-gaeste)). This does not apply to the shop in the *Planned* phase.
+
 Why a simulation: in Germany, training bookings with real cash would also have to be secured by a TSE (KassenSichV). Without a TSE, OpenEOS therefore offers no cash function, but a clearly labelled simulation.
 
 ## Online orders {/* #online */}

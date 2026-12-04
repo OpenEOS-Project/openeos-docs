@@ -186,7 +186,25 @@ Die Mitteilung übermittelt OpenEOS **automatisch** über die offizielle ELSTER-
 - **Abmeldung:** innerhalb eines Monats nach dem Ende der Nutzung (Außerbetriebnahme), wenn dein Verein die Kasse nicht mehr nutzt.
 - **Korrektur:** Ändern sich gemeldete Angaben – etwa ein anderer Festort oder eine neue Anschrift –, übermittelt OpenEOS eine Korrektur.
 - **TSE-Wechsel:** Ein reiner Wechsel der TSE ist derzeit nicht meldepflichtig. Ändert sich das, passt OpenEOS die Meldung an. Steht die nächste bezahlte Veranstaltung innerhalb von drei Monaten an, behält OpenEOS die TSE ohnehin (siehe [Laufzeit](#laufzeit)).
-- **Je Betriebsstätte eine Mitteilung** mit allen Kassen dieser Betriebsstätte. Bei OpenEOS sind alle Geräte einer Organisation **eine** Kasse; findet ein Fest an einem anderen Ort statt, gehört es zu dessen Betriebsstätte (siehe [Betriebsstätte](#mitteilung-angaben)).
+- **Je Betriebsstätte eine Mitteilung** mit allen Kassen dieser Betriebsstätte. Bei OpenEOS sind alle Geräte einer Organisation **eine** Kasse; findet ein Fest an einem anderen Ort statt, gehört es zu dessen Betriebsstätte (siehe [Betriebsstätte](#mitteilung-angaben)). Ein Festort wird angemeldet, sobald das Fest dort beginnt, und nach dem letzten Fest an diesem Ort wieder abgemeldet.
+- **Außerbetriebnahme:** Schaltest du die Integration **Cloud-TSE** ab und läuft keine TSE mehr, meldet OpenEOS die Kasse mit dem Tag der letzten Abmeldung der TSE ab. Der monatliche Wechsel der TSE ist keine Außerbetriebnahme.
+- **Ohne Wartezeit für den Verkauf:** Die Übermittlung läuft im Hintergrund. Ist ELSTER kurz nicht erreichbar, versucht OpenEOS es automatisch wieder; dein Fest merkt davon nichts.
+
+### Die Seite Kassenmeldung {/* #kassenmeldung-seite */}
+
+Unter **Rechtliches → Kassenmeldung** (nur für Admins) siehst du, wo deine Meldung steht:
+
+- **Bevor OpenEOS meldet** – vier Punkte, die erledigt sein müssen:
+  1. der **Auftrag zur Übermittlung** (siehe [Auftrag und Widerruf](#mitteilung-auftrag)),
+  2. die **Rechtsform** deiner Organisation (z. B. *Eingetragener Verein*) – das Finanzamt fragt danach,
+  3. **Steuernummer und Anschrift** (siehe [Was OpenEOS abfragt](#mitteilung-angaben)),
+  4. die **Datenschutz-Hinweise der Steuerverwaltung**: Die Steuerverwaltung verlangt, dass du ihre Datenschutz-Informationen vor der ersten Übermittlung liest und das bestätigst. Dazu kommen ihr Datenschutzhinweis und ein Hinweis zu den Protokolldateien der Übermittlung, die auf dem Server von OpenEOS bleiben. Die Bestätigung gilt für deine Organisation; OpenEOS speichert, wer sie wann gegeben hat.
+
+  Fehlt etwas, wartet die Mitteilung („Wartet auf dich“) – verkauft wird trotzdem.
+- **Was gemeldet wird** – je Betriebsstätte die Angaben, die übermittelt werden: Steuerpflichtiger, Rechtsform, Steuernummer, Kasse (Software, Modell, Seriennummer `OEOS-…`), Anschaffung, Inbetriebnahme, ggf. Außerbetriebnahme und die aktuelle TSE. Mit **Angaben prüfen** lässt du sie vorab von der Steuerverwaltungs-Software prüfen, **Vorschau (PDF)** zeigt die Mitteilung, wie sie übermittelt würde.
+- **Verlauf** – jede Mitteilung mit Art (Anmeldung, Änderung, Abmeldung), Frist und Stand: *Geplant*, *Wartet auf dich*, *Übermittelt* (mit Datum, **Transferticket** und Finanzamt) oder *Fehler* (mit dem Grund und **Erneut senden**). Bei jeder übermittelten Mitteilung lädst du das **Übertragungsprotokoll** als PDF herunter.
+
+Steht oben **Testbetrieb**, gehen Mitteilungen nur als Testfall an die Steuerverwaltung und werden dort verworfen (Testumgebung von OpenEOS); sie zählen nicht als Meldung.
 
 Die Mitteilung ist **kein Antrag**: Es gibt keine Genehmigung und keinen Bescheid, und du musst auf keine Antwort des Finanzamts warten. Das Finanzamt nutzt die Angaben zum Beispiel bei einer [Kassen-Nachschau](../kassen-nachschau.md).
 
@@ -218,7 +236,7 @@ Jeder Wert hat einen Kopierknopf, damit du ihn bei Bedarf selbst in „Mein ELST
 
 ### Eingangsnachweis {/* #mitteilung-nachweis */}
 
-ELSTER bestätigt den Eingang jeder Mitteilung **sofort elektronisch** mit einem **Transferticket**. Hat OpenEOS die Mitteilung übermittelt, stehen **Datum und Transferticket** auf der Seite **Angaben für die Finanzamt-Meldung (ELSTER)** – das ist dein Nachweis. Mehr kommt vom Finanzamt nicht; auf einen Bescheid musst du nicht warten.
+ELSTER bestätigt den Eingang jeder Mitteilung **sofort elektronisch** mit einem **Transferticket**. Hat OpenEOS die Mitteilung übermittelt, stehen **Datum und Transferticket** auf der Seite [**Kassenmeldung**](#kassenmeldung-seite) – das ist dein Nachweis. Dort lädst du auch das **Übertragungsprotokoll** (PDF) herunter; leg es zu deiner [Verfahrensdokumentation](../verfahrensdokumentation.md). Mehr kommt vom Finanzamt nicht; auf einen Bescheid musst du nicht warten.
 
 ### Auftrag und Widerruf {/* #mitteilung-auftrag */}
 
@@ -235,7 +253,9 @@ Solange die automatische Meldung noch nicht verfügbar ist – oder wenn du den 
 
 ### Eigene Installation {/* #mitteilung-selbst-betrieben */}
 
-Eine [eigene Installation](../selbst-betreiben/intro.md) meldet nicht automatisch: Dafür bräuchte der Betreiber eine **eigene Registrierung bei ELSTER als Softwarehersteller** und eine eigene Anbindung der ELSTER-Schnittstelle (ERiC) – die Schnittstelle von openeos.de darf nicht weitergegeben werden, und eine fertige Einstellung dafür gibt es nicht. Du meldest deshalb [selbst in Mein ELSTER](#mitteilung-manuell); die Seite **Angaben für die Finanzamt-Meldung (ELSTER)** gibt es auch dort.
+Eine [eigene Installation](../selbst-betreiben/intro.md) meldet nicht automatisch: Die Übermittlung macht bei openeos.de ein eigener Dienst, der nicht Teil von OpenEOS ist – die ELSTER-Schnittstelle (ERiC) darf nicht weitergegeben werden, und der Betreiber bräuchte eine **eigene Registrierung bei ELSTER als Softwarehersteller**. Du meldest deshalb [selbst in Mein ELSTER](#mitteilung-manuell); die Seite **Kassenmeldung** zeigt dir dort die Schritte und die Vorschau der Angaben, die Seite **Angaben für die Finanzamt-Meldung (ELSTER)** alle Werte zum Kopieren.
+
+Wer selbst bei ELSTER registriert ist, kann einen eigenen Übermittlungsdienst nach der offenen Plugin-Schnittstelle von OpenEOS anbinden (`KASSENMELDUNG_PLUGIN_URL`, `KASSENMELDUNG_PLUGIN_SECRET`, siehe `docs/plugins.md` im Repository `openeos-api`).
 
 ### Steuernummer-Formate {/* #steuernummer-formate */}
 

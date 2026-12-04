@@ -198,7 +198,7 @@ Lange Veranstaltungen – Weihnachtsmarkt, Biergarten, Festwoche – werden nich
 So wird gerechnet:
 
 - **Je Kalendermonat.** Gezählt werden die [Veranstaltungstage](#veranstaltungstag) (6 bis 6 Uhr) in der Zeitzone deiner Organisation. Eine Silvesternacht bis 2 Uhr gehört noch zum Dezember. Geht eine Veranstaltung über einen Monatswechsel, zählt jeder Monat für sich – 28. November bis 12. Dezember sind 3 Tage im November (75 €) und 12 im Dezember (149 €).
-- **Alle Veranstaltungen zusammen.** Der Deckel gilt für alle bezahlten und auf Rechnung gebuchten Veranstaltungen deiner Organisation im selben Monat. Hast du im Dezember schon 5 Tage für 125 € gebucht, kosten weitere Tage im Dezember zusammen nur noch 24 €. Kostenlos erlassene Freischaltungen und Demo-Veranstaltungen zählen nicht mit, stornierte geben ihren Anteil wieder frei.
+- **Alle Veranstaltungen zusammen.** Der Deckel gilt für alle bezahlten und auf Rechnung gebuchten Veranstaltungen deiner Organisation im selben Monat. Hast du im Dezember schon 5 Tage für 125 € gebucht, kosten weitere Tage im Dezember zusammen nur noch 24 €. Kostenlos erlassene Freischaltungen und Demo-Veranstaltungen zählen nicht mit, stornierte geben ihren Anteil wieder frei (siehe [Stornieren und Monatsdeckel](#stornieren)).
 - **Starterbonus danach.** Der Starterbonus (20 % auf die erste Veranstaltung) gilt auf den gedeckelten Betrag: 12 Tage im Dezember kosten dann 119,20 €.
 - **Cloud-TSE.** Die Cloud-TSE ist derzeit inklusive. Käme ein Zuschlag dazu, gälte er je Veranstaltung, unabhängig vom Deckel.
 
@@ -269,7 +269,11 @@ Nach dem Stornieren:
 - Läuft schon eine [Cloud-TSE](./integrationen/cloud-tse.md#storno) und braucht keine andere bezahlte Veranstaltung sie, meldet OpenEOS sie ab. Der Storno-Dialog weist darauf hin.
 
 :::note[Stornieren und Monatsdeckel]
-Du bekommst immer genau den Betrag zurück, den du für diese Freischaltung bezahlt hast. War eine spätere Veranstaltung im selben Monat nur deshalb günstiger (oder kostenlos), weil diese hier den [Monatsdeckel](#monatsdeckel) schon gefüllt hatte, storniere zuerst die spätere – der Dialog nennt sie dir. Eine im Deckel kostenlos freigeschaltete Veranstaltung kannst du jederzeit innerhalb der Frist stornieren; erstattet wird dann nichts.
+Mit dem [Monatsdeckel](#monatsdeckel) bekommst du zurück, um wie viel deine Monatsbeträge ohne diese Veranstaltung sinken. Die anderen Veranstaltungen im selben Monat behalten ihren Preis und zahlen nichts nach; was sie ohne die stornierte Veranstaltung mehr kosten würden, bleibt von deiner Zahlung einbehalten.
+
+Beispiel: Du hast den Weihnachtsmarkt (12 Tage im Dezember, 149 €) und danach das Kinderfest (3 Tage im Dezember, im Deckel kostenlos) gebucht. Stornierst du den Weihnachtsmarkt, kostet der Dezember ohne ihn 75 € (3 Tage Kinderfest). Du bekommst also **74 €** zurück, 75 € bleiben für das Kinderfest. Hatten die anderen Veranstaltungen voll bezahlt, bekommst du alles zurück; andere Monate bleiben unberührt.
+
+Der Dialog **Freischaltung stornieren** zeigt den Betrag und warum er kleiner ist (*Bezahlt hast du 149,00 €. Zurück bekommst du 74,00 €: 75,00 € bleiben im Monatsdeckel (Dezember 2026), weil „Kinderfest“ ohne diese Veranstaltung mehr kosten würde.*); dasselbe steht auf der Stornorechnung. Bei einer noch offenen Rechnung wird der Betrag gutgeschrieben, der Rest bleibt offen. Eine im Deckel kostenlos freigeschaltete Veranstaltung kannst du innerhalb der Frist stornieren; erstattet wird dann nichts.
 :::
 
 :::note[Wie die Frist gerechnet wird]

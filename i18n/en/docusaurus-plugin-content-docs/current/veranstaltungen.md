@@ -198,7 +198,7 @@ Long events – Christmas markets, beer gardens, festival weeks – don't get ar
 How it is calculated:
 
 - **Per calendar month.** What counts are the [event days](#veranstaltungstag) (6:00 to 6:00) in your organization's time zone. A New Year's Eve night until 2:00 still belongs to December. If an event spans the turn of a month, each month counts on its own – 28 November to 12 December are 3 days in November (€75) and 12 in December (€149).
-- **All events together.** The cap covers all paid and invoiced events of your organization in the same month. If you already booked 5 days in December for €125, further days in December cost only €24 in total. Waived activations and demo events don't count; cancelled ones release their share.
+- **All events together.** The cap covers all paid and invoiced events of your organization in the same month. If you already booked 5 days in December for €125, further days in December cost only €24 in total. Waived activations and demo events don't count; cancelled ones release their share (see [cancelling and the monthly cap](#stornieren)).
 - **Starter bonus afterwards.** The starter bonus (20% on your first event) applies to the capped amount: 12 days in December then cost €119.20.
 - **Cloud TSE.** The cloud TSE is currently included. Should a surcharge ever apply, it would be per event, independent of the cap.
 
@@ -269,7 +269,11 @@ After cancelling:
 - If a [Cloud TSE](./integrationen/cloud-tse.md#storno) is already running and no other paid event needs it, OpenEOS switches it off. The cancel dialog points this out.
 
 :::note[Cancelling and the monthly cap]
-You always get back exactly what you paid for this activation. If a later event in the same month was only cheaper (or free) because this one had already filled the [monthly cap](#monatsdeckel), cancel the later one first – the dialog names it. An event unlocked for free under the cap can be cancelled any time within the deadline; nothing is refunded then.
+With the [monthly cap](#monatsdeckel) you get back the amount by which your monthly totals drop without this event. The other events in the same month keep their price and don't pay anything extra; what they would cost more without the cancelled event is retained from your payment.
+
+Example: you booked the Christmas market (12 days in December, €149) and then the children's party (3 days in December, free under the cap). If you cancel the Christmas market, December costs €75 without it (3 days of children's party). So you get **€74** back and €75 stay for the children's party. If the other events paid in full, you get everything back; other months are not affected.
+
+The **Cancel activation** dialog shows the amount and why it is lower (*You paid €149.00. You get €74.00 back: €75.00 stay under the monthly cap (December 2026) because “Kinderfest” would cost more without this event.*); the credit note says the same. For an invoice that is still open, the amount is credited and the rest stays open. An event unlocked for free under the cap can be cancelled within the deadline; nothing is refunded then.
 :::
 
 :::note[How the deadline is calculated]

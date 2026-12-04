@@ -156,7 +156,7 @@ The shop is built for accessibility (target: WCAG 2.1 AA): it can be used entire
 
 ## What an event costs
 
-OpenEOS is billed **per event day** — not per order, and not as a subscription. The amount appears right under the date range as you create it:
+OpenEOS is billed **per event day** — not per order, and not as a subscription: **€25 per event day – at most €149 per month** (see [monthly cap](#monatsdeckel)). The amount appears right under the date range as you create it:
 
 > **Activating costs €60.00**
 > 3 days × €25.00 = €75.00, less 20% first-event discount
@@ -182,6 +182,29 @@ An event day runs **from 6:00 to 6:00** (your organization's local time), not fr
 The form only asks for dates. If your event ends during the night before 6:00, pick the day the evening starts as the end date — for a party from Saturday 20:00 to Sunday 02:00 that is Saturday to Saturday. The online shop's opening hours can still run into the night (e.g. 20:00 – 02:00).
 
 Events that are already activated keep the days and the amount they were paid for.
+
+### Monthly cap: at most €149 per month {/* #monatsdeckel */}
+
+Long events – Christmas markets, beer gardens, festival weeks – don't get arbitrarily expensive: event days cost **at most €149 per organization and calendar month**. From the sixth day in a month on, you pay nothing extra.
+
+| Event | Price |
+|---|---|
+| 3-day village fair | €75 |
+| 5-day funfair | €125 |
+| 12 days in December | €149 instead of €300 |
+| Christmas market with 30 days in December | €149 |
+| Beer garden from May to September | at most 5 × €149 = €745 |
+
+How it is calculated:
+
+- **Per calendar month.** What counts are the [event days](#veranstaltungstag) (6:00 to 6:00) in your organization's time zone. A New Year's Eve night until 2:00 still belongs to December. If an event spans the turn of a month, each month counts on its own – 28 November to 12 December are 3 days in November (€75) and 12 in December (€149).
+- **All events together.** The cap covers all paid and invoiced events of your organization in the same month. If you already booked 5 days in December for €125, further days in December cost only €24 in total. Waived activations and demo events don't count; cancelled ones release their share.
+- **Starter bonus afterwards.** The starter bonus (20% on your first event) applies to the capped amount: 12 days in December then cost €119.20.
+- **Cloud TSE.** The cloud TSE is currently included. Should a surcharge ever apply, it would be per event, independent of the cap.
+
+The **Activate event** dialog and **Your booking** show the split per month, for example *December: 12 days → €149.00 (monthly cap)* or *December: 3 days → €24.00 (monthly cap, €125.00 already paid with other events)*. On the invoice the cap is a separate line per month.
+
+If the month is already fully paid, another event costs nothing: the dialog shows *Covered by the monthly cap* and the button **Unlock without payment** – no payment page and no invoice; you still get the booking confirmation by email.
 
 ### Test first, pay later
 
@@ -245,6 +268,10 @@ After cancelling:
 - If it was your first paid event, the **starter bonus** applies again.
 - If a [Cloud TSE](./integrationen/cloud-tse.md#storno) is already running and no other paid event needs it, OpenEOS switches it off. The cancel dialog points this out.
 
+:::note[Cancelling and the monthly cap]
+You always get back exactly what you paid for this activation. If a later event in the same month was only cheaper (or free) because this one had already filled the [monthly cap](#monatsdeckel), cancel the later one first – the dialog names it. An event unlocked for free under the cap can be cancelled any time within the deadline; nothing is refunded then.
+:::
+
 :::note[How the deadline is calculated]
 What counts is the start of the event in your organization's time zone: the same time of day, seven calendar days earlier. If you postpone the event after paying, the deadline stays tied to the original start. If the deadline has passed or there are already orders, please contact support.
 :::
@@ -303,7 +330,7 @@ With **Shop pre-sale** (online shop section of the event dialog) the shop takes 
 
 ### Moving an event {/* #verschieben */}
 
-While the event is *Planned* you can move it (within the paid days). Once sales have started the start is fixed and you can only bring the end forward, e.g. if a day is cancelled. After the event has ended nothing can be moved. If you need to move it anyway, support can help.
+While the event is *Planned* you can move it – as long as the new period does not cost more than you paid, taking the [monthly cap](#monatsdeckel) into account. 12 paid days in December (€149) can become 20 days in December; extending 3 paid days to 30 or moving an event that was free under the cap into another month is not possible. Shortening always works; nothing is refunded. Once sales have started the start is fixed and you can only bring the end forward, e.g. if a day is cancelled. After the event has ended nothing can be moved. If you need to move it anyway, support can help.
 
 :::info[Self-hosted]
 Without billing the phases apply the same way – test operation before, no sales after the end – but without a limit on test orders and without the lock on moving: simply extend the end date to keep selling. With `EVENT_DATE_PHASES=false` only the status counts, as before. If you sell every day, e.g. in a clubhouse or at a kiosk, use [permanent operation](./selbst-betreiben/dauerbetrieb.md): the event stays active until you end it.

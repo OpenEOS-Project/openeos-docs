@@ -186,7 +186,25 @@ OpenEOS submits the notification **automatically** via the official ELSTER inter
 - **Deregistration:** within one month after you stop using it (decommissioning), when your club no longer uses the till.
 - **Correction:** if notified details change – such as a different venue or a new address – OpenEOS submits a correction.
 - **TSE change:** a mere change of the TSE is currently not reportable. If that changes, OpenEOS will adjust the notification. If the next paid event is within three months, OpenEOS keeps the TSE anyway (see [Lifetime](#laufzeit)).
-- **One notification per business premises** with all tills of those premises. In OpenEOS all devices of an organization are **one** till; if an event takes place elsewhere, it belongs to that venue's business premises (see [Business premises](#mitteilung-angaben)).
+- **One notification per business premises** with all tills of those premises. In OpenEOS all devices of an organization are **one** till; if an event takes place elsewhere, it belongs to that venue's business premises (see [Business premises](#mitteilung-angaben)). A venue is registered as soon as the event there starts and deregistered after the last event at that venue.
+- **Decommissioning:** if you switch off the **Cloud TSE** integration and no TSE is running any more, OpenEOS deregisters the till with the day the last TSE was deactivated. The monthly TSE change is not a decommissioning.
+- **No waiting for sales:** the transmission runs in the background. If ELSTER is briefly unavailable, OpenEOS retries automatically; your event does not notice.
+
+### The Tax office notification page {/* #kassenmeldung-seite */}
+
+Under **Legal → Tax office notification** (admins only) you see where your notification stands:
+
+- **Before OpenEOS submits** – four points that must be done:
+  1. the **mandate to submit** (see [Mandate and revocation](#mitteilung-auftrag)),
+  2. the **legal form** of your organization (e.g. *registered association*) – the tax office asks for it,
+  3. **tax number and address** (see [What OpenEOS asks for](#mitteilung-angaben)),
+  4. the **data protection notices of the tax administration**: the tax administration requires you to read its data protection information before the first transmission and to confirm this. In addition there is its data protection notice and a note on the transmission log files, which stay on the OpenEOS server. The confirmation applies to your organization; OpenEOS stores who gave it and when.
+
+  If something is missing, the notification waits ("Waiting for you") – sales continue anyway.
+- **What will be notified** – per business premises the details that are transmitted: taxpayer, legal form, tax number, till (software, model, serial number `OEOS-…`), acquisition, commissioning, decommissioning if any, and the current TSE. **Check data** has the tax administration's software check them in advance, **Preview (PDF)** shows the notification as it would be transmitted.
+- **History** – every notification with type (registration, change, deregistration), deadline and status: *Planned*, *Waiting for you*, *Submitted* (with date, **transfer ticket** and tax office) or *Error* (with the reason and **Send again**). For every submitted notification you download the **transmission protocol** as a PDF.
+
+If **Test mode** is shown at the top, notifications only go to the tax administration as test cases and are discarded there (OpenEOS test environment); they do not count as a notification.
 
 The notification is **not an application**: there is no approval and no formal decision, and you don't have to wait for an answer from the tax office. The tax office uses the details, for example, during a [cash register inspection](../kassen-nachschau.md).
 
@@ -218,7 +236,7 @@ Every value has a copy button so you can enter it in "Mein ELSTER" yourself if n
 
 ### Proof of receipt {/* #mitteilung-nachweis */}
 
-ELSTER confirms receipt of every notification **electronically right away** with a **transfer ticket** (Transferticket). Once OpenEOS has submitted the notification, the **date and transfer ticket** are shown on the **Details for the tax office notification (ELSTER)** page – that is your proof. Nothing else comes from the tax office; you don't have to wait for a decision.
+ELSTER confirms receipt of every notification **electronically right away** with a **transfer ticket** (Transferticket). Once OpenEOS has submitted the notification, the **date and transfer ticket** are shown on the [**Tax office notification**](#kassenmeldung-seite) page – that is your proof. There you also download the **transmission protocol** (PDF); file it with your [procedure documentation](../verfahrensdokumentation.md). Nothing else comes from the tax office; you don't have to wait for a decision.
 
 ### Mandate and revocation {/* #mitteilung-auftrag */}
 
@@ -235,7 +253,9 @@ As long as automatic notification is not available yet – or if you revoked the
 
 ### Self-hosted installations {/* #mitteilung-selbst-betrieben */}
 
-A [self-hosted installation](../selbst-betreiben/intro.md) does not notify automatically: that would need the operator's **own registration with ELSTER as a software manufacturer** and their own integration of the ELSTER interface (ERiC) – the interface used by openeos.de must not be passed on, and there is no ready-made setting for it. So you [notify yourself in Mein ELSTER](#mitteilung-manuell); the **Details for the tax office notification (ELSTER)** page is available there too.
+A [self-hosted installation](../selbst-betreiben/intro.md) does not notify automatically: at openeos.de the transmission is done by a separate service that is not part of OpenEOS – the ELSTER interface (ERiC) must not be passed on, and the operator would need their **own registration with ELSTER as a software manufacturer**. So you [notify yourself in Mein ELSTER](#mitteilung-manuell); there the **Tax office notification** page shows the steps and a preview of the details, and the **Details for the tax office notification (ELSTER)** page has all values to copy.
+
+Operators registered with ELSTER themselves can connect their own transmission service via the open plugin interface of OpenEOS (`KASSENMELDUNG_PLUGIN_URL`, `KASSENMELDUNG_PLUGIN_SECRET`, see `docs/plugins.md` in the `openeos-api` repository).
 
 ### Tax number formats {/* #steuernummer-formate */}
 

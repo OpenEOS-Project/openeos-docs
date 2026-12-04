@@ -156,7 +156,7 @@ Der Shop ist auf Barrierefreiheit ausgelegt (Ziel: WCAG 2.1 AA): Er lässt sich 
 
 ## Was eine Veranstaltung kostet
 
-OpenEOS wird **pro Veranstaltungstag** abgerechnet, nicht pro Bestellung und nicht im Abo. Beim Anlegen steht der Betrag direkt unter dem Zeitraum, zum Beispiel:
+OpenEOS wird **pro Veranstaltungstag** abgerechnet, nicht pro Bestellung und nicht im Abo: **25 € pro Veranstaltungstag – höchstens 149 € im Monat** (siehe [Monatsdeckel](#monatsdeckel)). Beim Anlegen steht der Betrag direkt unter dem Zeitraum, zum Beispiel:
 
 > **Freischalten kostet 60,00 €**
 > 3 Tage × 25,00 € = 75,00 €, abzüglich 20 % Erstveranstalter-Nachlass
@@ -182,6 +182,29 @@ Ein Veranstaltungstag geht **von 6 bis 6 Uhr** (Ortszeit deiner Organisation), n
 Im Formular trägst du nur Daten ein. Endet deine Veranstaltung nachts vor 6 Uhr, wähle deshalb den Tag als Enddatum, an dem der Abend beginnt — für die Party von Samstag 20 Uhr bis Sonntag 2 Uhr also Samstag bis Samstag. Die Öffnungszeiten des Online-Shops dürfen trotzdem bis in die Nacht reichen (z. B. 20:00 – 02:00).
 
 Bereits freigeschaltete Veranstaltungen behalten die Tage und den Betrag, mit denen sie bezahlt wurden.
+
+### Monatsdeckel: höchstens 149 € im Monat {/* #monatsdeckel */}
+
+Lange Veranstaltungen – Weihnachtsmarkt, Biergarten, Festwoche – werden nicht beliebig teuer: Die Veranstaltungstage kosten **je Organisation und Kalendermonat höchstens 149 €**. Ab dem sechsten Tag in einem Monat zahlst du also nichts mehr dazu.
+
+| Veranstaltung | Preis |
+|---|---|
+| 3 Tage Dorffest | 75 € |
+| 5 Tage Kirmes | 125 € |
+| 12 Tage im Dezember | 149 € statt 300 € |
+| Weihnachtsmarkt mit 30 Tagen im Dezember | 149 € |
+| Biergarten von Mai bis September | höchstens 5 × 149 € = 745 € |
+
+So wird gerechnet:
+
+- **Je Kalendermonat.** Gezählt werden die [Veranstaltungstage](#veranstaltungstag) (6 bis 6 Uhr) in der Zeitzone deiner Organisation. Eine Silvesternacht bis 2 Uhr gehört noch zum Dezember. Geht eine Veranstaltung über einen Monatswechsel, zählt jeder Monat für sich – 28. November bis 12. Dezember sind 3 Tage im November (75 €) und 12 im Dezember (149 €).
+- **Alle Veranstaltungen zusammen.** Der Deckel gilt für alle bezahlten und auf Rechnung gebuchten Veranstaltungen deiner Organisation im selben Monat. Hast du im Dezember schon 5 Tage für 125 € gebucht, kosten weitere Tage im Dezember zusammen nur noch 24 €. Kostenlos erlassene Freischaltungen und Demo-Veranstaltungen zählen nicht mit, stornierte geben ihren Anteil wieder frei (siehe [Stornieren und Monatsdeckel](#stornieren)).
+- **Starterbonus danach.** Der Starterbonus (20 % auf die erste Veranstaltung) gilt auf den gedeckelten Betrag: 12 Tage im Dezember kosten dann 119,20 €.
+- **Cloud-TSE.** Die Cloud-TSE ist derzeit inklusive. Käme ein Zuschlag dazu, gälte er je Veranstaltung, unabhängig vom Deckel.
+
+Im Dialog **Veranstaltung aktivieren** und unter **Deine Buchung** siehst du die Aufteilung je Monat, zum Beispiel *Dezember: 12 Tage → 149,00 € (Monatsdeckel)* oder *Dezember: 3 Tage → 24,00 € (Monatsdeckel, 125,00 € schon mit anderen Veranstaltungen bezahlt)*. Auf der Rechnung steht der Deckel als eigene Position je Monat.
+
+Ist im Monat schon alles bezahlt, kostet eine weitere Veranstaltung nichts: Der Dialog zeigt *Im Monatsdeckel enthalten* und den Knopf **Ohne Zahlung freischalten** – ohne Zahlungsseite und ohne Rechnung, die Buchungsbestätigung kommt trotzdem per E-Mail.
 
 ### Erst testen, dann bezahlen
 
@@ -245,6 +268,14 @@ Nach dem Stornieren:
 - War es deine erste bezahlte Veranstaltung, steht dir der **Starterbonus** wieder zu.
 - Läuft schon eine [Cloud-TSE](./integrationen/cloud-tse.md#storno) und braucht keine andere bezahlte Veranstaltung sie, meldet OpenEOS sie ab. Der Storno-Dialog weist darauf hin.
 
+:::note[Stornieren und Monatsdeckel]
+Mit dem [Monatsdeckel](#monatsdeckel) bekommst du zurück, um wie viel deine Monatsbeträge ohne diese Veranstaltung sinken. Die anderen Veranstaltungen im selben Monat behalten ihren Preis und zahlen nichts nach; was sie ohne die stornierte Veranstaltung mehr kosten würden, bleibt von deiner Zahlung einbehalten.
+
+Beispiel: Du hast den Weihnachtsmarkt (12 Tage im Dezember, 149 €) und danach das Kinderfest (3 Tage im Dezember, im Deckel kostenlos) gebucht. Stornierst du den Weihnachtsmarkt, kostet der Dezember ohne ihn 75 € (3 Tage Kinderfest). Du bekommst also **74 €** zurück, 75 € bleiben für das Kinderfest. Hatten die anderen Veranstaltungen voll bezahlt, bekommst du alles zurück; andere Monate bleiben unberührt.
+
+Der Dialog **Freischaltung stornieren** zeigt den Betrag und warum er kleiner ist (*Bezahlt hast du 149,00 €. Zurück bekommst du 74,00 €: 75,00 € bleiben im Monatsdeckel (Dezember 2026), weil „Kinderfest“ ohne diese Veranstaltung mehr kosten würde.*); dasselbe steht auf der Stornorechnung. Bei einer noch offenen Rechnung wird der Betrag gutgeschrieben, der Rest bleibt offen. Eine im Deckel kostenlos freigeschaltete Veranstaltung kannst du innerhalb der Frist stornieren; erstattet wird dann nichts.
+:::
+
 :::note[Wie die Frist gerechnet wird]
 Maßgeblich ist der Beginn der Veranstaltung in der Zeitzone deiner Organisation: dieselbe Uhrzeit, sieben Kalendertage vorher. Verschiebst du die Veranstaltung nach dem Bezahlen nach hinten, bleibt es bei der Frist zum ursprünglichen Beginn. Ist die Frist abgelaufen oder gibt es schon Bestellungen, wende dich bitte an den Support.
 :::
@@ -303,7 +334,7 @@ Mit **Vorverkauf im Shop** (Abschnitt Online-Shop im Veranstaltungsdialog) nimmt
 
 ### Verschieben {/* #verschieben */}
 
-Solange die Veranstaltung *Geplant* ist, kannst du sie verschieben (innerhalb der bezahlten Tage). Ab dem Verkaufsstart steht der Beginn fest; das Ende kannst du nur noch vorziehen, etwa wenn ein Tag ausfällt. Ist die Veranstaltung beendet, lässt sich nichts mehr verschieben. Musst du trotzdem verschieben, hilft der Support.
+Solange die Veranstaltung *Geplant* ist, kannst du sie verschieben – solange der neue Zeitraum mit dem [Monatsdeckel](#monatsdeckel) nicht mehr kostet, als du bezahlt hast. 12 bezahlte Tage im Dezember (149 €) kannst du also auf 20 Tage im Dezember verlängern; 3 bezahlte Tage auf 30 zu verlängern oder eine im Deckel kostenlose Veranstaltung in einen anderen Monat zu schieben, geht dagegen nicht. Kürzer machen geht immer, erstattet wird dabei nichts. Ab dem Verkaufsstart steht der Beginn fest; das Ende kannst du nur noch vorziehen, etwa wenn ein Tag ausfällt. Ist die Veranstaltung beendet, lässt sich nichts mehr verschieben. Musst du trotzdem verschieben, hilft der Support.
 
 :::info[Eigene Installation]
 Ohne Abrechnung gelten die Phasen genauso – Testbetrieb vorher, kein Verkauf nach dem Ende –, aber ohne Grenze für Testbestellungen und ohne Sperre beim Verschieben: Verlängere einfach das Ende, wenn du weiter verkaufen willst. Mit `EVENT_DATE_PHASES=false` zählt wie früher nur der Status. Verkaufst du jeden Tag, etwa im Vereinsheim oder am Kiosk, nimm den [Dauerbetrieb](./selbst-betreiben/dauerbetrieb.md): Die Veranstaltung bleibt aktiv, bis du sie beendest.

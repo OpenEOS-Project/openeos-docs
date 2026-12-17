@@ -57,5 +57,5 @@ Die Nummer ist für Störungen gedacht, die deinen Verkauf am Veranstaltungstag 
 Vor Ort kommen wir nicht vorbei; wir helfen per Telefon, über den Support in der App und per E-Mail. Die Reaktionszeiten stehen in unseren [AGB](https://openeos.de/agb) (Ziffer 5.7).
 
 :::note[Eigene Installation]
-Betreibst du OpenEOS selbst, gibt es den Notfall-Support von LUXCODE nicht. Der Betreiber einer Installation kann eine eigene Nummer hinterlegen (`OPERATOR_EMERGENCY_PHONE`); ohne sie zeigt die App keinen Notfall-Support an.
+Betreibst du OpenEOS selbst, gibt es den Notfall-Support von LUXCODE by Lukas Lukic-Spitznagel nicht. Der Betreiber einer Installation kann eine eigene Nummer hinterlegen (`OPERATOR_EMERGENCY_PHONE`); ohne sie zeigt die App keinen Notfall-Support an.
 :::

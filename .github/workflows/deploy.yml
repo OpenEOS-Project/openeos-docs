@@ -67,17 +67,17 @@ jobs:
           cache-from: type=gha
           cache-to: type=gha,mode=max
           # dev deploys to staging: link the staging website (legal pages)
-          # and app instead of production. Production does not offer the
-          # Cloud-TSE yet, so its docs show the "coming soon" note; staging
-          # has it live and hides the note.
+          # and app instead of production. The Cloud-TSE is live on both
+          # environments (release 2.0), so no "coming soon" note.
           # KASSENMELDUNG_COMING_SOON: the automatic tax office notification
-          # via ELSTER is not live on either environment yet; set 'false'
-          # once it is.
+          # via ELSTER goes live separately. Repository variable
+          # KASSENMELDUNG_COMING_SOON ('true' | 'false', unset = 'true');
+          # after changing it, re-run this workflow for main and dev.
           build-args: |
             WEBSITE_URL=${{ github.ref == 'refs/heads/dev' && 'https://staging.openeos.de' || 'https://openeos.de' }}
             APP_URL=${{ github.ref == 'refs/heads/dev' && 'https://app.staging.openeos.de' || 'https://app.openeos.de' }}
-            TSE_COMING_SOON=${{ github.ref == 'refs/heads/dev' && 'false' || 'true' }}
-            KASSENMELDUNG_COMING_SOON=true
+            TSE_COMING_SOON=false
+            KASSENMELDUNG_COMING_SOON=${{ vars.KASSENMELDUNG_COMING_SOON || 'true' }}
 
   deploy:
     name: Deploy to production

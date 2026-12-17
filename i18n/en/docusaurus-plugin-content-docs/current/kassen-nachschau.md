@@ -20,7 +20,7 @@ Cash point closings and the DSFinV-K export are available for organizations with
 | Document | Contents | Where you get it |
 |---|---|---|
 | **DSFinV-K export** (ZIP) | All transactions of the till in the tax authority's standard format for cash registers (DSFinV-K 2.4): receipts with line items, tax rates and payment types, cash point closings, master data, TSE data. 20 CSV files with an `index.xml` that the inspector loads directly into the audit software. | **Cloud TSE → Cash audit (Kassen-Nachschau) → Export DSFinV-K** |
-| **TSE export** (TAR) | The signed logs of the TSE according to TR-03153. The tax office uses them to verify that the data is genuine. | **Cloud TSE → Cash audit (Kassen-Nachschau) → TSE export (TAR)** |
+| **TSE export** (TAR) | The signed logs of the TSE according to TR-03153. The tax office uses them to verify that the data is genuine. | **Cloud TSE → Cash audit (Kassen-Nachschau) → TSE export (ZIP with TAR)** |
 | **Procedure documentation** (Verfahrensdokumentation) | How your till is set up and how you work with it (devices, processes, responsibilities, cash handling instructions). | Written by your club, ideally with our [template](./verfahrensdokumentation.md); OpenEOS provides the technical details (till `OEOS-…`, TSE, outage log) on the Cloud TSE page. |
 
 On request, the receipts themselves complete the picture — every receipt carries a QR code that the inspector can scan with a verification app. If that check succeeds, the inspection is often already over.
@@ -32,7 +32,7 @@ If you work with [servers](./bedienungen.md), the [live cash check](./bedienunge
 1. Open **Cloud TSE** in the sidebar and scroll to **Cash audit (Kassen-Nachschau)**.
 2. Choose the **Period** with **From** and **To**. **Today** sets today's business day (6 am to 6 am).
 3. Click **Export DSFinV-K**. If today is included, OpenEOS first closes the open transactions (see below) — the export then contains everything up to this moment.
-4. Click **TSE export (TAR)**. You get a ZIP with the TAR files of the period. If today is not covered yet, start a new TSE export with **Start export now** and download it a few minutes later.
+4. Click **TSE export (ZIP with TAR)**. You get a ZIP with the TAR files of the period. If today is not covered yet, start a new TSE export with **Start export now** and download it a few minutes later.
 5. Hand both files to the inspector, e.g. on a USB stick.
 
 Next to each TSE export you see a checksum ("SHA-256 …"). It lets you prove later that the file you handed over is unchanged.

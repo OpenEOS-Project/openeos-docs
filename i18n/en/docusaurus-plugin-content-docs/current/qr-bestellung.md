@@ -15,7 +15,7 @@ Every table gets **its own QR code**. The code opens the [online shop](./veranst
 - **Operating mode Cashless or All features.** When guests order and pay themselves, this always works with online prepayment. In the mode **Orders only** there is no QR ordering: the shop only shows "Bestellungen nur vor Ort" (orders on site only), without menu, prices or cart. See [Operating modes](./betriebsarten.md#vergleich).
 - **SumUp** with API key and merchant code for [online payment](./integrationen/sumup.md#online). The guest pays by card, Google Pay or Apple Pay. You do not need a card reader for this.
 - **Imprint and privacy notice** under **Settings → Organization → Legal information**. Without both, the shop does not accept orders, not even in test mode, see [Shop and QR ordering](./veranstaltungen.md#shop-rechtliches).
-- Your **tables** under **Tables**, see [Tables](./tische.md#tische-anlegen).
+- Your **tables** under **Tables**, see [Tables](./tische.md#creating-tables).
 - A **receipt printer at the bar**, connected and adopted via the [printer agent](./drucker.md).
 
 | Operating mode | QR ordering | Payment |
@@ -26,7 +26,7 @@ Every table gets **its own QR code**. The code opens the [online shop](./veranst
 
 ## 1. Create tables {/* #tische */}
 
-Create your tables under **Tables**, fastest with **Create series** (for example `A01` to `A20`). See [Tables](./tische.md#tische-anlegen). The table name later appears on the table card and on the ticket.
+Create your tables under **Tables**, fastest with **Create series** (for example `A01` to `A20`). See [Tables](./tische.md#creating-tables). The table name later appears on the table card and on the ticket.
 
 ## 2. Turn on the shop and "to the table" {/* #shop */}
 
@@ -67,7 +67,7 @@ The QR code contains a random token, not the table number. Someone at table A07 
 
 ## 5. Send the ticket to the bar printer {/* #drucker */}
 
-An order from the shop does not come from a till. The **default printer of a till** therefore does not apply – OpenEOS prints it according to **Printers → Print Workflows** and the printers of your **Locations**. Printing starts as soon as the online payment has arrived.
+An order from the shop does not come from a till. The **default printer of a till** therefore does not apply – OpenEOS prints it according to **Printers → Print Workflows** and the printers of your **Stations**. Printing starts as soon as the online payment has arrived.
 
 **Everything to the bar** – the simplest way:
 
@@ -79,13 +79,13 @@ An order from the shop does not come from a till. The **default printer of a til
 
 This printer applies **only to guest orders** from the shop and via table QR codes. Orders from your tills print as before (the till's default printer, otherwise the **override printer**). If you leave the field at **Same as other orders**, guest orders also go to the **override printer**.
 
-**Drinks to the bar, food to the kitchen** – if you already work with locations:
+**Drinks to the bar, food to the kitchen** – if you already work with stations:
 
-1. Under **Locations**, create a location **Bar** and choose the bar printer as its **Printer** (and **Kitchen** with the kitchen printer accordingly), see [Locations](./standorte.md#standort-erstellen).
-2. Assign your drink categories to the **Bar** location (in the [category](./kategorien.md) dialog, field **Location**).
+1. Under **Stations**, create a station **Bar** and choose the bar printer as its **Printer** (and **Kitchen** with the kitchen printer accordingly), see [Stations](./standorte.md#create-a-station).
+2. Assign your drink categories to the **Bar** station (in the [category](./kategorien.md) dialog, field **Station**).
 3. Under **Printers → Print Workflows**, set the **Kitchen ticket** mode to **1 ticket per location**.
 
-Each location then prints only its own items. Location printers take priority. Items without a location go to the **printer for shop and QR orders**, otherwise to the **override printer**; if neither is set, nothing is printed for them.
+Each station then prints only its own items. Station printers take priority. Items without a station go to the **printer for shop and QR orders**, otherwise to the **override printer**; if neither is set, nothing is printed for them.
 
 You can also turn on an **Order ticket**, for example for the pickup counter. It only prints if you choose an **override printer** for the order ticket.
 
@@ -93,7 +93,7 @@ You can also turn on an **Order ticket**, for example for the pickup counter. It
 
 Nothing to set up. The built-in **kitchen ticket** shows **TISCH A07** in large letters below the order number, the **order ticket** shows the line "Tisch: A07". The **Server** line is left out for shop orders.
 
-If you use your own [template](./drucker.md#vorlagen), drag the **Table number** element into it. With **Only if a table number is present** it only appears on orders to the table.
+If you use your own [template](./drucker.md#templates), drag the **Table number** element into it. With **Only if a table number is present** it only appears on orders to the table.
 
 ## 7. Try it out {/* #testen */}
 
@@ -120,4 +120,4 @@ If a guest comes to the shop without a table QR code (for example via the genera
 - **Card lost or damaged:** Print it again under **Tables → QR codes** – the code stays the same. If the old card should stop working, delete the code and create a new one.
 - **Table deleted or switched off:** Its QR code stops working. The guest sees a note at checkout and can order for pickup instead.
 - **No event with a shop right now:** Anyone who scans a code then sees "Gerade keine Bestellung möglich" (no ordering possible right now).
-- **No ticket?** Check that the bar printer is **Online** and that the **Kitchen ticket** has a matching printer for shop and QR orders, override printer or location printer. If tickets get stuck, the dashboard and **Printers** show a [warning](./drucker.md#druckwarnung).
+- **No ticket?** Check that the bar printer is **Online** and that the **Kitchen ticket** has a matching printer for shop and QR orders, override printer or station printer. If tickets get stuck, the dashboard and **Printers** show a [warning](./drucker.md#druckwarnung).

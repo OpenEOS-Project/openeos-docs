@@ -176,7 +176,7 @@ Halte in deiner [Verfahrensdokumentation](../verfahrensdokumentation.md#ausfall)
 
 Wer eine elektronische Kasse mit TSE einsetzt, teilt das dem Finanzamt mit (§ 146a Abs. 4 AO) – je **Betriebsstätte** eine Mitteilung, mit der **Steuernummer** als Ordnungsbegriff (AEAO zu § 146a Nr. 1.16.2). Auch die Außerbetriebnahme wird mitgeteilt. Damit das möglichst wenig Arbeit macht, fragt OpenEOS beim [Kauf einer Veranstaltung mit Cloud-TSE](../veranstaltungen.md#pflichtangaben) alles Nötige ab.
 
-Die Mitteilung übermittelt OpenEOS **automatisch** über die offizielle ELSTER-Schnittstelle (ERiC) – im Auftrag deines Vereins, ohne zusätzliche Kosten und ohne Zusatzprodukt. Grundlage sind § 146a Abs. 4 AO und AEAO zu § 146a Nr. 1.16.
+Die Mitteilung übermittelt LUXCODE by Lukas Lukic-Spitznagel (Betreiber von OpenEOS) **automatisch** über die offizielle ELSTER-Schnittstelle (ERiC) – im Auftrag deines Vereins, ohne zusätzliche Kosten und ohne Zusatzprodukt. Grundlage sind § 146a Abs. 4 AO und AEAO zu § 146a Nr. 1.16.
 
 <KassenmeldungComingSoon />
 
@@ -215,7 +215,7 @@ Die Mitteilung ist **kein Antrag**: Es gibt keine Genehmigung und keinen Beschei
 - **Betriebsstätte:** Standard ist die **Anschrift deiner Organisation**. Findet ein Fest woanders statt, fragt der Kaufdialog *Findet das Fest an der Vereinsanschrift statt?* – mit **Nein, an einem anderen Ort** trägst du **Name und Anschrift des Festorts** ein. Ändern kannst du den Festort später in den Einstellungen der Veranstaltung. OpenEOS ordnet nur nach Anschrift zu; ob ein Festort steuerlich eine eigene Betriebsstätte ist, entscheidet nicht OpenEOS. Bist du unsicher, frag deine Steuerberatung oder dein Finanzamt.
 - **Auftrag zur Übermittlung:** Beim ersten Kauf mit Cloud-TSE bestätigst du mit einem Häkchen:
 
-  > OpenEOS übermittelt die Mitteilung über elektronische Aufzeichnungssysteme (§ 146a Abs. 4 AO) in unserem Auftrag an das Finanzamt. Die Verantwortung für die Angaben bleibt beim Verein.
+  > LUXCODE by Lukas Lukic-Spitznagel (Betreiber von OpenEOS) übermittelt die Mitteilung über elektronische Aufzeichnungssysteme (§ 146a Abs. 4 AO) in unserem Auftrag an das Finanzamt. Die Verantwortung für die Angaben bleibt beim Verein.
 
   OpenEOS speichert dazu, wer den Auftrag wann erteilt hat, IP-Adresse, Browser und die Fassung des Textes. Widerrufen kannst du ihn jederzeit unter **Einstellungen → Organisation → Steuerangaben**. Bis du ihn wieder erteilst, übermittelt OpenEOS nichts für deinen Verein – die Mitteilung machst du dann selbst. Der Auftrag ist für jeden Kauf mit Cloud-TSE Pflicht: Hast du ihn widerrufen, fragt der nächste Kauf mit Cloud-TSE ihn wieder ab.
 
@@ -240,7 +240,7 @@ ELSTER bestätigt den Eingang jeder Mitteilung **sofort elektronisch** mit einem
 
 ### Auftrag und Widerruf {/* #mitteilung-auftrag */}
 
-OpenEOS meldet nur mit deinem **Auftrag**: dem Häkchen beim Kauf einer Veranstaltung mit Cloud-TSE (Wortlaut unter [Was OpenEOS abfragt](#mitteilung-angaben)). Die Verantwortung für die Angaben bleibt beim Verein. Widerrufen kannst du den Auftrag jederzeit unter **Einstellungen → Organisation → [Steuerangaben](../organisation.md#steuerangaben)**; danach übermittelt OpenEOS nichts mehr, und du meldest selbst (siehe unten).
+LUXCODE by Lukas Lukic-Spitznagel (Betreiber von OpenEOS) meldet nur mit deinem **Auftrag**: dem Häkchen beim Kauf einer Veranstaltung mit Cloud-TSE (Wortlaut unter [Was OpenEOS abfragt](#mitteilung-angaben)). Die Verantwortung für die Angaben bleibt beim Verein. Widerrufen kannst du den Auftrag jederzeit unter **Einstellungen → Organisation → [Steuerangaben](../organisation.md#steuerangaben)**; danach übermittelt OpenEOS nichts mehr, und du meldest selbst (siehe unten).
 
 ### Selbst in Mein ELSTER melden {/* #mitteilung-manuell */}
 

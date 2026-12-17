@@ -1,24 +1,21 @@
 ---
 sidebar_position: 14
 title: QR-Bestellung am Tisch
-description: QR-Code auf die Tische stellen, Gäste bestellen und bezahlen am Handy, der Bon kommt mit Tischnummer am Drucker der Bar heraus.
+description: Je Tisch ein QR-Code, Gäste bestellen und bezahlen am Handy, der Bon kommt mit Tischnummer am Drucker deiner Wahl heraus.
 ---
 
 # QR-Bestellung am Tisch
 
 Deine Gäste scannen am Tisch einen QR-Code, stellen sich am Handy ihre Bestellung zusammen und bezahlen gleich online. An der Bar (oder in der Küche) druckt OpenEOS den Bon automatisch aus – mit der **Tischnummer** groß darauf. Deine Leute bringen die Bestellung an den Tisch.
 
-Bestellt wird über den [Online-Shop](./veranstaltungen.md#shop-gaeste) deiner Veranstaltung: Der Gast wählt beim Bestellen **An den Tisch** und gibt seine Tischnummer ein.
-
-:::note[Ein QR-Code für alle Tische]
-Der QR-Code führt auf den Shop deiner Veranstaltung. Das ist **ein Link für alle Tische** – die Tischnummer trägt der Gast beim Bestellen selbst ein. Eigene QR-Codes je Tisch, die die Tischnummer schon mitbringen, und einen Druckbogen mit QR-Codes bietet die Web-App noch nicht an. Schreib deshalb die Tischnummer gut lesbar neben den QR-Code.
-:::
+Jeder Tisch bekommt **seinen eigenen QR-Code**. Der Code führt in den [Online-Shop](./veranstaltungen.md#shop-gaeste) deiner Veranstaltung, und **An den Tisch** mit genau diesem Tisch ist schon eingestellt. Der Gast muss keine Nummer eintippen und kann keinen anderen Tisch eintragen.
 
 ## Was du brauchst {/* #voraussetzungen */}
 
 - **Betriebsart Bargeldlos oder Alle Funktionen.** Bestellt und bezahlt der Gast selbst, läuft das immer über Online-Vorkasse. In der Betriebsart **Nur Bons** gibt es keine Bestellung per QR-Code: Der Shop zeigt dann nur „Bestellungen nur vor Ort“, ohne Speisekarte, ohne Preise und ohne Warenkorb. Siehe [Betriebsarten](./betriebsarten.md#vergleich).
 - **SumUp** mit API-Key und Merchant Code für die [Online-Zahlung](./integrationen/sumup.md#online). Der Gast zahlt mit Karte, Google Pay oder Apple Pay. Einen Kartenleser brauchst du dafür nicht.
 - **Impressum und Datenschutzhinweis** unter **Einstellungen → Organisation → Rechtliche Angaben**. Ohne beides nimmt der Shop keine Bestellungen an, auch im Testmodus nicht, siehe [Shop und QR-Bestellung](./veranstaltungen.md#shop-rechtliches).
+- Deine **Tische** unter **Tische**, siehe [Tische](./tische.md#tische-anlegen).
 - Einen **Bondrucker an der Bar**, über den [Drucker-Agent](./drucker.md) verbunden und übernommen.
 
 | Betriebsart | Bestellung per QR-Code | Bezahlung |
@@ -29,43 +26,58 @@ Der QR-Code führt auf den Shop deiner Veranstaltung. Das ist **ein Link für al
 
 ## 1. Tische anlegen {/* #tische */}
 
-Damit Tischschilder, Kasse und Bons dieselben Nummern zeigen, legst du deine Tische unter **Tische** an, am schnellsten mit **Serie anlegen** (zum Beispiel `A01` bis `A20`). Wie das geht, steht unter [Tische](./tische.md#tische-anlegen).
+Lege deine Tische unter **Tische** an, am schnellsten mit **Serie anlegen** (zum Beispiel `A01` bis `A20`). Wie das geht, steht unter [Tische](./tische.md#tische-anlegen). Die Bezeichnung des Tisches steht später auf der Tischkarte und auf dem Bon.
 
-Für die QR-Bestellung selbst ist das kein Muss: Der Gast tippt die Nummer frei ein, OpenEOS prüft sie nicht gegen deine Tischliste.
-
-## 2. Shop einschalten und Link kopieren {/* #shop */}
+## 2. Shop und „An den Tisch“ einschalten {/* #shop */}
 
 1. Öffne **Veranstaltungen** und bearbeite deine Veranstaltung mit **Bearbeiten**.
 2. Schalte **Online-Shop aktivieren** ein. Optional legst du **Öffnungszeiten** und eine **Servicegebühr** fest.
-3. Unter dem Schalter steht der Link deines Shops. Mit **Link kopieren** übernimmst du ihn.
+3. Lass **„An den Tisch“ anbieten** eingeschaltet (Standard).
 4. Speichere die Veranstaltung.
 
-Prüfen kannst du den Shop jederzeit in der Liste der Veranstaltungen über **⋯ → Shop öffnen**.
+![Veranstaltung – Shop mit „An den Tisch“ anbieten](/img/screens/de/qr-event-shop.png)
 
-## 3. QR-Code erstellen und Tischschilder drucken {/* #qr-code */}
+Schaltest du **„An den Tisch“ anbieten** aus, gibt es im Shop nur **Abholung (To Go)** – auch wer einen Tisch-QR-Code scannt, bestellt dann zur Abholung.
 
-1. Mach aus dem kopierten Shop-Link einen QR-Code, zum Beispiel mit einem QR-Code-Generator deiner Wahl.
-2. Gestalte ein Tischschild: QR-Code, darunter groß die **Tischnummer** (genau wie unter **Tische**, etwa `A07`) und ein kurzer Satz wie „Scannen, bestellen, bezahlen – wir bringen's an deinen Tisch.“
-3. Druck die Schilder aus und stell sie auf die Tische.
-4. Scann ein Schild mit dem eigenen Handy, bevor das Fest losgeht.
+## 3. QR-Codes für deine Tische erstellen {/* #qr-codes */}
 
-:::tip[Der Link bleibt gleich]
-Der Link gehört zur Veranstaltung. Legst du nächstes Jahr eine neue Veranstaltung an, hat sie einen neuen Link – dann brauchst du neue QR-Codes.
+1. Öffne **Tische** und klicke oben auf **QR-Codes**.
+2. Wähle unter **Gilt für**, wofür die Codes gelten:
+   - **Jede laufende Veranstaltung mit Shop** (empfohlen): Du druckst die Karten einmal und nutzt sie bei jedem Fest wieder. Der Code führt immer in den Shop der Veranstaltung, die gerade läuft.
+   - **Eine bestimmte Veranstaltung**: Der Code gilt nur für diese Veranstaltung.
+3. Klicke auf **QR-Codes für … Tische erstellen**. Jeder Tisch bekommt seinen Code. Einzelne Tische ergänzt du in der Liste mit **QR-Code erstellen**.
+
+![Tische – QR-Codes](/img/screens/de/qr-codes.png)
+
+In der Liste siehst du je Tisch den Code und wie oft er gescannt wurde. Über die Aktionen lädst du einen Code als **Bild** herunter, kopierst den **Link** oder **löschst** ihn. Ein gelöschter Code funktioniert nicht mehr – auch nicht auf schon gedruckten Karten.
+
+:::tip[Codes sind nicht zu erraten]
+Im QR-Code steckt ein zufälliges Kürzel, nicht die Tischnummer. Wer an Tisch A07 sitzt, kann daraus nicht den Code von Tisch A08 ableiten. Benennst du einen Tisch um, nimmt die Bestellung automatisch die neue Bezeichnung.
 :::
 
-## 4. Bon an den Bar-Drucker schicken {/* #drucker */}
+## 4. Tischkarten drucken {/* #drucken */}
+
+1. Klicke unter **Tische → QR-Codes** auf **Druckbogen öffnen**.
+2. Prüf die Karten: Tischnummer groß, darunter der QR-Code, oben der Name der Veranstaltung bzw. deines Vereins und unten „Scannen · Bestellen · Bezahlen“.
+3. Klicke auf **Drucken / PDF**. Ein A4-Blatt trägt vier Karten im Format A6. Im Druckdialog kannst du auch **Als PDF speichern** wählen.
+4. Schneid die Karten an den gestrichelten Linien aus und stell sie auf die Tische.
+5. Scann eine Karte mit dem eigenen Handy, bevor das Fest losgeht.
+
+![Druckbogen mit Tischkarten](/img/screens/de/qr-print-sheet.png)
+
+## 5. Bon an den Bar-Drucker schicken {/* #drucker */}
 
 Eine Bestellung aus dem Shop kommt von keiner Kasse. Der **Standarddrucker einer Kasse** greift deshalb nicht – OpenEOS druckt sie über die Einstellungen unter **Drucker → Bon-Workflows** und die Drucker deiner **Standorte**. Gedruckt wird, sobald die Online-Zahlung eingegangen ist.
-
-![Drucker – Bon-Workflows](/img/screens/de/printers-workflows.png)
 
 **Alles an die Bar** – der einfachste Weg:
 
 1. Öffne **Drucker** und dort den Reiter **Bon-Workflows**.
-2. Schalte beim **Küchenbon** den Schalter ein und wähle als **Modus** **1 Bon pro Bestellung**.
-3. Wähle unter **Override-Drucker** deinen Bar-Drucker und klicke auf **Speichern**.
+2. Schalte beim **Küchenbon** den Schalter ein.
+3. Wähle unter **Drucker für Shop- und QR-Bestellungen** deinen Bar-Drucker und klicke auf **Speichern**.
 
-Der Override-Drucker gilt auch für Kassen, die keinen eigenen **Standarddrucker** haben (Reiter **Drucker** eines [Geräts](./geraete.md#drucker)). Sollen deren Bons woanders landen, gib den Kassen einen eigenen Standarddrucker.
+![Bon-Workflows – Drucker für Shop- und QR-Bestellungen](/img/screens/de/qr-printer-workflow.png)
+
+Dieser Drucker gilt **nur für Gastbestellungen** aus dem Shop und über Tisch-QR-Codes. Bestellungen deiner Kassen druckt OpenEOS weiter wie bisher (Standarddrucker der Kasse, sonst **Override-Drucker**). Lässt du das Feld auf **Wie andere Bestellungen**, gehen auch Gastbestellungen an den **Override-Drucker**.
 
 **Getränke an die Bar, Essen in die Küche** – wenn du schon mit Standorten arbeitest:
 
@@ -73,31 +85,37 @@ Der Override-Drucker gilt auch für Kassen, die keinen eigenen **Standarddrucker
 2. Ordne deine Getränke-Kategorien dem Standort **Bar** zu (im Dialog der [Kategorie](./kategorien.md) im Feld **Standort**).
 3. Stell unter **Drucker → Bon-Workflows** beim **Küchenbon** den Modus **1 Bon pro Standort** ein.
 
-Dann druckt jeder Standort nur seine Positionen. Positionen ohne Standort gehen an den **Override-Drucker**; ist keiner gesetzt, wird für sie nichts gedruckt.
+Dann druckt jeder Standort nur seine Positionen. Standort-Drucker haben Vorrang. Positionen ohne Standort gehen an den **Drucker für Shop- und QR-Bestellungen**, sonst an den **Override-Drucker**; ist keiner gesetzt, wird für sie nichts gedruckt.
 
 Zusätzlich kannst du einen **Bestellbon** einschalten, etwa für die Ausgabe. Er wird nur gedruckt, wenn du beim Bestellbon einen **Override-Drucker** wählst.
 
-## 5. Tischnummer auf dem Bon {/* #tischnummer */}
+## 6. Tischnummer auf dem Bon {/* #tischnummer */}
 
-Dafür musst du nichts einstellen. Wählt der Gast **An den Tisch**, steht auf dem eingebauten **Küchenbon** unter der Bestellnummer groß **TISCH A07**, auf dem **Bestellbon** die Zeile „Tisch: A07“. Die Zeile **Bedienung** fällt bei Shop-Bestellungen weg.
+Dafür musst du nichts einstellen. Auf dem eingebauten **Küchenbon** steht unter der Bestellnummer groß **TISCH A07**, auf dem **Bestellbon** die Zeile „Tisch: A07“. Die Zeile **Bedienung** fällt bei Shop-Bestellungen weg.
 
 Arbeitest du mit einer eigenen [Vorlage](./drucker.md#vorlagen), zieh das Element **Tischnummer** hinein. Mit **Nur wenn Tischnummer vorhanden** erscheint es nur bei Bestellungen an den Tisch.
 
-## 6. Ausprobieren {/* #testen */}
+## 7. Ausprobieren {/* #testen */}
 
-Solange deine Veranstaltung im Testmodus läuft, zeigt der Shop oben „Testmodus – kein echtes Geld“, und der Gast bezahlt mit einer **Testzahlung**. Die Bestellung geht trotzdem an Küche und Bar, der Bon trägt **TESTMODUS**. So prüfst du vor dem Fest einmal den ganzen Weg: Schild scannen, bestellen, Bon an der Bar.
+Solange deine Veranstaltung im Testmodus läuft, zeigt der Shop oben „Testmodus – kein echtes Geld“, und der Gast bezahlt mit einer **Testzahlung**. Die Bestellung geht trotzdem an Küche und Bar, der Bon trägt **TESTMODUS**. So prüfst du vor dem Fest einmal den ganzen Weg: Karte scannen, bestellen, Bon an der Bar.
 
 ## So sieht es für den Gast aus {/* #gast */}
 
-1. Er scannt den QR-Code und sieht die Speisekarte deiner Veranstaltung mit Preisen.
+1. Er scannt den QR-Code auf dem Tisch. Der Shop öffnet sich mit dem Hinweis **Du bestellst für Tisch A07**.
 2. Er legt Produkte in den Warenkorb, wählt bei Bedarf Optionen und tippt auf **Zur Kasse**.
-3. Unter „Wie möchtest du deine Bestellung erhalten?“ wählt er **An den Tisch** und gibt die **Tischnummer** vom Schild ein. Dazu E-Mail sowie Vor- und Nachname.
+3. An der Kasse steht schon **An den Tisch A07** – auswählen oder eintippen muss er nichts. Er gibt E-Mail sowie Vor- und Nachname ein.
 4. Er bestellt mit **Zahlungspflichtig bestellen** und bezahlt online. Die Bestellbestätigung kommt per E-Mail.
 
-Wählt der Gast stattdessen **Abholung (To Go)**, steht keine Tischnummer auf dem Bon.
+![Shop nach dem Scannen](/img/screens/de/qr-shop-table.png)
+
+![Kasse mit festem Tisch](/img/screens/de/qr-shop-checkout.png)
+
+Kommt ein Gast ohne Tisch-QR-Code in den Shop (etwa über den allgemeinen Shop-Link), wählt er wie gewohnt zwischen **Abholung (To Go)** und **An den Tisch** und tippt die Tischnummer ein. Steht die Veranstaltung auf Tischmodus **Vordefinierte Tische**, nimmt der Shop nur Nummern an, die es unter **Tische** gibt.
 
 ## Gut zu wissen {/* #gut-zu-wissen */}
 
-- **Tippfehler:** Die Tischnummer ist Freitext. Vertippt sich der Gast, steht die falsche Nummer auf dem Bon. Name und Bestellnummer auf dem Bon helfen beim Zuordnen.
-- **Bestellungen finden:** Du siehst sie unter [Bestellungen](./bestellungen.md) mit Kanal **Online-Shop**, Ausgabe **am Tisch** und der Tischnummer.
-- **Kein Bon?** Prüf, ob der Bar-Drucker **Online** ist und ob beim **Küchenbon** ein Override-Drucker oder ein Standort-Drucker passt. Hängen Bons fest, zeigen Dashboard und **Drucker** einen [Hinweis](./drucker.md#druckwarnung).
+- **Bestellungen finden:** Du siehst sie unter [Bestellungen](./bestellungen.md) mit Kanal **QR-Bestellung**, Ausgabe **am Tisch** und der Tischnummer. Bestellungen über den allgemeinen Shop-Link haben den Kanal **Online-Shop**.
+- **Karte verloren oder beschädigt:** Unter **Tische → QR-Codes** druckst du sie einfach neu – der Code bleibt derselbe. Soll die alte Karte nicht mehr gelten, lösch den Code und erstelle einen neuen.
+- **Tisch gelöscht oder ausgeschaltet:** Dann gilt sein QR-Code nicht mehr. Der Gast sieht beim Bezahlen einen Hinweis und kann zur Abholung bestellen.
+- **Gerade keine Veranstaltung mit Shop:** Wer dann einen Code scannt, sieht „Gerade keine Bestellung möglich“.
+- **Kein Bon?** Prüf, ob der Bar-Drucker **Online** ist und ob beim **Küchenbon** ein Drucker für Shop- und QR-Bestellungen, ein Override-Drucker oder ein Standort-Drucker passt. Hängen Bons fest, zeigen Dashboard und **Drucker** einen [Hinweis](./drucker.md#druckwarnung).

@@ -176,7 +176,7 @@ Record in your [procedure documentation](../verfahrensdokumentation.md#ausfall) 
 
 Anyone using an electronic till with a TSE has to notify the tax office (section 146a (4) AO) – one notification per **business premises** (Betriebsstätte), with the **tax number** as the key (AEAO on section 146a no. 1.16.2). The decommissioning is notified as well. To keep this as little work as possible, OpenEOS asks for everything needed when you [buy an event with the cloud TSE](../veranstaltungen.md#pflichtangaben).
 
-OpenEOS submits the notification **automatically** via the official ELSTER interface (ERiC) – on behalf of your club, at no extra cost and without an add-on. The legal basis is section 146a (4) AO and AEAO on section 146a no. 1.16.
+LUXCODE by Lukas Lukic-Spitznagel (operator of OpenEOS) submits the notification **automatically** via the official ELSTER interface (ERiC) – on behalf of your club, at no extra cost and without an add-on. The legal basis is section 146a (4) AO and AEAO on section 146a no. 1.16.
 
 <KassenmeldungComingSoon />
 
@@ -215,9 +215,9 @@ The notification is **not an application**: there is no approval and no formal d
 - **Business premises:** by default the **address of your organization**. If an event takes place elsewhere, the purchase dialog asks *Does the event take place at the club's address?* – with **No, somewhere else** you enter the **name and address of the venue**. You can change the venue later in the event settings. OpenEOS only groups by address; whether a venue is a separate business premises for tax purposes is not decided by OpenEOS. If unsure, ask your tax advisor or tax office.
 - **Mandate to submit:** at the first purchase with the cloud TSE you confirm with a checkbox (shown in German):
 
-  > OpenEOS übermittelt die Mitteilung über elektronische Aufzeichnungssysteme (§ 146a Abs. 4 AO) in unserem Auftrag an das Finanzamt. Die Verantwortung für die Angaben bleibt beim Verein.
+  > LUXCODE by Lukas Lukic-Spitznagel (Betreiber von OpenEOS) übermittelt die Mitteilung über elektronische Aufzeichnungssysteme (§ 146a Abs. 4 AO) in unserem Auftrag an das Finanzamt. Die Verantwortung für die Angaben bleibt beim Verein.
 
-  (OpenEOS submits the notification on electronic recording systems on our behalf to the tax office. The club remains responsible for the details.) OpenEOS stores who granted the mandate and when, IP address, browser and the version of the text. You can revoke it at any time under **Settings → Organization → Tax details**. Until you grant it again, OpenEOS submits nothing for your club – you make the notification yourself. The mandate is required for every purchase with Cloud-TSE: if you revoked it, your next purchase with Cloud-TSE asks for it again.
+  (LUXCODE by Lukas Lukic-Spitznagel (operator of OpenEOS) submits the notification on electronic recording systems on our behalf to the tax office. The club remains responsible for the details.) OpenEOS stores who granted the mandate and when, IP address, browser and the version of the text. You can revoke it at any time under **Settings → Organization → Tax details**. Until you grant it again, OpenEOS submits nothing for your club – you make the notification yourself. The mandate is required for every purchase with Cloud-TSE: if you revoked it, your next purchase with Cloud-TSE asks for it again.
 
 **Existing organizations** do not have to add anything right away: if something is missing (such as the federal state or the mandate), the dialog asks for it at the next purchase with the cloud TSE.
 
@@ -240,7 +240,7 @@ ELSTER confirms receipt of every notification **electronically right away** with
 
 ### Mandate and revocation {/* #mitteilung-auftrag */}
 
-OpenEOS only notifies with your **mandate**: the checkbox when you buy an event with the cloud TSE (wording under [What OpenEOS asks for](#mitteilung-angaben)). Your club remains responsible for the details. You can revoke the mandate at any time under **Settings → Organization → [Tax details](../organisation.md#steuerangaben)**; afterwards OpenEOS submits nothing, and you notify the tax office yourself (see below).
+LUXCODE by Lukas Lukic-Spitznagel (operator of OpenEOS) only notifies with your **mandate**: the checkbox when you buy an event with the cloud TSE (wording under [What OpenEOS asks for](#mitteilung-angaben)). Your club remains responsible for the details. You can revoke the mandate at any time under **Settings → Organization → [Tax details](../organisation.md#steuerangaben)**; afterwards OpenEOS submits nothing, and you notify the tax office yourself (see below).
 
 ### Notifying yourself in Mein ELSTER {/* #mitteilung-manuell */}
 

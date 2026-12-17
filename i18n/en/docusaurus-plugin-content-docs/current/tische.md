@@ -132,3 +132,4 @@ You edit the map on a tablet or computer. On a narrow screen the page shows the 
 1. In the [event](./veranstaltungen.md#tische), choose **Predefined tables** and enable the areas.
 2. Optionally give each till a **default area** and its [table selection](./geraete.md#tischwahl) (number, list or map) under [Devices](./geraete.md#standardbereich).
 3. [Open a table](./kasse.md#tisch-oeffnen) at the till.
+4. Guests order themselves via QR code at the table? See [QR ordering at the table](./qr-bestellung.md).

@@ -24,7 +24,7 @@ const sidebars: SidebarsConfig = {
       type: 'category',
       label: '2 · Veranstaltung anlegen',
       collapsed: false,
-      items: ['veranstaltungen', 'kategorien', 'produkte', 'standorte', 'tische'],
+      items: ['veranstaltungen', 'kategorien', 'produkte', 'standorte', 'tische', 'qr-bestellung'],
     },
     {
       type: 'category',

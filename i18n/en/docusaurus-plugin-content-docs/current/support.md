@@ -57,5 +57,5 @@ The number is meant for problems that stop your sales on the event day. Question
 We don't provide on-site services; we help by phone, through support in the app and by e-mail. Response times are listed in our [terms](https://openeos.de/agb) (section 5.7).
 
 :::note[Self-hosted]
-If you run OpenEOS yourself, LUXCODE's emergency support does not apply. The operator of an installation can set their own number (`OPERATOR_EMERGENCY_PHONE`); without it the app shows no emergency support.
+If you run OpenEOS yourself, the emergency support of LUXCODE by Lukas Lukic-Spitznagel does not apply. The operator of an installation can set their own number (`OPERATOR_EMERGENCY_PHONE`); without it the app shows no emergency support.
 :::

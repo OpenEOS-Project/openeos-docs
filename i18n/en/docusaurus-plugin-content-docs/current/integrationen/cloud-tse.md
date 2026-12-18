@@ -286,7 +286,7 @@ OpenEOS does not verify the check digit – ELSTER does that on submission.
 
 OpenEOS collects the TSE data **every night** (TAR file according to TR-03153) and archives it for **ten years** – as well as the DSFinV-K exports, training transactions and the data on outages. Under **Exports** you see the period, size and checksum (SHA-256) of each export. In addition, every business day gets a **cash point closing** with the DSFinV-K export.
 
-If the tax office comes for a **cash register inspection** (Kassen-Nachschau) or audit, download the **DSFinV-K export** and the **TSE export (TAR)** for the period in the **Cash audit (Kassen-Nachschau)** section. What exactly to hand over is described in [Cash register inspection and DSFinV-K](../kassen-nachschau.md).
+If the tax office comes for a **cash register inspection** (Kassen-Nachschau) or audit, download the **DSFinV-K export** and the **TSE export (ZIP with TAR)** for the period in the **Cash audit (Kassen-Nachschau)** section. What exactly to hand over is described in [Cash register inspection and DSFinV-K](../kassen-nachschau.md).
 
 ## Small businesses and tax status {/* #kleinunternehmer */}
 

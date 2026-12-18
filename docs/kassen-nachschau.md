@@ -20,7 +20,7 @@ Kassenabschlüsse und DSFinV-K gibt es für Organisationen mit aktiver Cloud-TSE
 | Unterlage | Was drin ist | Wo du sie bekommst |
 |---|---|---|
 | **DSFinV-K-Export** (ZIP) | Alle Vorgänge der Kasse in der „Digitalen Schnittstelle der Finanzverwaltung für Kassensysteme“ (DSFinV-K 2.4): Belege mit Positionen, Steuersätzen und Zahlarten, Kassenabschlüsse, Stammdaten, TSE-Angaben. 20 CSV-Dateien mit `index.xml`, die der Prüfer direkt in seine Prüfsoftware einliest. | **Cloud-TSE → Kassen-Nachschau → DSFinV-K exportieren** |
-| **TSE-Export** (TAR) | Die signierten Protokolle der TSE nach TR-03153. Damit prüft das Finanzamt, dass die Daten echt sind. | **Cloud-TSE → Kassen-Nachschau → TSE-Export (TAR)** |
+| **TSE-Export** (TAR) | Die signierten Protokolle der TSE nach TR-03153. Damit prüft das Finanzamt, dass die Daten echt sind. | **Cloud-TSE → Kassen-Nachschau → TSE-Export (ZIP mit TAR)** |
 | **Verfahrensdokumentation** | Wie deine Kasse aufgebaut ist und wie ihr damit arbeitet (Geräte, Abläufe, Verantwortliche, Kassenanweisung). | Erstellst du als Verein, am besten mit unserer [Vorlage](./verfahrensdokumentation.md); OpenEOS liefert die technischen Angaben (Kasse `OEOS-…`, TSE, Ausfallprotokoll) auf der Seite Cloud-TSE. |
 
 Dazu kommen auf Nachfrage die Bons selbst – auf jedem Bon steht ein QR-Code, den der Prüfer mit einer Prüf-App einlesen kann. Funktioniert die Prüfung damit, ist die Nachschau oft schon beendet.
@@ -32,7 +32,7 @@ Arbeitet ihr mit [Bedienungen](./bedienungen.md), zeigt der [Live-Kassensturz](.
 1. In der Seitenleiste **Cloud-TSE** öffnen und zum Abschnitt **Kassen-Nachschau** scrollen.
 2. Den **Zeitraum** mit **Von** und **Bis** wählen. **Heute** setzt den heutigen Geschäftstag (6 bis 6 Uhr).
 3. **DSFinV-K exportieren** klicken. Gehört der heutige Tag dazu, schließt OpenEOS die offenen Vorgänge vorher ab (siehe unten) – der Export enthält dann alles bis zu diesem Moment.
-4. **TSE-Export (TAR)** klicken. Du bekommst ein ZIP mit den TAR-Dateien des Zeitraums. Fehlt der heutige Tag noch, startest du mit **Export jetzt starten** einen neuen TSE-Export und lädst ihn nach ein paar Minuten herunter.
+4. **TSE-Export (ZIP mit TAR)** klicken. Du bekommst ein ZIP mit den TAR-Dateien des Zeitraums. Fehlt der heutige Tag noch, startest du mit **Export jetzt starten** einen neuen TSE-Export und lädst ihn nach ein paar Minuten herunter.
 5. Beide Dateien dem Prüfer geben, z. B. auf einem USB-Stick.
 
 Neben jedem TSE-Export siehst du eine Prüfsumme („SHA-256 …“). Damit lässt sich später zeigen, dass die übergebene Datei unverändert ist.

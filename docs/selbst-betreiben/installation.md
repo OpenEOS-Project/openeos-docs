@@ -122,6 +122,8 @@ services:
       DATABASE_NAME: openeos
       # Migrationen laufen bei jedem Start automatisch mit
       DATABASE_MIGRATIONS_RUN: 'true'
+      # Keine SQL-Abfragen ins Protokoll (enthalten u. a. Geräte-Tokens)
+      DATABASE_LOGGING: 'false'
       REDIS_HOST: redis
       JWT_SECRET: ${JWT_SECRET:?JWT_SECRET fehlt}
       TWO_FACTOR_ENCRYPTION_KEY: ${TWO_FACTOR_ENCRYPTION_KEY:?TWO_FACTOR_ENCRYPTION_KEY fehlt}
@@ -164,6 +166,12 @@ volumes:
   private_storage:
 EOF
 ```
+
+:::tip[Einen Stand festnageln]
+`:latest` holt bei jedem `docker compose pull` den neuesten Stand. Wie du
+stattdessen eine bestimmte Version festhältst, steht unter
+[Betrieb → Einen Stand festnageln](./betrieb.md#stand-festnageln).
+:::
 
 ## 3. Starten
 
@@ -256,6 +264,13 @@ auf den Displays ankommen.
 :::
 
 ## Online-Shop (optional)
+
+Online bezahlen Gäste im Shop und bei der QR-Bestellung am Tisch nur über
+[SumUp](../integrationen/sumup.md). Ist SumUp nicht eingeschaltet und
+eingerichtet (**Integrationen → SumUp**), zeigen Shop und Tisch-QR-Codes zwar
+die Speisekarte, nehmen aber keine Bestellungen an – mit dem Hinweis „Online-Bestellung
+ist gerade nicht möglich – bitte bestell an der Theke oder beim Personal“. Im
+Testmodus geht die Testbestellung auch ohne SumUp.
 
 ```yaml
   shop:

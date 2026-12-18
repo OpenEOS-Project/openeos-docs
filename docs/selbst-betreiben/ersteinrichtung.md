@@ -86,7 +86,13 @@ Land deiner Organisation festzulegen:
 1. Wähle im Hinweis **Land deiner Organisation** dein Land.
 2. Klicke auf **Land festlegen** und bestätige mit **Festlegen**.
 
-Das Land legst du nur einmal fest. Die Betriebsart wählst du unter
+Das Land legst du einmal fest. Musst du es später korrigieren, geht das nur
+mit dem Konto aus der Ersteinrichtung: unter **Einstellungen → Organisation →
+Betriebsart** mit **Land ändern** und einem Grund (mindestens 5 Zeichen). Die
+Änderung steht im Verlauf und im Protokoll; andere Admins können ein
+festgelegtes Land nicht ändern.
+
+Die Betriebsart wählst du unter
 **Einstellungen → Organisation → Betriebsart**. In Deutschland nimmt die
 Kasse Bargeld nur mit aktiver TSE an (§ 146a AO); die Cloud-TSE von OpenEOS
 gibt es auf einer eigenen Installation nicht. Ohne TSE kassierst du mit Karte
@@ -95,6 +101,13 @@ Betreiber mit `ALLOW_CASH_WITHOUT_TSE=true` bewusst freigeben – das verstößt
 gegen § 146a AO, die Verantwortung liegt bei Betreiber bzw. Verein. Mehr unter
 [Bargeld und TSE](./gehostet-oder-selbst.md#bargeld-und-tse) und
 [Betriebsarten](../betriebsarten.md#selbst-betreiben).
+
+:::warning[Deutschland ohne TSE und ohne SumUp: keine Zahlart]
+Bleibst du in Deutschland ohne TSE und ohne SumUp bei **Alle Funktionen**,
+haben die Kassen keine nutzbare Zahlart: Bargeld ist ohne TSE gesperrt, Karte
+braucht SumUp. Wähle dann **Nur Bons** – oder richte [SumUp](../integrationen/sumup.md) unter
+**Integrationen → SumUp** ein und nimm **Bargeldlos**.
+:::
 
 ## Die erste Veranstaltung
 

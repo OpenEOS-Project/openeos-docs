@@ -47,6 +47,11 @@ it. That is development work: we do not supply a ready-made plugin, do
 not broker a contract and do not review third-party plugins. You are then
 responsible yourself for your till being compliant.
 
+Without a TSE there are no [DSFinV-K cash point closings](../kassen-nachschau.md)
+and no DSFinV-K export. For bookkeeping, download the orders under
+**Orders → Export as CSV** (see
+[Export as CSV](../bestellungen.md#export-as-csv)).
+
 ## Till notification to the tax office {/* #kassenmeldung */}
 
 The automatic notification under § 146a (4) AO runs via the ELSTER interface
@@ -70,7 +75,8 @@ or your club is responsible for this. This is not tax advice.
 
 **New organizations** on your own installation start like hosted ones in
 **All features**: in Germany the till accepts no cash without an active TSE;
-card, online payment and, in test mode, test payments work.
+card and online payment (both via SumUp) and, in test mode, test payments
+work.
 
 **Existing organizations** created on a self-hosted installation before
 December 2026 keep running as **All features (existing)** – with cash, even

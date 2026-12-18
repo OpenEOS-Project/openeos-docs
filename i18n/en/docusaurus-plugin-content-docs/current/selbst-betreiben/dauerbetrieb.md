@@ -48,7 +48,7 @@ previous day.
 
 - The hour applies to the whole installation; allowed values are `1` to `23`.
 - Phases and reports use your organization's time zone, the DSFinV-K cash
-  point closings use `Europe/Berlin`.
+  point closings (only with a TSE) use `Europe/Berlin`.
 - In the nights when daylight saving time changes, the business day has 23 or
   25 hours. You don't need to do anything about it.
 
@@ -99,7 +99,7 @@ Nothing changes in the daily routine:
 - The **[cash book](../kassenbuch.md)** and the **cash count** work per
   business day as always. They apply to the whole organization, not to one
   event.
-- **[DSFinV-K cash point closing](../kassen-nachschau.md#abschluss):** the
+- **[DSFinV-K cash point closing](../kassen-nachschau.md#abschluss) (only with a TSE):** the
   hourly job closes every elapsed business day automatically.
 - **[Server settlement](../bedienungen.md#abrechnung):** per shift, as before.
 - **[Shift plans](../schichtplaene.md)** are tied to fixed dates and work as

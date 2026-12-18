@@ -84,7 +84,13 @@ organization's country:
 1. In the **Country of your organization** notice, choose your country.
 2. Click **Set country** and confirm with **Set**.
 
-You set the country only once. You choose the operating mode under
+You set the country once. If you need to correct it later, only the account
+from the first-run setup can do so: under **Settings → Organization →
+Operating mode** with **Change country** and a reason (at least 5 characters).
+The change is recorded in the history and in the log; other admins cannot
+change a country once it is set.
+
+You choose the operating mode under
 **Settings → Organization → Operating mode**. In Germany the till only
 accepts cash with an active TSE (§ 146a AO); the OpenEOS cloud TSE is not
 available on your own installation. Without a TSE you take card and online
@@ -93,6 +99,13 @@ cash without a TSE with `ALLOW_CASH_WITHOUT_TSE=true` – which violates
 § 146a AO; the operator or club is responsible. More under
 [Cash and TSE](./gehostet-oder-selbst.md#bargeld-und-tse) and
 [Operating modes](../betriebsarten.md#selbst-betreiben).
+
+:::warning[Germany without a TSE and without SumUp: no payment method]
+If you stay in **All features** in Germany without a TSE and without SumUp,
+the tills have no usable payment method: cash is locked without a TSE, card
+needs SumUp. Choose **Orders only** in that case – or set up [SumUp](../integrationen/sumup.md) under
+**Integrations → SumUp** and use **Cashless**.
+:::
 
 ## The first event
 

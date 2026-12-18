@@ -47,6 +47,11 @@ schreiben und betreiben. Das ist Entwicklungsarbeit: Wir liefern dafür
 kein fertiges Plugin, vermitteln keinen Vertrag und prüfen eigene Plugins
 nicht. Für die Zulässigkeit der Kasse bist du dann selbst verantwortlich.
 
+Ohne TSE gibt es keine [Kassenabschlüsse nach DSFinV-K](../kassen-nachschau.md)
+und keinen DSFinV-K-Export. Für die Buchhaltung lädst du die Bestellungen unter
+**Bestellungen → Als CSV exportieren** herunter (siehe
+[Als CSV exportieren](../bestellungen.md#als-csv-exportieren)).
+
 ## Kassenmeldung ans Finanzamt {/* #kassenmeldung */}
 
 Die automatische Mitteilung nach § 146a Abs. 4 AO läuft über die
@@ -71,7 +76,8 @@ bzw. dein Verein. Das ist keine Steuerberatung.
 
 **Neue Organisationen** starten auf einer eigenen Installation wie gehostet in
 **Alle Funktionen**: In Deutschland nimmt die Kasse ohne aktive TSE kein
-Bargeld an; Karte, Online-Zahlung und im Testmodus die Testzahlungen gehen.
+Bargeld an; Karte und Online-Zahlung (beides über SumUp) und im Testmodus die
+Testzahlungen gehen.
 
 **Bestehende Organisationen**, die vor Dezember 2026 auf einer eigenen
 Installation angelegt wurden, laufen als **Alle Funktionen (Bestand)** weiter –

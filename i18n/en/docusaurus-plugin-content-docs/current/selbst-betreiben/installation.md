@@ -121,6 +121,8 @@ services:
       DATABASE_NAME: openeos
       # Migrations run automatically on every start
       DATABASE_MIGRATIONS_RUN: 'true'
+      # No SQL queries in the log (they contain device tokens, among other things)
+      DATABASE_LOGGING: 'false'
       REDIS_HOST: redis
       JWT_SECRET: ${JWT_SECRET:?JWT_SECRET missing}
       TWO_FACTOR_ENCRYPTION_KEY: ${TWO_FACTOR_ENCRYPTION_KEY:?TWO_FACTOR_ENCRYPTION_KEY missing}
@@ -163,6 +165,12 @@ volumes:
   private_storage:
 EOF
 ```
+
+:::tip[Pinning a version]
+With `:latest`, every `docker compose pull` fetches the newest build. How to
+stay on a specific build instead is described under
+[Operation → Pinning a version](./betrieb.md#stand-festnageln).
+:::
 
 ## 3. Starting
 
@@ -255,6 +263,14 @@ arrive on the displays.
 :::
 
 ## Online shop (optional)
+
+Guests pay online in the shop and with QR ordering at the table only via
+[SumUp](../integrationen/sumup.md). If SumUp is not switched on and set up
+(**Integrations → SumUp**), the shop and the table QR codes still show the
+menu but take no orders – a notice tells guests that online ordering is not
+possible right now and that they should order at the counter or from the
+staff. In
+test mode the test order works without SumUp too.
 
 ```yaml
   shop:

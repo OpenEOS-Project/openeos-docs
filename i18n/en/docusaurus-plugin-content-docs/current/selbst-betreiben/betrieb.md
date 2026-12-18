@@ -78,6 +78,19 @@ migrations cannot easily be undone.
 Do not update during a running event: with a single instance, tills
 briefly lose their connection.
 
+### Pinning a version (optional) {/* #stand-festnageln */}
+
+With `:latest`, every `docker compose pull` fetches the newest build. Instead
+of `:latest` you can pin a specific build: every image is also tagged with the
+short commit hash, e.g. `ghcr.io/openeos-project/openeos-api:<hash>`. You find
+the hashes on GitHub in the `main` branch of the respective repository.
+Alternatively, pin the digest (`…@sha256:…`). Version numbers such as `:2.0`
+are not available as tags.
+
+Take API, dashboard (`openeos-web`) and shop each from `main` on the same day
+so that they match. Updating then means deliberately changing the tags in
+`docker-compose.yml`, followed by `pull` and `up -d` as above.
+
 ### Updating without interruption (optional)
 
 With a reverse proxy (see

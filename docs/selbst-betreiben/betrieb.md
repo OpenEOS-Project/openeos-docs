@@ -79,6 +79,19 @@ Migrationen lassen sich nicht ohne Weiteres rückgängig machen.
 Nicht während einer laufenden Veranstaltung aktualisieren: Mit nur einer
 Instanz verlieren die Kassen kurz die Verbindung.
 
+### Einen Stand festnageln (optional) {/* #stand-festnageln */}
+
+Mit `:latest` holt jedes `docker compose pull` den neuesten Stand. Statt
+`:latest` kannst du einen Stand festnageln: Jedes Abbild trägt zusätzlich den
+kurzen Commit-Hash als Tag, z. B. `ghcr.io/openeos-project/openeos-api:<hash>`.
+Die Hashes findest du auf GitHub im Branch `main` des jeweiligen Repositorys.
+Alternativ nagelst du den Digest fest (`…@sha256:…`). Versionsnummern wie
+`:2.0` gibt es als Tag nicht.
+
+Nimm für API, Dashboard (`openeos-web`) und Shop jeweils den Stand von `main`
+vom selben Tag, damit sie zueinander passen. Aktualisieren heißt dann: Tags in
+der `docker-compose.yml` bewusst ändern, danach wie oben `pull` und `up -d`.
+
 ### Ohne Unterbrechung aktualisieren (optional)
 
 Mit einem Reverse-Proxy (siehe

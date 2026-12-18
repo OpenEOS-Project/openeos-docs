@@ -47,7 +47,7 @@ noch zum Vortag.
 
 - Die Stunde gilt für die ganze Installation, erlaubt sind `1` bis `23`.
 - Phasen und Auswertungen rechnen in der Zeitzone deiner Organisation, die
-  DSFinV-K-Kassenabschlüsse in `Europe/Berlin`.
+  DSFinV-K-Kassenabschlüsse (nur mit TSE) in `Europe/Berlin`.
 - In den Nächten der Zeitumstellung hat der Geschäftstag 23 bzw. 25 Stunden.
   Darum musst du dich nicht kümmern.
 
@@ -102,7 +102,7 @@ Für den täglichen Ablauf ändert sich nichts:
 - **[Kassenbuch](../kassenbuch.md)** und **Kassensturz** arbeiten wie immer je
   Geschäftstag. Sie gelten für die ganze Organisation, nicht für eine
   Veranstaltung.
-- **[DSFinV-K-Kassenabschluss](../kassen-nachschau.md#abschluss):** Der stündliche Lauf
+- **[DSFinV-K-Kassenabschluss](../kassen-nachschau.md#abschluss) (nur mit TSE):** Der stündliche Lauf
   schließt jeden abgelaufenen Geschäftstag automatisch ab.
 - **[Kellnerabrechnung](../bedienungen.md#abrechnung):** wie bisher je Schicht.
 - **[Schichtpläne](../schichtplaene.md)** hängen an festen Tagen und

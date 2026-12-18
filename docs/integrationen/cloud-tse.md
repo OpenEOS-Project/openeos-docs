@@ -176,7 +176,7 @@ Halte in deiner [Verfahrensdokumentation](../verfahrensdokumentation.md#ausfall)
 
 Wer eine elektronische Kasse mit TSE einsetzt, teilt das dem Finanzamt mit (§ 146a Abs. 4 AO) – je **Betriebsstätte** eine Mitteilung, mit der **Steuernummer** als Ordnungsbegriff (AEAO zu § 146a Nr. 1.16.2). Auch die Außerbetriebnahme wird mitgeteilt. Damit das möglichst wenig Arbeit macht, fragt OpenEOS beim [Kauf einer Veranstaltung mit Cloud-TSE](../veranstaltungen.md#pflichtangaben) alles Nötige ab.
 
-Die Mitteilung übermittelt OpenEOS **automatisch** über die offizielle ELSTER-Schnittstelle (ERiC) – im Auftrag deines Vereins, ohne zusätzliche Kosten und ohne Zusatzprodukt. Grundlage sind § 146a Abs. 4 AO und AEAO zu § 146a Nr. 1.16.
+Die Mitteilung übermittelt LUXCODE by Lukas Lukic-Spitznagel (Betreiber von OpenEOS) **automatisch** über die offizielle ELSTER-Schnittstelle (ERiC) – im Auftrag deines Vereins, ohne zusätzliche Kosten und ohne Zusatzprodukt. Grundlage sind § 146a Abs. 4 AO und AEAO zu § 146a Nr. 1.16.
 
 <KassenmeldungComingSoon />
 
@@ -186,7 +186,25 @@ Die Mitteilung übermittelt OpenEOS **automatisch** über die offizielle ELSTER-
 - **Abmeldung:** innerhalb eines Monats nach dem Ende der Nutzung (Außerbetriebnahme), wenn dein Verein die Kasse nicht mehr nutzt.
 - **Korrektur:** Ändern sich gemeldete Angaben – etwa ein anderer Festort oder eine neue Anschrift –, übermittelt OpenEOS eine Korrektur.
 - **TSE-Wechsel:** Ein reiner Wechsel der TSE ist derzeit nicht meldepflichtig. Ändert sich das, passt OpenEOS die Meldung an. Steht die nächste bezahlte Veranstaltung innerhalb von drei Monaten an, behält OpenEOS die TSE ohnehin (siehe [Laufzeit](#laufzeit)).
-- **Je Betriebsstätte eine Mitteilung** mit allen Kassen dieser Betriebsstätte. Bei OpenEOS sind alle Geräte einer Organisation **eine** Kasse; findet ein Fest an einem anderen Ort statt, gehört es zu dessen Betriebsstätte (siehe [Betriebsstätte](#mitteilung-angaben)).
+- **Je Betriebsstätte eine Mitteilung** mit allen Kassen dieser Betriebsstätte. Bei OpenEOS sind alle Geräte einer Organisation **eine** Kasse; findet ein Fest an einem anderen Ort statt, gehört es zu dessen Betriebsstätte (siehe [Betriebsstätte](#mitteilung-angaben)). Ein Festort wird angemeldet, sobald das Fest dort beginnt, und nach dem letzten Fest an diesem Ort wieder abgemeldet.
+- **Außerbetriebnahme:** Schaltest du die Integration **Cloud-TSE** ab und läuft keine TSE mehr, meldet OpenEOS die Kasse mit dem Tag der letzten Abmeldung der TSE ab. Der monatliche Wechsel der TSE ist keine Außerbetriebnahme.
+- **Ohne Wartezeit für den Verkauf:** Die Übermittlung läuft im Hintergrund. Ist ELSTER kurz nicht erreichbar, versucht OpenEOS es automatisch wieder; dein Fest merkt davon nichts.
+
+### Die Seite Kassenmeldung {/* #kassenmeldung-seite */}
+
+Unter **Rechtliches → Kassenmeldung** (nur für Admins) siehst du, wo deine Meldung steht:
+
+- **Bevor OpenEOS meldet** – vier Punkte, die erledigt sein müssen:
+  1. der **Auftrag zur Übermittlung** (siehe [Auftrag und Widerruf](#mitteilung-auftrag)),
+  2. die **Rechtsform** deiner Organisation (z. B. *Eingetragener Verein*) – das Finanzamt fragt danach,
+  3. **Steuernummer und Anschrift** (siehe [Was OpenEOS abfragt](#mitteilung-angaben)),
+  4. die **Datenschutz-Hinweise der Steuerverwaltung**: Die Steuerverwaltung verlangt, dass du ihre Datenschutz-Informationen vor der ersten Übermittlung liest und das bestätigst. Dazu kommen ihr Datenschutzhinweis und ein Hinweis zu den Protokolldateien der Übermittlung, die auf dem Server von OpenEOS bleiben. Die Bestätigung gilt für deine Organisation; OpenEOS speichert, wer sie wann gegeben hat.
+
+  Fehlt etwas, wartet die Mitteilung („Wartet auf dich“) – verkauft wird trotzdem.
+- **Was gemeldet wird** – je Betriebsstätte die Angaben, die übermittelt werden: Steuerpflichtiger, Rechtsform, Steuernummer, Kasse (Software, Modell, Seriennummer `OEOS-…`), Anschaffung, Inbetriebnahme, ggf. Außerbetriebnahme und die aktuelle TSE. Mit **Angaben prüfen** lässt du sie vorab von der Steuerverwaltungs-Software prüfen, **Vorschau (PDF)** zeigt die Mitteilung, wie sie übermittelt würde.
+- **Verlauf** – jede Mitteilung mit Art (Anmeldung, Änderung, Abmeldung), Frist und Stand: *Geplant*, *Wartet auf dich*, *Übermittelt* (mit Datum, **Transferticket** und Finanzamt) oder *Fehler* (mit dem Grund und **Erneut senden**). Bei jeder übermittelten Mitteilung lädst du das **Übertragungsprotokoll** als PDF herunter.
+
+Steht oben **Testbetrieb**, gehen Mitteilungen nur als Testfall an die Steuerverwaltung und werden dort verworfen (Testumgebung von OpenEOS); sie zählen nicht als Meldung.
 
 Die Mitteilung ist **kein Antrag**: Es gibt keine Genehmigung und keinen Bescheid, und du musst auf keine Antwort des Finanzamts warten. Das Finanzamt nutzt die Angaben zum Beispiel bei einer [Kassen-Nachschau](../kassen-nachschau.md).
 
@@ -197,7 +215,7 @@ Die Mitteilung ist **kein Antrag**: Es gibt keine Genehmigung und keinen Beschei
 - **Betriebsstätte:** Standard ist die **Anschrift deiner Organisation**. Findet ein Fest woanders statt, fragt der Kaufdialog *Findet das Fest an der Vereinsanschrift statt?* – mit **Nein, an einem anderen Ort** trägst du **Name und Anschrift des Festorts** ein. Ändern kannst du den Festort später in den Einstellungen der Veranstaltung. OpenEOS ordnet nur nach Anschrift zu; ob ein Festort steuerlich eine eigene Betriebsstätte ist, entscheidet nicht OpenEOS. Bist du unsicher, frag deine Steuerberatung oder dein Finanzamt.
 - **Auftrag zur Übermittlung:** Beim ersten Kauf mit Cloud-TSE bestätigst du mit einem Häkchen:
 
-  > OpenEOS übermittelt die Mitteilung über elektronische Aufzeichnungssysteme (§ 146a Abs. 4 AO) in unserem Auftrag an das Finanzamt. Die Verantwortung für die Angaben bleibt beim Verein.
+  > LUXCODE by Lukas Lukic-Spitznagel (Betreiber von OpenEOS) übermittelt die Mitteilung über elektronische Aufzeichnungssysteme (§ 146a Abs. 4 AO) in unserem Auftrag an das Finanzamt. Die Verantwortung für die Angaben bleibt beim Verein.
 
   OpenEOS speichert dazu, wer den Auftrag wann erteilt hat, IP-Adresse, Browser und die Fassung des Textes. Widerrufen kannst du ihn jederzeit unter **Einstellungen → Organisation → Steuerangaben**. Bis du ihn wieder erteilst, übermittelt OpenEOS nichts für deinen Verein – die Mitteilung machst du dann selbst. Der Auftrag ist für jeden Kauf mit Cloud-TSE Pflicht: Hast du ihn widerrufen, fragt der nächste Kauf mit Cloud-TSE ihn wieder ab.
 
@@ -218,11 +236,11 @@ Jeder Wert hat einen Kopierknopf, damit du ihn bei Bedarf selbst in „Mein ELST
 
 ### Eingangsnachweis {/* #mitteilung-nachweis */}
 
-ELSTER bestätigt den Eingang jeder Mitteilung **sofort elektronisch** mit einem **Transferticket**. Hat OpenEOS die Mitteilung übermittelt, stehen **Datum und Transferticket** auf der Seite **Angaben für die Finanzamt-Meldung (ELSTER)** – das ist dein Nachweis. Mehr kommt vom Finanzamt nicht; auf einen Bescheid musst du nicht warten.
+ELSTER bestätigt den Eingang jeder Mitteilung **sofort elektronisch** mit einem **Transferticket**. Hat OpenEOS die Mitteilung übermittelt, stehen **Datum und Transferticket** auf der Seite [**Kassenmeldung**](#kassenmeldung-seite) – das ist dein Nachweis. Dort lädst du auch das **Übertragungsprotokoll** (PDF) herunter; leg es zu deiner [Verfahrensdokumentation](../verfahrensdokumentation.md). Mehr kommt vom Finanzamt nicht; auf einen Bescheid musst du nicht warten.
 
 ### Auftrag und Widerruf {/* #mitteilung-auftrag */}
 
-OpenEOS meldet nur mit deinem **Auftrag**: dem Häkchen beim Kauf einer Veranstaltung mit Cloud-TSE (Wortlaut unter [Was OpenEOS abfragt](#mitteilung-angaben)). Die Verantwortung für die Angaben bleibt beim Verein. Widerrufen kannst du den Auftrag jederzeit unter **Einstellungen → Organisation → [Steuerangaben](../organisation.md#steuerangaben)**; danach übermittelt OpenEOS nichts mehr, und du meldest selbst (siehe unten).
+LUXCODE by Lukas Lukic-Spitznagel (Betreiber von OpenEOS) meldet nur mit deinem **Auftrag**: dem Häkchen beim Kauf einer Veranstaltung mit Cloud-TSE (Wortlaut unter [Was OpenEOS abfragt](#mitteilung-angaben)). Die Verantwortung für die Angaben bleibt beim Verein. Widerrufen kannst du den Auftrag jederzeit unter **Einstellungen → Organisation → [Steuerangaben](../organisation.md#steuerangaben)**; danach übermittelt OpenEOS nichts mehr, und du meldest selbst (siehe unten).
 
 ### Selbst in Mein ELSTER melden {/* #mitteilung-manuell */}
 
@@ -235,7 +253,9 @@ Solange die automatische Meldung noch nicht verfügbar ist – oder wenn du den 
 
 ### Eigene Installation {/* #mitteilung-selbst-betrieben */}
 
-Eine [eigene Installation](../selbst-betreiben/intro.md) meldet nicht automatisch: Dafür bräuchte der Betreiber eine **eigene Registrierung bei ELSTER als Softwarehersteller** und eine eigene Anbindung der ELSTER-Schnittstelle (ERiC) – die Schnittstelle von openeos.de darf nicht weitergegeben werden, und eine fertige Einstellung dafür gibt es nicht. Du meldest deshalb [selbst in Mein ELSTER](#mitteilung-manuell); die Seite **Angaben für die Finanzamt-Meldung (ELSTER)** gibt es auch dort.
+Eine [eigene Installation](../selbst-betreiben/intro.md) meldet nicht automatisch: Die Übermittlung macht bei openeos.de ein eigener Dienst, der nicht Teil von OpenEOS ist – die ELSTER-Schnittstelle (ERiC) darf nicht weitergegeben werden, und der Betreiber bräuchte eine **eigene Registrierung bei ELSTER als Softwarehersteller**. Du meldest deshalb [selbst in Mein ELSTER](#mitteilung-manuell); die Seite **Kassenmeldung** zeigt dir dort die Schritte und die Vorschau der Angaben, die Seite **Angaben für die Finanzamt-Meldung (ELSTER)** alle Werte zum Kopieren.
+
+Wer selbst bei ELSTER registriert ist, kann einen eigenen Übermittlungsdienst nach der offenen Plugin-Schnittstelle von OpenEOS anbinden (`KASSENMELDUNG_PLUGIN_URL`, `KASSENMELDUNG_PLUGIN_SECRET`, siehe `docs/plugins.md` im Repository `openeos-api`).
 
 ### Steuernummer-Formate {/* #steuernummer-formate */}
 
@@ -266,7 +286,7 @@ Die Prüfziffer prüft OpenEOS nicht – das macht ELSTER bei der Übermittlung.
 
 OpenEOS holt die Daten der TSE **jede Nacht** ab (TAR-Datei nach TR-03153) und archiviert sie **zehn Jahre** – ebenso die DSFinV-K-Exporte, Trainingsbuchungen und die Daten zu Ausfällen. Unter **Exporte** siehst du Zeitraum, Größe und Prüfsumme (SHA-256) jedes Exports. Zusätzlich entsteht für jeden Geschäftstag ein **Kassenabschluss** mit dem DSFinV-K-Export.
 
-Kommt das Finanzamt zur **Kassen-Nachschau** oder Prüfung, lädst du im Abschnitt **Kassen-Nachschau** den **DSFinV-K-Export** und den **TSE-Export (TAR)** für den gewünschten Zeitraum herunter. Was genau du übergibst, steht unter [Kassen-Nachschau und DSFinV-K](../kassen-nachschau.md).
+Kommt das Finanzamt zur **Kassen-Nachschau** oder Prüfung, lädst du im Abschnitt **Kassen-Nachschau** den **DSFinV-K-Export** und den **TSE-Export (ZIP mit TAR)** für den gewünschten Zeitraum herunter. Was genau du übergibst, steht unter [Kassen-Nachschau und DSFinV-K](../kassen-nachschau.md).
 
 ## Kleinunternehmer und Steuerstatus {/* #kleinunternehmer */}
 

@@ -266,9 +266,9 @@ Aufnahme auf `cashless` (ohne Bestand) stellen und danach zurück.
 
 - `integrations-tse-setup` (Einrichtung mit Fristprüfung) braucht eine
   API, die die Cloud-TSE anbietet, aber keinen Anbieter erreicht:
-  `TSE_PROVIDER=swissbit`, `TSE_COMING_SOON=false`, Swissbit-Zugang mit
-  Platzhaltern und **`SWISSBIT_BASE_URL=http://127.0.0.1:9`** (ohne
-  Adresse nähme die API den Produktivdienst von Swissbit). Aufgenommen
+  `TSE_PLUGIN_URL=http://127.0.0.1:9` (dort lauscht nichts),
+  `TSE_PLUGIN_SECRET` mit einem Platzhalter und `TSE_COMING_SOON=false`.
+  Aufgenommen
   wird mit der zweiten Beispielorganisation **Musikverein Talheim e. V.**
   (`20-tse-org.mjs`, Weihnachtskonzert am 19.12., noch kostenlos
   stornierbar) und deren `ZUGANG`.
@@ -276,8 +276,8 @@ Aufnahme auf `cashless` (ohne Bestand) stellen und danach zurück.
   nachgestellt; die Integration der TSV muss dafür eingeschaltet sein und
   wird danach wieder ausgeschaltet.
 - **`pos-tse-receipt`** ist kein Skriptbild: Ausschnitt (nur der Bon) aus
-  einer Aufnahme gegen die Swissbit-Entwicklungsumgebung. Ein neues braucht
-  eine echte TSE.
+  einer Aufnahme gegen die Entwicklungsumgebung des TSE-Anbieters (über das
+  TSE-Plugin). Ein neues braucht eine echte TSE.
 
 ### Nicht im Skript
 

@@ -132,3 +132,4 @@ Die Karte bearbeitest du am Tablet oder PC. Auf einem schmalen Bildschirm zeigt 
 1. In der [Veranstaltung](./veranstaltungen.md#tische) **Vordefinierte Tische** wählen und die Bereiche freigeben.
 2. Optional jeder Kasse unter [Geräte](./geraete.md#standardbereich) einen **Standardbereich** und die [Tischwahl](./geraete.md#tischwahl) (Nummer, Liste oder Karte) geben.
 3. An der [Kasse](./kasse.md#tisch-oeffnen) einen Tisch öffnen.
+4. Gäste bestellen selbst per QR-Code am Tisch? Siehe [QR-Bestellung am Tisch](./qr-bestellung.md).

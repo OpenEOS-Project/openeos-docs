@@ -61,10 +61,13 @@ webhooks, and API access and AI agents.
 for an AI provider, [SumUp](../integrationen/sumup.md) with your SumUp account
 and email with your mail server (SMTP).
 
-**Only with your own contract or registration:** we do not pass the OpenEOS
-cloud TSE on to self-hosted installations; technically the API can work with
-your own contract with the cloud TSE provider (configuration see the API
-README, section "Cloud-TSE", `TSE_PROVIDER=swissbit`; duration via `TSE_KEEP_WINDOW_MONTHS`, see
+**Only with your own contract or registration:** the OpenEOS cloud TSE is
+hosted-only; the connection to the TSE provider is a closed-source plugin
+and not part of the open-source code. A self-hosted installation therefore
+has no TSE unless you supply your own TSE plugin (your own contract with a
+provider and your own development following the
+[plugin protocol](https://github.com/OpenEOS-Project/openeos-api/blob/dev/docs/plugins.md);
+duration via `TSE_KEEP_WINDOW_MONTHS`, see
 [Cloud TSE: duration](../integrationen/cloud-tse.md#laufzeit)). The automatic
 till notification to the tax office needs your own registration as a software
 manufacturer with ELSTER (see

@@ -29,15 +29,23 @@ E-Mail laufen dort mit deinen eigenen Zugangsdaten.
 
 ## Cloud-TSE {/* #cloud-tse */}
 
-Die zertifizierte Cloud-TSE gibt es nur in der gehosteten Version: OpenEOS
-bezieht sie über einen eigenen Vertrag mit dem Anbieter der Cloud-TSE und gibt sie **nicht** an
-eigene Installationen weiter. Auf einer eigenen Installation steht die
-Integration deshalb als **Nicht verfügbar** im Katalog.
+Die zertifizierte Cloud-TSE gibt es nur in der gehosteten Version. OpenEOS
+bezieht sie über einen eigenen Vertrag mit dem Anbieter der Cloud-TSE. Die
+Anbindung an den Anbieter ist ein eigener, nicht quelloffener Baustein
+(„Plugin“) des gehosteten Dienstes; sie ist nicht Teil des
+Open-Source-Codes, und wir geben sie **nicht** an eigene Installationen
+weiter. Auf einer eigenen Installation steht die Integration deshalb als
+**Nicht verfügbar** im Katalog – es gibt dort keine TSE.
 
-Technisch kann die API auch mit einem eigenen Vertrag mit dem Anbieter der
-Cloud-TSE arbeiten (Konfiguration siehe README der API, Abschnitt „Cloud-TSE“,
-`TSE_PROVIDER=swissbit`). Den Vertrag schließt du dann selbst mit dem Anbieter
-ab; wir vermitteln ihn nicht.
+Im Open-Source-Code steckt nur der allgemeine Teil: Signieren der Vorgänge,
+Ausfälle, Exporte, DSFinV-K und Belege. Die API spricht dafür über eine
+offen beschriebene Schnittstelle mit einem TSE-Plugin
+([Plugin-Protokoll](https://github.com/OpenEOS-Project/openeos-api/blob/dev/docs/plugins.md),
+Einstellungen `TSE_PLUGIN_URL` und `TSE_PLUGIN_SECRET`). Wer selbst einen
+Vertrag mit einem TSE-Anbieter hat, kann ein eigenes Plugin dafür
+schreiben und betreiben. Das ist Entwicklungsarbeit: Wir liefern dafür
+kein fertiges Plugin, vermitteln keinen Vertrag und prüfen eigene Plugins
+nicht. Für die Zulässigkeit der Kasse bist du dann selbst verantwortlich.
 
 ## Kassenmeldung ans Finanzamt {/* #kassenmeldung */}
 

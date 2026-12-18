@@ -29,15 +29,23 @@ assistant, SumUp and email work there with your own credentials.
 
 ## Cloud TSE {/* #cloud-tse */}
 
-The certified cloud TSE is only available in the hosted version: OpenEOS
-obtains it through its own contract with the cloud TSE provider and does **not** pass it on
-to self-hosted installations. On your own installation the integration is
-therefore listed as **Not available** in the catalog.
+The certified cloud TSE is only available in the hosted version. OpenEOS
+obtains it through its own contract with the cloud TSE provider. The
+connection to the provider is a separate, closed-source component
+("plugin") of the hosted service; it is not part of the open-source code,
+and we do **not** pass it on to self-hosted installations. On your own
+installation the integration is therefore listed as **Not available** in
+the catalog – there is no TSE there.
 
-Technically the API can also work with your own contract with the cloud TSE
-provider (configuration see the API README, section "Cloud-TSE",
-`TSE_PROVIDER=swissbit`). You then conclude that contract with the provider
-yourself; we do not broker it.
+The open-source code only contains the generic part: signing transactions,
+outages, exports, DSFinV-K and receipts. For this the API talks to a TSE
+plugin through an openly documented interface
+([plugin protocol](https://github.com/OpenEOS-Project/openeos-api/blob/dev/docs/plugins.md),
+settings `TSE_PLUGIN_URL` and `TSE_PLUGIN_SECRET`). If you have your own
+contract with a TSE provider, you can write and run your own plugin for
+it. That is development work: we do not supply a ready-made plugin, do
+not broker a contract and do not review third-party plugins. You are then
+responsible yourself for your till being compliant.
 
 ## Till notification to the tax office {/* #kassenmeldung */}
 

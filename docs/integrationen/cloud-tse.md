@@ -19,7 +19,7 @@ Die Cloud-TSE gibt es nur für Organisationen in Deutschland. In anderen Länder
 
 Die Cloud-TSE hat in der Seitenleiste einen eigenen Eintrag **Cloud-TSE** in der Gruppe **Organisation**, gleich unter **Rechtliches**. Im Katalog unter **Integrationen** steht sie nicht mehr, und einen Schalter zum Aktivieren gibt es nicht: Die Cloud-TSE kommt mit dem Kauf einer Veranstaltung (siehe [Beim Kauf einer Veranstaltung dazunehmen](#automatisch)).
 
-Den Eintrag sehen **Administratoren** von Organisationen in **Deutschland** in der Betriebsart **Alle Funktionen** – auch **Alle Funktionen (Bestand)**. Gab es in deiner Organisation schon einmal eine TSE, bleibt er auch nach einem Wechsel der Betriebsart, damit du an die Exporte kommst. Mitglieder sehen ihn nicht.
+Den Eintrag sehen **Administratoren** von Organisationen in **Deutschland** in der Betriebsart **Alle Funktionen**. Gab es in deiner Organisation schon einmal eine TSE, bleibt er auch nach einem Wechsel der Betriebsart, damit du an die Exporte kommst. Mitglieder sehen ihn nicht.
 
 Alte Links auf die frühere Seite unter **Integrationen**, etwa aus einer E-Mail, führen automatisch zur neuen Seite.
 

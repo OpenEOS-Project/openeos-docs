@@ -19,7 +19,7 @@ The cloud TSE is only available for organizations in Germany. In other countries
 
 The Cloud TSE has its own entry **Cloud TSE** in the sidebar, in the **Organization** group right below **Legal**. It is no longer listed in the catalog under **Integrations**, and there is no switch to activate it: the Cloud TSE comes with buying an event (see [Add it when you buy an event](#automatisch)).
 
-**Administrators** of organizations in **Germany** in the operating mode **All features** – including **All features (existing)** – see the entry. If your organization has had a TSE before, it stays after a change of the operating mode, so you can still get to the exports. Members don't see it.
+**Administrators** of organizations in **Germany** in the operating mode **All features** see the entry. If your organization has had a TSE before, it stays after a change of the operating mode, so you can still get to the exports. Members don't see it.
 
 Old links to the previous page under **Integrations**, for example from an email, lead to the new page automatically.
 

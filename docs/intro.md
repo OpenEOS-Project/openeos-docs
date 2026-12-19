@@ -26,7 +26,7 @@ Dieses Handbuch führt dich Schritt für Schritt durch die Anwendung – von der
 - **Auswertungen** zu Umsatz, Top-Produkten und Zahlarten exportieren
 - **Team & Schichten** organisieren und Berechtigungen je Modul vergeben
 - **Speisekarte importieren** mit dem [Assistenten](./assistent.md) und passende Produkt-Icons vorschlagen lassen
-- **Anbinden** – Kartenzahlung mit SumUp, die [Cloud-TSE](./integrationen/cloud-tse.md) für Bargeld in Deutschland (kommt in Kürze), [Webhooks](./integrationen/webhooks.md), [API-Zugänge](./api-zugaenge.md) und [KI-Agenten](./ki-agenten.md)
+- **Anbinden** – Kartenzahlung mit SumUp, die [Cloud-TSE](./integrationen/cloud-tse.md) für Bargeld in Deutschland, [Webhooks](./integrationen/webhooks.md), [API-Zugänge](./api-zugaenge.md) und [KI-Agenten](./ki-agenten.md)
 
 ## Aufbau dieses Handbuchs
 

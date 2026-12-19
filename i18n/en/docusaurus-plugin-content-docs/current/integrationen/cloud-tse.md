@@ -3,32 +3,29 @@ title: Cloud TSE
 description: Cloud TSE for cash in Germany — requirements, automatic setup, TSE data on the receipt, outages, exports for a cash register inspection and deactivation.
 ---
 
-import TseComingSoon from '@site/src/components/TseComingSoon';
 import KassenmeldungComingSoon from '@site/src/components/KassenmeldungComingSoon';
 
 # Cloud TSE
-
-<TseComingSoon />
 
 In Germany, a till that accepts cash needs a certified **technical security device (TSE)** under the Cash Register Security Regulation (KassenSichV). The TSE signs every till transaction so that the records cannot be changed unnoticed later.
 
 OpenEOS connects a **BSI-certified cloud TSE** for this. You don't need any hardware: your organization gets **one** TSE, and all devices (tablets, phones) are input terminals of **one** shared till. With an active TSE you can choose the [operating mode](../betriebsarten.md) **All features** with cash.
 
 :::info[Germany only]
-The cloud TSE is only available for organizations in Germany. In other countries the integration shows **Germany only** in the catalog. What applies there is described under [Austria, Switzerland and other countries](../betriebsarten.md#andere-laender).
+The cloud TSE is only available for organizations in Germany. In other countries there is no **Cloud TSE** entry in the sidebar. What applies there is described under [Austria, Switzerland and other countries](../betriebsarten.md#andere-laender).
 :::
 
-## Coming soon {/* #bald-verfuegbar */}
+## Where to find the Cloud TSE {/* #seite */}
 
-As long as the Cloud TSE is announced but not yet switched on for your server, you see the following in the app:
+The Cloud TSE has its own entry **Cloud TSE** in the sidebar, in the **Organization** group right below **Legal**. It is no longer listed in the catalog under **Integrations**, and there is no switch to activate it: the Cloud TSE comes with buying an event (see [Add it when you buy an event](#automatisch)).
 
-- In the catalog under **Integrations** the Cloud TSE is listed as **Coming soon**. Instead of **Activate**, the window shows the note "The cloud TSE for cash payments in Germany is coming soon. Until then you take card and online payments in “All features”."
-- Under **Settings → Organization → Operating mode**, **All features** is no longer greyed out: you can choose the mode, but cash waits for the Cloud TSE. Card and online payments work.
-- In an event's payment dialog there is no question about the Cloud TSE, only a **Coming soon** note.
+**Administrators** of organizations in **Germany** in the operating mode **All features** – including **All features (existing)** – see the entry. If your organization has had a TSE before, it stays after a change of the operating mode, so you can still get to the exports. Members don't see it.
 
-Until then you take card and online payments in [“All features”](../betriebsarten.md#alle-funktionen) (or use [“Orders only”](../betriebsarten.md#nur-bons)/[“Cashless”](../betriebsarten.md#bargeldlos)). Everything else on this page applies as soon as the Cloud TSE is available.
+Old links to the previous page under **Integrations**, for example from an email, lead to the new page automatically.
 
-On a [self-hosted installation](../selbst-betreiben/intro.md) without a contract with a TSE provider, the integration is instead listed as **Not available** in the catalog: "No cloud TSE is set up on this server. Ask the operator of your installation."
+:::note[Self-hosted installation]
+The OpenEOS Cloud TSE is only available in the hosted version. On a [self-hosted installation](../selbst-betreiben/intro.md) the **Cloud TSE** entry only appears if the operator has connected a TSE; see [Hosted or self-hosted](../selbst-betreiben/gehostet-oder-selbst.md#bargeld-und-tse).
+:::
 
 ## What you need
 
@@ -39,9 +36,9 @@ On a [self-hosted installation](../selbst-betreiben/intro.md) without a contract
 
 ## Add it when you buy an event {/* #automatisch */}
 
-You add the cloud TSE explicitly when you buy an event: in the operating mode **All features** the payment dialog asks *With cloud TSE (legally compliant cash)?* – **No, without cloud TSE** is preselected. Only with **Yes, with cloud TSE** does OpenEOS switch the **Cloud TSE** integration on by itself on activation (paid or waived by support); afterwards the **Cloud TSE** page says *Switched on automatically when you bought “…”*. Without a yes there is no TSE and no surcharge – your tills take card and online payments, but no cash. The TSE itself is set up for the first event day (see [Setup](#einrichtung)) – right away if the event is already running.
+You add the cloud TSE explicitly when you buy an event: in the operating mode **All features** the payment dialog asks *With cloud TSE (legally compliant cash)?* – **No, without cloud TSE** is preselected. Only with **Yes, with cloud TSE** does OpenEOS switch the Cloud TSE on for your organization by itself on activation (paid or waived by support); afterwards the **Cloud TSE** page says *Switched on automatically when you bought “…”*. Without a yes there is no TSE and no surcharge – your tills take card and online payments, but no cash. The TSE itself is set up for the first event day (see [Setup](#einrichtung)) – right away if the event is already running.
 
-- **Cashless:** you can switch to **All features** at any time. If an event you bought **with the cloud TSE** is coming up, OpenEOS switches the integration on by itself (see [Operating modes](../betriebsarten.md#alle-funktionen)).
+- **Cashless:** you can switch to **All features** at any time. If an event you bought **with the cloud TSE** is coming up, OpenEOS switches the Cloud TSE on by itself (see [Operating modes](../betriebsarten.md#alle-funktionen)).
 - **Orders only** and organizations outside Germany do not get a TSE.
 
 **Cost:** the cloud TSE is currently **included** in the event price – there is no surcharge.
@@ -74,20 +71,11 @@ If you [cancel the activation of an event](../veranstaltungen.md#stornieren) (or
 - First OpenEOS collects the final export and closes the finished business days, then it deactivates the TSE. If that does not work straight away, OpenEOS keeps retrying automatically.
 - If the TSE is still being set up when you cancel, OpenEOS deactivates it as soon as it is ready.
 - The admins get an e-mail (*Cloud TSE deactivated after cancellation*). The cancel dialog already tells you beforehand that the TSE will be switched off.
-- The integration stays switched on. For your next paid event, OpenEOS sets up a new TSE automatically.
+- The Cloud TSE stays switched on. For your next paid event, OpenEOS sets up a new TSE automatically.
 
 Your refund does not depend on the TSE: even if the deactivation gets stuck once, the cancellation stays valid. A goodwill refund that keeps the activation does not change anything about the TSE.
 
-## 1. Activate the integration yourself
-
-You can also switch the integration on yourself beforehand:
-
-1. Open **Integrations** in the sidebar and click **Cloud TSE**.
-2. Click **Activate** in the dialog.
-
-The sidebar now shows the entry **Cloud TSE**. Activating costs nothing yet – it only says that your organization wants a TSE.
-
-## 2. Setup – usually automatic {/* #einrichtung */}
+## Setup – usually automatic {/* #einrichtung */}
 
 The **Cloud TSE** page shows which requirements are met: organization in Germany, paid event and the earliest setup date.
 
@@ -186,7 +174,7 @@ LUXCODE by Lukas Lukic-Spitznagel (operator of OpenEOS) submits the notification
 - **Correction:** if notified details change – such as a different venue or a new address – OpenEOS submits a correction.
 - **TSE change:** a mere change of the TSE is currently not reportable. If that changes, OpenEOS will adjust the notification. If the next paid event is within three months, OpenEOS keeps the TSE anyway (see [Lifetime](#laufzeit)).
 - **One notification per business premises** with all tills of those premises. In OpenEOS all devices of an organization are **one** till; if an event takes place elsewhere, it belongs to that venue's business premises (see [Business premises](#mitteilung-angaben)). A venue is registered as soon as the event there starts and deregistered after the last event at that venue.
-- **Decommissioning:** if you switch off the **Cloud TSE** integration and no TSE is running any more, OpenEOS deregisters the till with the day the last TSE was deactivated. The monthly TSE change is not a decommissioning.
+- **Decommissioning:** if you deactivate the Cloud TSE in the [danger zone](#deaktivieren) and no TSE is running any more, OpenEOS deregisters the till with the day the last TSE was deactivated. The monthly TSE change is not a decommissioning.
 - **No waiting for sales:** the transmission runs in the background. If ELSTER is briefly unavailable, OpenEOS retries automatically; your event does not notice.
 
 ### The Tax office notification page {/* #kassenmeldung-seite */}
@@ -309,12 +297,12 @@ At the end of the month OpenEOS deactivates the TSE by itself (see [Lifetime](#l
 - The TSE can never sign again.
 - The remaining data is exported and archived automatically (final export).
 - In Germany your tills stop accepting cash immediately.
-- The **Cloud TSE** integration is switched off.
+- The Cloud TSE is switched off for your organization.
 - For a later event you set up a **new TSE** with a new serial number.
 
 You confirm the deactivation with a checkbox. Receipts and exports of the old TSE remain available for ten years. Don't deactivate the TSE while an event is running.
 
-As long as a TSE is set up, the integration cannot simply be switched off with **Deactivate** – OpenEOS points you to the danger zone instead.
+If an event you bought **with the Cloud TSE** is still coming up afterwards, the page shows **Cloud TSE is switched off** with the button **Switch cloud TSE back on**. OpenEOS then sets up a new TSE for that event.
 
 :::note
 This is not tax advice. Your tax office decides in individual cases; if in doubt, talk to your tax advisor.

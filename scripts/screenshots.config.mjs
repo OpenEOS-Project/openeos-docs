@@ -1255,7 +1255,7 @@ export const AUFNAHMEN = [
      Talheim, Weihnachtskonzert am 19.12.) — aufnehmen mit deren ZUGANG. */
   {
     datei: 'integrations-tse-setup',
-    pfad: '/integrations/tse',
+    pfad: '/tse',
     nurLokal: true,
     ansicht: { breite: 1440, hoehe: 900 },
     routen: schreibschutz,
@@ -1265,7 +1265,7 @@ export const AUFNAHMEN = [
      Die Seite liest nur nachgestellte Antworten. */
   {
     datei: 'integrations-tse',
-    pfad: '/integrations/tse',
+    pfad: '/tse',
     nurLokal: true,
     async routen(seite) {
       await schreibschutz(seite);

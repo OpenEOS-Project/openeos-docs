@@ -68,7 +68,7 @@ You can change everything later via **Edit**. If you change the checkout mode or
 
 ### Menu from another event {/* #uebernehmen */}
 
-When you create an event, OpenEOS takes over **categories, products and stations** from an earlier event — by default the one with the latest start. The dialog says, for example, *Menu, categories and stations are taken over from "Summer Fest 2026"*; next to it you choose another event or **Take over nothing**.
+When you create an event, you can take over **categories, products and stations** from an earlier event. The default is **Take over nothing**; once you pick an event, the dialog says, for example, *Menu, categories and stations are taken over from "Summer Fest 2026"*.
 
 This includes prices, tax rates, deposits, options, images, favorites, print settings and the assignment to stations with their printers. **Stock** starts at 0. Orders, payments and reports stay with the old event. To fetch individual products later, use the [Products](./produkte.md#aus-veranstaltung) page.
 

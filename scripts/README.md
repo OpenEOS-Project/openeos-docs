@@ -273,9 +273,11 @@ Aufnahme auf `cashless` stellen und danach zurück.
   wird mit der zweiten Beispielorganisation **Musikverein Talheim e. V.**
   (`20-tse-org.mjs`, Weihnachtskonzert am 19.12., noch kostenlos
   stornierbar) und deren `ZUGANG`.
-- `integrations-tse` (aktive TSE mit Stand und Vorgängen) ist ganz
-  nachgestellt; die Integration der TSV muss dafür eingeschaltet sein und
-  wird danach wieder ausgeschaltet.
+- `integrations-tse` (aktive TSE mit Stand und Vorgängen, Seite `/tse`)
+  ist ganz nachgestellt; die Cloud-TSE der TSV muss dafür eingeschaltet
+  sein (`PATCH …/integrations/tse`) und wird danach wieder ausgeschaltet.
+  Die Dateinamen `integrations-tse*` bleiben, obwohl die Seite seit
+  2026-12-19 nicht mehr unter Integrationen liegt.
 - **`pos-tse-receipt`** ist kein Skriptbild: Ausschnitt (nur der Bon) aus
   einer Aufnahme gegen die Entwicklungsumgebung des TSE-Anbieters (über das
   TSE-Plugin). Ein neues braucht eine echte TSE.

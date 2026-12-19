@@ -26,7 +26,7 @@ This manual guides you through the application step by step — from registratio
 - **Export reports** on revenue, top products, and payment methods
 - **Organize your team and shifts** and assign permissions per module
 - **Import your menu** with the [assistant](./assistent.md) and get matching product icons suggested
-- **Connect other systems** – card payments with SumUp, the [Cloud TSE](./integrationen/cloud-tse.md) for cash in Germany (coming soon), [webhooks](./integrationen/webhooks.md), [API access](./api-zugaenge.md) and [AI agents](./ki-agenten.md)
+- **Connect other systems** – card payments with SumUp, the [Cloud TSE](./integrationen/cloud-tse.md) for cash in Germany, [webhooks](./integrationen/webhooks.md), [API access](./api-zugaenge.md) and [AI agents](./ki-agenten.md)
 
 ## How this handbook is arranged
 

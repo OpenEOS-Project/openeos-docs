@@ -18,7 +18,7 @@ const sidebars: SidebarsConfig = {
       type: 'category',
       label: '1 · Konto und Organisation',
       collapsed: false,
-      items: ['registrierung-login', 'organisation', 'betriebsarten'],
+      items: ['registrierung-login', 'organisation', 'betriebsarten', 'integrationen/cloud-tse'],
     },
     {
       type: 'category',
@@ -51,7 +51,6 @@ const sidebars: SidebarsConfig = {
       items: [
         'integrationen/uebersicht',
         'integrationen/sumup',
-        'integrationen/cloud-tse',
         'api-zugaenge',
         'integrationen/webhooks',
         'ki-agenten',

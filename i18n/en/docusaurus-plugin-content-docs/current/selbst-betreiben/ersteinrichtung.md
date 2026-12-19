@@ -116,9 +116,9 @@ If the event has a date, the same [phases](../veranstaltungen.md#phasen) apply
 as in the hosted service: until 12 hours before the first event day it is
 **Planned** and the till books test orders, here without a limit. After that
 it sells for real, and 6 hours after the last event day it is **Ended**. If
-you want to sell for longer, simply extend the end. You set these times with
-`EVENT_EARLY_START_HOURS` and `EVENT_GRACE_HOURS` in the `environment:` block
-of the `api` service; with `EVENT_DATE_PHASES=false` an active event sells for
+you want to sell for longer, simply extend the end. The 12-hour lead time is
+fixed; you set the grace period with `EVENT_GRACE_HOURS` in the `environment:`
+block of the `api` service; with `EVENT_DATE_PHASES=false` an active event sells for
 real immediately and without an end.
 
 If you sell every day – in a clubhouse, at a kiosk, in a canteen – choose

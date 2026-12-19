@@ -68,9 +68,8 @@ An event in permanent operation goes through the
 [phases](../veranstaltungen.md#phasen) like any other – only the end is
 missing:
 
-- **Planned:** until sales start. Real sales begin with the lead time before
-  the first business day (default 12 hours, `EVENT_EARLY_START_HOURS` or
-  **Real sales start earlier**); before that the till books test orders.
+- **Planned:** until sales start. Real sales always begin 12 hours before the
+  first business day; before that the till books test orders.
 - **Active:** from sales start, for as long as permanent operation runs.
 - **Ended:** only reached once you [end permanent operation](#beenden).
 
@@ -167,7 +166,6 @@ without an end.
 | Variable | Meaning | Default |
 |---|---|---|
 | `BUSINESS_DAY_START_HOUR` | Hour at which business days change (1–23) | `6` |
-| `EVENT_EARLY_START_HOURS` | Real sales start this many hours before the first business day | `12` |
 | `EVENT_GRACE_HOURS` | Grace period after the last business day once permanent operation has ended | `6` |
 | `TSE_LIFECYCLE` | `monthly` or `persistent` (only with a configured cloud TSE) | `monthly` |
 | `RETENTION_GUEST_DATA_DAYS` | Retention period for guest data, counted from the order | `30` |

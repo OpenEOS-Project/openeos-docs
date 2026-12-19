@@ -57,9 +57,9 @@ The demo is marked **Demo** everywhere: in the list, in the sidebar and on the t
    - **Start date** and **End date** — without an end date the event lasts one day. On a self-hosted installation you also choose between **Time period** and **Permanent operation** (start date only, no end) here, see [Permanent operation](./selbst-betreiben/dauerbetrieb.md)
    - **Take over from** — which menu the new event starts with, see [below](#uebernehmen)
    - **Checkout mode** — pay immediately or run a tab, see [below](#kassiermodus)
-   - **Real sales start earlier** — how many hours before the first day real sales start, see [Sales start the evening before](#verkaufsstart)
    - **Tables** — whether and how the tills ask for a table, see [below](#tische)
    - **Enable online shop** — lets guests order items from this event online, with **Shop pre-sale**, **Opening hours** and an optional **Service fee** (see [Shop and QR ordering](#shop-rechtliches))
+   - *Does the event take place at the club's address?* (organizations in Germany only) — **Yes** or **No, somewhere else** with name, street, postcode and city of the venue. The venue is the business premises for the [notification to the tax office](./integrationen/cloud-tse.md#mitteilung-angaben); without it your organization's address applies. If you take over an event, its venue is already filled in.
 3. Click **Create**.
 
 ![Create event](/img/screens/en/events-dialog.png)
@@ -81,7 +81,7 @@ For a festival that takes place again, choose **Duplicate event** in the row's *
 | Taken over | Stays with the old event |
 |---|---|
 | Categories, products and stations | Stock (unless you choose **Take over product stock**) |
-| Settings: checkout mode, tables and areas, lead time, pre-sale, shop – opening days moved by the same number of days | Activation and payment, TSE |
+| Settings: checkout mode, tables and areas, pre-sale, shop – opening days moved by the same number of days | Activation and payment, TSE |
 | Shift plans as **drafts**, jobs and shifts moved | Sign-ups and helpers |
 | Tokens that belong only to this event | Tokens sold and redeemed |
 | Servers that belong only to this event – with **new PINs** | Orders, payments, settlements, stocktakes |
@@ -316,7 +316,7 @@ For a festival on 16 and 17 November the list shows **Planned** with the hint *S
 
 ### Sales start the evening before {/* #verkaufsstart */}
 
-Real sales start **12 hours before the first event day** (6 am) – for a festival on the 16th at 6 pm on the 15th. That way you can already sell the evening before, for example while setting up. Under **Real sales start earlier** you can set a different lead time per event (0 to 24 hours).
+Real sales start **12 hours before the first event day** (6 am) – for a festival on the 16th at 6 pm on the 15th. That way you can already sell the evening before, for example while setting up. The 12 hours are fixed and cannot be changed; the event dialog shows the sales start below the dates.
 
 When sales start, the test orders from the *Planned* phase are deleted – just like at activation. Your setup stays and order numbers start over. Real orders (e.g. from pre-sale) are kept.
 

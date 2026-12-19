@@ -20,12 +20,13 @@ Every sub-tab consists of cards with the same header: an icon, the title and a s
 The **Personal** tab is divided into several sub-sections:
 
 - **Profile** – manage your profile picture, first name and last name. Your email address is shown here for reference only.
-- **Account** – the cards **Change email** and **Change password** (both with your current password). If you only sign in with sign-in links, neither asks for a password, and **Change password** becomes **Set password**. A new email address only applies once you open the confirmation link in the email sent to it; until then you keep signing in with your current one. Also: subscribe to or unsubscribe from [news by email](./daten-und-loeschung.md#newsletter) and [delete your account](./daten-und-loeschung.md#konto-loeschen).
+- **Account** – the cards **Change email** and **Change password** (both with your current password). If you only sign in with sign-in links, neither asks for a password, and **Change password** becomes **Set password**. A new email address only applies once you open the confirmation link in the email sent to it; until then you keep signing in with your current one. Also: [delete your account](./daten-und-loeschung.md#konto-loeschen).
 - **Security** – **Two-Factor Authentication**, **Trusted Devices** and **Active Sessions**.
-- **Preferences** – **Appearance** (**Light**, **Dark** or **System**), **Language**, **Notifications** (**Email notifications**, **Push notifications**) and the **Tour** of the interface, which you watch again with **Restart**.
+- **Notifications** – which emails you get: [event reminders](#benachrichtigungen) per email and the [newsletter](./daten-und-loeschung.md#newsletter) topics.
+- **Preferences** – **Appearance** (**Light**, **Dark** or **System**), **Language** and the **Tour** of the interface, which you watch again with **Restart**.
 - **About OpenEOS** – version, license and a link to the source code of this installation.
 
-In **Profile** and **Account** you apply changes with the button of the respective card, for example **Save changes**. Under **Preferences** a choice takes effect immediately.
+In **Profile** and **Account** you apply changes with the button of the respective card, for example **Save changes**. Under **Notifications** and **Preferences** a choice takes effect immediately.
 
 ### Security {/* #sicherheit */}
 
@@ -35,9 +36,24 @@ You change your password under **Account**. Afterwards only the device you chang
 
 ![Settings – Security](/img/screens/en/settings-security.png)
 
+### Notifications {/* #benachrichtigungen */}
+
+Under **Personal → Notifications** you decide in one place which emails you get from OpenEOS. Everything here applies only to you.
+
+**Event reminders** only go to admins of an organization. Every email has its own switch, all are on by default; the other admins of your organization decide for themselves:
+
+- **A week before – “Your event is coming up”:** a checklist from your real data, each item with ✓ or ✗ and a link to the right place: tills connected, printers online and a test print, servers and PIN slips, products and prices, imprint and privacy notice (if the shop or QR ordering is used), operating mode and country, Cloud TSE. Plus the note that everything runs in test mode until sales start.
+- **The day before – “Tomorrow is the day”:** when real sales start, that test orders are deleted then, the [emergency support](./support.md) number and the Cloud TSE status.
+- **After the event – “Thank you! This is how your event went”:** orders, revenue (quantities only with “Orders only”) and the three best-selling products, without test orders, with links to reports, CSV export and server settlements.
+- **Not activated yet:** 10 days before, if the event is still in test mode, with a link to activate it and the cancellation deadline. This early so that you can still cancel free of charge after booking (until 7 days before the start); if it was missed, it is sent at the latest 8 days before.
+
+The emails go out at fixed times (usually 9 am) and are sent later if a run was missed, as long as they still make sense. If you move an event to another day, the reminders come again for the new date. Every reminder links to this page at the bottom. On a self-hosted installation the emails need configured email delivery, and “Not activated yet” does not exist; events in [permanent operation](./selbst-betreiben/dauerbetrieb.md#benachrichtigungen) get neither reminders nor the review.
+
+Below you choose the topics of the [newsletter](./daten-und-loeschung.md#newsletter). Emails about billing, security, the TSE, legal texts and your account always arrive – they are not a newsletter and cannot be switched off.
+
 ## Organization
 
-In the **Organization** tab you manage your organization's master data. It has the sub-tabs **General**, **Contact**, **Tax details**, **Operating mode**, **Assistant**, **Access**, **Webhooks**, **Notifications** and **Legal information**. Only admins of the organization can change the details; other members see General, Contact, Tax details and Legal information read-only (with a notice, without **Save**).
+In the **Organization** tab you manage your organization's master data. It has the sub-tabs **General**, **Contact**, **Tax details**, **Operating mode**, **Assistant**, **Access**, **Webhooks** and **Legal information**. Only admins of the organization can change the details; other members see General, Contact, Tax details and Legal information read-only (with a notice, without **Save**).
 
 ### General {/* #allgemein */}
 
@@ -76,17 +92,6 @@ Under **Access** admins create API tokens for scripts, automations and AI agents
 ### Webhooks
 
 Under **Webhooks** admins set up addresses to which OpenEOS sends a message right away on orders, payments and other events (**Create webhook**). Everything about it is under [Webhooks](./integrationen/webhooks.md).
-
-### Notifications {/* #benachrichtigungen */}
-
-Under **Notifications** you decide which **event reminders** OpenEOS sends to all admins of your organization (only admins can change this; everything is on by default):
-
-- **A week before – “Your event is coming up”:** a checklist from your real data, each item with ✓ or ✗ and a link to the right place: tills connected, printers online and a test print, servers and PIN slips, products and prices, imprint and privacy notice (if the shop or QR ordering is used), operating mode and country, Cloud TSE. Plus the note that everything runs in test mode until sales start.
-- **The day before – “Tomorrow is the day”:** when real sales start, that test orders are deleted then, the [emergency support](./support.md) number and the Cloud TSE status.
-- **After the event – “Thank you! This is how your event went”:** orders, revenue (quantities only with “Orders only”) and the three best-selling products, without test orders, with links to reports, CSV export and server settlements.
-- **Not activated yet:** 10 days before, if the event is still in test mode, with a link to activate it and the cancellation deadline. This early so that you can still cancel free of charge after booking (until 7 days before the start); if it was missed, it is sent at the latest 8 days before.
-
-The e-mails go out at fixed times (usually 9 am) and are sent later if a run was missed, as long as they still make sense. If you move an event to another day, the reminders come again for the new date. To turn them off just for you, use **Personal → Preferences → Event reminders**; with **E-mail notifications** off you don't get them either. On a self-hosted installation the e-mails need configured e-mail delivery, and “Not activated yet” does not exist; events in [permanent operation](./selbst-betreiben/dauerbetrieb.md#benachrichtigungen) get neither reminders nor the review.
 
 ### Legal information {/* #rechtliche-angaben */}
 

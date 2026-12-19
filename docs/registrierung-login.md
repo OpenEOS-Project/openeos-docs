@@ -39,7 +39,7 @@ Prüfe deine Angaben. Darunter stehen zwei Pflicht-Häkchen:
 - Du bestätigst, dass du für ein Unternehmen, eine Behörde, einen Verein (eingetragen oder nicht), eine Stiftung oder eine sonstige Organisation handelst – nicht als Verbraucher – und sie vertreten darfst.
 - Du akzeptierst die [AGB](https://openeos.de/agb) und den [Auftragsverarbeitungsvertrag](https://openeos.de/avv) (AVV).
 
-Wie wir deine Daten verarbeiten, steht in der [Datenschutzerklärung](https://openeos.de/datenschutz); dafür brauchst du nichts anzukreuzen. Freiwillig kannst du gelegentliche Neuigkeiten per E-Mail bestellen. Klicke dann auf **Konto erstellen**.
+Wie wir deine Daten verarbeiten, steht in der [Datenschutzerklärung](https://openeos.de/datenschutz); dafür brauchst du nichts anzukreuzen. Freiwillig kannst du Themen für den [Newsletter](./daten-und-loeschung.md#newsletter) wählen. Klicke dann auf **Konto erstellen**.
 
 ![Registrierung Schritt 4 – Bestätigung](/img/screens/de/reg-step4-confirm.png)
 

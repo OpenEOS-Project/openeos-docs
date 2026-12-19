@@ -1,18 +1,18 @@
 ---
 sidebar_position: 19
 title: Account, newsletter and deletion
-description: Delete your account, unsubscribe from news by email and what happens when an organization is deleted.
+description: Delete your account, unsubscribe from the newsletter and what happens when an organization is deleted.
 ---
 
 # Account, newsletter and deletion
 
-This page explains how to delete your account, subscribe to or unsubscribe from news by email, what happens to the data when an organization is deleted, and which data OpenEOS [deletes on its own](#fristen). The legal basis is in the [terms and conditions](https://openeos.de/en/agb) (sections 10.4 and 15.10), the [data processing agreement](https://openeos.de/en/avv) (section 10) and the [privacy policy](https://openeos.de/en/datenschutz).
+This page explains how to delete your account, subscribe to or unsubscribe from the newsletter, what happens to the data when an organization is deleted, and which data OpenEOS [deletes on its own](#fristen). The legal basis is in the [terms and conditions](https://openeos.de/en/agb) (sections 10.4 and 15.10), the [data processing agreement](https://openeos.de/en/avv) (section 10) and the [privacy policy](https://openeos.de/en/datenschutz).
 
-## News by email {/* #newsletter */}
+## Newsletter {/* #newsletter */}
 
-When you register you can optionally tick that you'd like to receive occasional news about OpenEOS. In the menu under your name at the bottom left, under **Personal settings → Account → News by email** you can give or withdraw this consent at any time with the switch. Below it you see when you consented or withdrew; we keep both timestamps as proof.
+Whether and about what we write to you now and then is up to you, per topic: **New features & releases**, **Tips & guides** (new guide articles and how-tos) and **Seasonal reminders** (e.g. before the festival season or at year end). None of them is preselected. You can choose when you register, once via a hint on the dashboard (“Not now” is enough and it won't come back) and at any time in the menu under your name at the bottom left, under **Personal settings → Notifications → Newsletter**. There you also see for each topic when and where you consented or withdrew; we keep both as proof. Without an account you sign up at [openeos.de/newsletter](https://openeos.de/en/newsletter) and confirm via the link in an email.
 
-Every news email also contains an unsubscribe link. It opens a page where you withdraw with **Unsubscribe** – no sign-in needed. Emails about your account (for example sign-in links, invoices or deletion notices) keep coming.
+Every newsletter email also contains an unsubscribe link. It opens a page where you unsubscribe from single topics or everything – no sign-in needed. Emails about your account, billing, security, the TSE and changes to the legal texts (for example sign-in links, invoices or deletion notices) are not a newsletter and keep coming. Which [event reminders](./einstellungen.md#benachrichtigungen) you get is set on the same page.
 
 ## Delete your account {/* #konto-loeschen */}
 

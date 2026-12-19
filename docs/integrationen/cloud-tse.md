@@ -3,32 +3,29 @@ title: Cloud-TSE
 description: Cloud-TSE für Bargeld in Deutschland — Voraussetzungen, automatische Einrichtung, Laufzeit im Monat der Veranstaltung, TSE-Angaben auf dem Bon, Ausfälle, Exporte für die Kassen-Nachschau und Deaktivieren.
 ---
 
-import TseComingSoon from '@site/src/components/TseComingSoon';
 import KassenmeldungComingSoon from '@site/src/components/KassenmeldungComingSoon';
 
 # Cloud-TSE
-
-<TseComingSoon />
 
 Eine Kasse, mit der du Bargeld annimmst, braucht in Deutschland eine zertifizierte **technische Sicherheitseinrichtung (TSE)** nach der Kassensicherungsverordnung (KassenSichV). Die TSE signiert jeden Kassenvorgang, damit sich die Aufzeichnungen später nicht unbemerkt ändern lassen.
 
 OpenEOS bindet dafür eine **nach BSI zertifizierte Cloud-TSE** an. Du brauchst keine Hardware: Deine Organisation bekommt **eine** TSE, und alle Geräte (Tablets, Handys) sind Eingabegeräte **einer** gemeinsamen Kasse. Mit aktiver TSE kannst du die [Betriebsart](../betriebsarten.md) **Alle Funktionen** mit Bargeld wählen.
 
 :::info[Nur Deutschland]
-Die Cloud-TSE gibt es nur für Organisationen in Deutschland. In anderen Ländern steht die Integration als **Nur für Deutschland** im Katalog. Was dort gilt, steht unter [Österreich, Schweiz und andere Länder](../betriebsarten.md#andere-laender).
+Die Cloud-TSE gibt es nur für Organisationen in Deutschland. In anderen Ländern gibt es den Eintrag **Cloud-TSE** in der Seitenleiste nicht. Was dort gilt, steht unter [Österreich, Schweiz und andere Länder](../betriebsarten.md#andere-laender).
 :::
 
-## Bald verfügbar {/* #bald-verfuegbar */}
+## Wo du die Cloud-TSE findest {/* #seite */}
 
-Solange die Cloud-TSE angekündigt, aber auf deinem Server noch nicht freigeschaltet ist, siehst du in der App Folgendes:
+Die Cloud-TSE hat in der Seitenleiste einen eigenen Eintrag **Cloud-TSE** in der Gruppe **Organisation**, gleich unter **Rechtliches**. Im Katalog unter **Integrationen** steht sie nicht mehr, und einen Schalter zum Aktivieren gibt es nicht: Die Cloud-TSE kommt mit dem Kauf einer Veranstaltung (siehe [Beim Kauf einer Veranstaltung dazunehmen](#automatisch)).
 
-- Im Katalog unter **Integrationen** steht die Cloud-TSE als **Bald verfügbar**. Das Fenster zeigt statt **Aktivieren** den Hinweis „Die Cloud-TSE für Barzahlungen in Deutschland kommt in Kürze. Bis dahin kassierst du in „Alle Funktionen“ mit Karte und online.“
-- Unter **Einstellungen → Organisation → Betriebsart** ist **Alle Funktionen** nicht mehr ausgegraut: Du kannst die Betriebsart wählen, Bargeld wartet aber auf die Cloud-TSE. Karte und online gehen.
-- Im Bezahldialog einer Veranstaltung gibt es keine Frage nach der Cloud-TSE, nur einen Hinweis **Bald verfügbar**.
+Den Eintrag sehen **Administratoren** von Organisationen in **Deutschland** in der Betriebsart **Alle Funktionen** – auch **Alle Funktionen (Bestand)**. Gab es in deiner Organisation schon einmal eine TSE, bleibt er auch nach einem Wechsel der Betriebsart, damit du an die Exporte kommst. Mitglieder sehen ihn nicht.
 
-Bis dahin kassierst du in [„Alle Funktionen“](../betriebsarten.md#alle-funktionen) mit Karte und online (oder nutzt [„Nur Bons“](../betriebsarten.md#nur-bons)/[„Bargeldlos“](../betriebsarten.md#bargeldlos)). Alles Weitere auf dieser Seite gilt, sobald die Cloud-TSE verfügbar ist.
+Alte Links auf die frühere Seite unter **Integrationen**, etwa aus einer E-Mail, führen automatisch zur neuen Seite.
 
-Auf einer [eigenen Installation](../selbst-betreiben/intro.md) ohne Vertrag mit einem TSE-Anbieter steht die Integration dagegen als **Nicht verfügbar** im Katalog: „Auf diesem Server ist keine Cloud-TSE eingerichtet. Frag den Betreiber deiner Installation.“
+:::note[Eigene Installation]
+Die Cloud-TSE von OpenEOS gibt es nur in der gehosteten Version. Auf einer [eigenen Installation](../selbst-betreiben/intro.md) erscheint der Eintrag **Cloud-TSE** nur, wenn der Betreiber eine TSE angebunden hat; siehe [Gehostet oder selbst betreiben](../selbst-betreiben/gehostet-oder-selbst.md#bargeld-und-tse).
+:::
 
 ## Was du brauchst
 
@@ -39,10 +36,10 @@ Auf einer [eigenen Installation](../selbst-betreiben/intro.md) ohne Vertrag mit 
 
 ## Beim Kauf einer Veranstaltung dazunehmen {/* #automatisch */}
 
-Die Cloud-TSE nimmst du beim Kauf einer Veranstaltung ausdrücklich dazu: In der Betriebsart **Alle Funktionen** fragt der Bezahldialog *Mit Cloud-TSE (Bargeld rechtssicher)?* – vorausgewählt ist **Nein, ohne Cloud-TSE**. Nur mit **Ja, mit Cloud-TSE** schaltet OpenEOS beim Freischalten (bezahlt oder vom Support erlassen) die Integration **Cloud-TSE** selbst ein; auf der Seite **Cloud-TSE** steht danach *Automatisch eingeschaltet beim Kauf von „…“*. Ohne „Ja“ gibt es keine TSE und keinen Aufschlag – deine Kassen nehmen dann Karte und online, aber kein Bargeld. Die TSE selbst wird zum ersten Veranstaltungstag eingerichtet (siehe [Einrichtung](#einrichtung)) – sofort, wenn die Veranstaltung schon läuft.
+Die Cloud-TSE nimmst du beim Kauf einer Veranstaltung ausdrücklich dazu: In der Betriebsart **Alle Funktionen** fragt der Bezahldialog *Mit Cloud-TSE (Bargeld rechtssicher)?* – vorausgewählt ist **Nein, ohne Cloud-TSE**. Nur mit **Ja, mit Cloud-TSE** schaltet OpenEOS beim Freischalten (bezahlt oder vom Support erlassen) die Cloud-TSE für deine Organisation selbst ein; auf der Seite **Cloud-TSE** steht danach *Automatisch eingeschaltet beim Kauf von „…“*. Ohne „Ja“ gibt es keine TSE und keinen Aufschlag – deine Kassen nehmen dann Karte und online, aber kein Bargeld. Die TSE selbst wird zum ersten Veranstaltungstag eingerichtet (siehe [Einrichtung](#einrichtung)) – sofort, wenn die Veranstaltung schon läuft.
 
 - **Alle Funktionen (Bestand):** Dieselbe Frage. Mit **Ja** wird deine Betriebsart beim Freischalten zu **Alle Funktionen** und die TSE folgt automatisch. Mit **Nein** bleibt alles, wie es ist.
-- **Bargeldlos:** Zu **Alle Funktionen** wechselst du jederzeit. Steht eine Veranstaltung an, die du **mit Cloud-TSE** gekauft hast, schaltet OpenEOS die Integration dabei selbst ein (siehe [Betriebsarten](../betriebsarten.md#alle-funktionen)).
+- **Bargeldlos:** Zu **Alle Funktionen** wechselst du jederzeit. Steht eine Veranstaltung an, die du **mit Cloud-TSE** gekauft hast, schaltet OpenEOS die Cloud-TSE dabei selbst ein (siehe [Betriebsarten](../betriebsarten.md#alle-funktionen)).
 - **Nur Bons** und Organisationen außerhalb Deutschlands bekommen keine TSE.
 
 **Kosten:** Die Cloud-TSE ist derzeit im Preis der Veranstaltung **inklusive** – es gibt keinen Aufschlag.
@@ -75,20 +72,11 @@ Stornierst du die [Freischaltung einer Veranstaltung](../veranstaltungen.md#stor
 - Zuerst holt OpenEOS den Abschlussexport ab und schließt die abgelaufenen Geschäftstage ab, dann meldet es die TSE ab. Klappt das nicht gleich, versucht OpenEOS es automatisch weiter.
 - Wird die TSE beim Stornieren gerade erst eingerichtet, meldet OpenEOS sie ab, sobald sie fertig ist.
 - Die Admins bekommen eine E-Mail (*Cloud-TSE nach Stornierung abgemeldet*). Der Storno-Dialog sagt dir schon vorher, dass die TSE abgemeldet wird.
-- Die Integration bleibt eingeschaltet. Für deine nächste bezahlte Veranstaltung richtet OpenEOS automatisch eine neue TSE ein.
+- Die Cloud-TSE bleibt eingeschaltet. Für deine nächste bezahlte Veranstaltung richtet OpenEOS automatisch eine neue TSE ein.
 
 Deine Erstattung hängt nicht an der TSE: Selbst wenn das Abmelden einmal hakt, bleibt der Storno gültig. Eine Kulanzerstattung, bei der die Freischaltung bestehen bleibt, ändert an der TSE nichts.
 
-## 1. Integration selbst aktivieren
-
-Du kannst die Integration auch vorab selbst einschalten:
-
-1. In der Seitenleiste **Integrationen** öffnen und auf **Cloud-TSE** klicken.
-2. Im Fenster auf **Aktivieren** klicken.
-
-In der Seitenleiste erscheint jetzt der Eintrag **Cloud-TSE**. Das Aktivieren kostet noch nichts – es sagt nur, dass deine Organisation eine TSE möchte.
-
-## 2. Einrichtung – meist automatisch {/* #einrichtung */}
+## Einrichtung – meist automatisch {/* #einrichtung */}
 
 Auf der Seite **Cloud-TSE** siehst du, welche Voraussetzungen erfüllt sind: Organisation in Deutschland, bezahlte Veranstaltung und der früheste Tag der Einrichtung.
 
@@ -187,7 +175,7 @@ Die Mitteilung übermittelt LUXCODE by Lukas Lukic-Spitznagel (Betreiber von Ope
 - **Korrektur:** Ändern sich gemeldete Angaben – etwa ein anderer Festort oder eine neue Anschrift –, übermittelt OpenEOS eine Korrektur.
 - **TSE-Wechsel:** Ein reiner Wechsel der TSE ist derzeit nicht meldepflichtig. Ändert sich das, passt OpenEOS die Meldung an. Steht die nächste bezahlte Veranstaltung innerhalb von drei Monaten an, behält OpenEOS die TSE ohnehin (siehe [Laufzeit](#laufzeit)).
 - **Je Betriebsstätte eine Mitteilung** mit allen Kassen dieser Betriebsstätte. Bei OpenEOS sind alle Geräte einer Organisation **eine** Kasse; findet ein Fest an einem anderen Ort statt, gehört es zu dessen Betriebsstätte (siehe [Betriebsstätte](#mitteilung-angaben)). Ein Festort wird angemeldet, sobald das Fest dort beginnt, und nach dem letzten Fest an diesem Ort wieder abgemeldet.
-- **Außerbetriebnahme:** Schaltest du die Integration **Cloud-TSE** ab und läuft keine TSE mehr, meldet OpenEOS die Kasse mit dem Tag der letzten Abmeldung der TSE ab. Der monatliche Wechsel der TSE ist keine Außerbetriebnahme.
+- **Außerbetriebnahme:** Deaktivierst du die Cloud-TSE in der [Gefahrenzone](#deaktivieren) und läuft keine TSE mehr, meldet OpenEOS die Kasse mit dem Tag der letzten Abmeldung der TSE ab. Der monatliche Wechsel der TSE ist keine Außerbetriebnahme.
 - **Ohne Wartezeit für den Verkauf:** Die Übermittlung läuft im Hintergrund. Ist ELSTER kurz nicht erreichbar, versucht OpenEOS es automatisch wieder; dein Fest merkt davon nichts.
 
 ### Die Seite Kassenmeldung {/* #kassenmeldung-seite */}
@@ -310,12 +298,12 @@ Zum Monatsende meldet OpenEOS die TSE selbst ab (siehe [Laufzeit](#laufzeit)), n
 - Die TSE kann danach nie wieder signieren.
 - Die restlichen Daten werden automatisch exportiert und archiviert (Abschlussexport).
 - In Deutschland nehmen deine Kassen sofort kein Bargeld mehr an.
-- Die Integration **Cloud-TSE** wird ausgeschaltet.
+- Die Cloud-TSE wird für deine Organisation ausgeschaltet.
 - Für eine spätere Veranstaltung richtest du eine **neue TSE** mit neuer Seriennummer ein.
 
 Du bestätigst das Deaktivieren mit einem Häkchen. Bons und Exporte der alten TSE bleiben zehn Jahre abrufbar. Deaktiviere die TSE nicht, solange eine Veranstaltung läuft.
 
-Solange eine TSE eingerichtet ist, lässt sich die Integration nicht einfach über **Deaktivieren** ausschalten – OpenEOS verweist dann auf die Gefahrenzone.
+Steht danach noch eine Veranstaltung an, die du **mit Cloud-TSE** gekauft hast, zeigt die Seite **Cloud-TSE ist ausgeschaltet** mit dem Knopf **Cloud-TSE wieder einschalten**. Damit richtet OpenEOS für diese Veranstaltung eine neue TSE ein.
 
 :::note
 Das ist keine Steuerberatung. Im Einzelfall entscheidet dein Finanzamt; bist du unsicher, sprich mit deiner Steuerberatung.

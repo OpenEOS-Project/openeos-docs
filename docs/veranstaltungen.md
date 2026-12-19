@@ -57,9 +57,9 @@ Die Demo ist überall mit **Demo** gekennzeichnet: in der Liste, in der Seitenle
    - **Startdatum** und **Enddatum** – ohne Enddatum dauert die Veranstaltung einen Tag. Auf einer eigenen Installation wählst du hier zusätzlich zwischen **Zeitraum** und **Dauerbetrieb** (nur Startdatum, ohne Ende), siehe [Dauerbetrieb](./selbst-betreiben/dauerbetrieb.md)
    - **Übernehmen aus** – welche Karte die neue Veranstaltung mitbekommt, siehe [unten](#uebernehmen)
    - **Kassiermodus** – sofort kassieren oder auf Deckel buchen, siehe [unten](#kassiermodus)
-   - **Echter Verkauf beginnt vorher** – wie viele Stunden vor dem ersten Tag echt verkauft wird, siehe [Verkaufsstart am Vorabend](#verkaufsstart)
    - **Tische** – ob und wie die Kassen nach einem Tisch fragen, siehe [unten](#tische)
    - **Online-Shop aktivieren** – erlaubt Gästen die Online-Bestellung von Artikeln dieses Events, mit **Vorverkauf im Shop**, **Öffnungszeiten** und optionaler **Servicegebühr** (siehe [Shop und QR-Bestellung](#shop-rechtliches))
+   - *Findet das Fest an der Vereinsanschrift statt?* (nur Organisationen in Deutschland) – **Ja** oder **Nein, an einem anderen Ort** mit Name, Straße, PLZ und Ort des Festorts. Der Festort ist die Betriebsstätte für die [Mitteilung ans Finanzamt](./integrationen/cloud-tse.md#mitteilung-angaben); ohne Angabe gilt die Anschrift deiner Organisation. Übernimmst du eine Veranstaltung, ist ihr Festort schon eingetragen.
 3. Klicke auf **Erstellen**.
 
 ![Veranstaltung erstellen](/img/screens/de/events-dialog.png)
@@ -81,7 +81,7 @@ Für ein Fest, das sich wiederholt, wählst du im Menü **⋯** der Zeile **Vera
 | Kommt mit | Bleibt bei der alten Veranstaltung |
 |---|---|
 | Kategorien, Produkte und Standorte | Bestand (außer du wählst **Bestand der Produkte übernehmen**) |
-| Einstellungen: Kassiermodus, Tische und Bereiche, Vorlauf, Vorverkauf, Shop – die Öffnungstage um denselben Abstand verschoben | Freischaltung und Bezahlung, TSE |
+| Einstellungen: Kassiermodus, Tische und Bereiche, Vorverkauf, Shop – die Öffnungstage um denselben Abstand verschoben | Freischaltung und Bezahlung, TSE |
 | Schichtpläne als **Entwurf**, Aufgaben und Schichten verschoben | Anmeldungen und Helfer |
 | Wertmarken nur für diese Veranstaltung | Verkaufte und eingelöste Marken |
 | Bedienungen nur für diese Veranstaltung – mit **neuen PINs** | Bestellungen, Zahlungen, Abrechnungen, Inventuren |
@@ -316,7 +316,7 @@ In der Liste steht zum Beispiel bei einem Fest am 16. und 17.11. **Geplant** mit
 
 ### Verkaufsstart am Vorabend {/* #verkaufsstart */}
 
-Echte Verkäufe beginnen **12 Stunden vor dem ersten Veranstaltungstag** (6 Uhr) – bei einem Fest am 16. also am 15. um 18 Uhr. So kannst du schon am Vorabend kassieren, zum Beispiel beim Aufbauabend. Unter **Echter Verkauf beginnt vorher** stellst du je Veranstaltung einen anderen Vorlauf ein (0 bis 24 Stunden).
+Echte Verkäufe beginnen **12 Stunden vor dem ersten Veranstaltungstag** (6 Uhr) – bei einem Fest am 16. also am 15. um 18 Uhr. So kannst du schon am Vorabend kassieren, zum Beispiel beim Aufbauabend. Die 12 Stunden sind fest und lassen sich nicht ändern; der Dialog der Veranstaltung zeigt den Verkaufsstart unter dem Zeitraum an.
 
 Zum Verkaufsstart werden die Testbestellungen aus der Phase *Geplant* gelöscht – wie beim Freischalten. Deine Einrichtung bleibt, die Bestellnummern beginnen neu. Echte Bestellungen (etwa aus dem Vorverkauf) bleiben selbstverständlich.
 

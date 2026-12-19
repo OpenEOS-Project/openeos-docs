@@ -66,10 +66,8 @@ Danach den API-Dienst neu starten
 Eine Veranstaltung im Dauerbetrieb durchläuft die [Phasen](../veranstaltungen.md#phasen)
 wie jede andere – nur das Ende fehlt:
 
-- **Geplant:** bis zum Verkaufsstart. Echte Verkäufe beginnen mit dem Vorlauf
-  vor dem ersten Geschäftstag (Standard 12 Stunden, `EVENT_EARLY_START_HOURS`
-  bzw. **Echter Verkauf beginnt vorher**), vorher bucht die Kasse
-  Testbestellungen.
+- **Geplant:** bis zum Verkaufsstart. Echte Verkäufe beginnen fest 12 Stunden
+  vor dem ersten Geschäftstag, vorher bucht die Kasse Testbestellungen.
 - **Aktiv:** ab dem Verkaufsstart, und zwar so lange, wie der Dauerbetrieb
   läuft.
 - **Beendet:** erreicht sie erst, wenn du den [Dauerbetrieb beendest](#beenden).
@@ -171,7 +169,6 @@ Bestellung gelöscht – wie bisher bei Veranstaltungen ohne Ende.
 | Variable | Bedeutung | Standard |
 |---|---|---|
 | `BUSINESS_DAY_START_HOUR` | Tageswechsel der Geschäftstage (Stunde 1–23) | `6` |
-| `EVENT_EARLY_START_HOURS` | Echte Verkäufe beginnen so viele Stunden vor dem ersten Geschäftstag | `12` |
 | `EVENT_GRACE_HOURS` | Kulanz nach dem letzten Geschäftstag, wenn der Dauerbetrieb beendet ist | `6` |
 | `TSE_LIFECYCLE` | `monthly` oder `persistent` (nur mit eingerichteter Cloud-TSE) | `monthly` |
 | `RETENTION_GUEST_DATA_DAYS` | Frist für Gästedaten, gerechnet ab der Bestellung | `30` |

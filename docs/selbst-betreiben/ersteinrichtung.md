@@ -120,8 +120,8 @@ Hat die Veranstaltung ein Datum, gelten wie im gehosteten Angebot die
 Veranstaltungstag ist sie **Geplant** und die Kasse bucht Testbestellungen,
 hier ohne Obergrenze. Danach wird echt verkauft, und 6 Stunden nach dem
 letzten Veranstaltungstag ist sie **Beendet**. Willst du länger verkaufen,
-verlängere einfach das Ende. Die Zeiten stellst du mit `EVENT_EARLY_START_HOURS`
-und `EVENT_GRACE_HOURS` im `environment:`-Block des Dienstes `api` ein; mit
+verlängere einfach das Ende. Die 12 Stunden Vorlauf sind fest; die Kulanz
+stellst du mit `EVENT_GRACE_HOURS` im `environment:`-Block des Dienstes `api` ein; mit
 `EVENT_DATE_PHASES=false` ist eine aktive Veranstaltung sofort und ohne Ende
 echt aktiv.
 

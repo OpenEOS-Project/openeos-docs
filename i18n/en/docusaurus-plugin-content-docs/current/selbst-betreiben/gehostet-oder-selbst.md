@@ -10,6 +10,10 @@ Your own installation has **all features of the software – without the cloud
 TSE and without the automatic till notification to the tax office**. The
 assistant, SumUp and email work there with your own credentials.
 
+:::warning[Update of 19 December 2026]
+“All features (existing)” ends: organizations in Germany without a TSE no longer accept cash after the update. Read the [upgrade note](#ende-bestand) before updating.
+:::
+
 ## Comparison
 
 | | Hosted ([app.openeos.de](https://app.openeos.de)) | Own installation |
@@ -78,11 +82,26 @@ or your club is responsible for this. This is not tax advice.
 card and online payment (both via SumUp) and, in test mode, test payments
 work.
 
-**Existing organizations** created on a self-hosted installation before
-December 2026 keep running as **All features (existing)** – with cash, even
-without a TSE. The dashboard and the operating mode settings now remind
-admins that cash in Germany needs a TSE. Once you choose an operating mode,
-the existing status ends.
+### Upgrade note: “All features (existing)” ends {/* #ende-bestand */}
+
+:::danger[After the update, cash in Germany only with a TSE]
+From the version of **19 December 2026** the special status **All features
+(existing)** no longer exists. On update, a database migration moves all
+organizations that ran this way to the normal rules: the operating mode stays
+**All features**, and the history shows “All features (existing) → All
+features”.
+
+**For organizations in Germany this means: without an active TSE the till no
+longer accepts cash after the update.** Card and online payment keep working.
+If you need cash without a TSE, you as the operator must explicitly allow it
+with `ALLOW_CASH_WITHOUT_TSE=true` before the update (see
+[below](#allow-cash-without-tse)) – which violates § 146a AO in Germany.
+Outside Germany nothing changes.
+
+Organizations **without a country on file** keep being treated like outside
+Germany. Admins are asked once for the country at their next sign-in; if they
+choose Germany, the TSE rule applies from then on.
+:::
 
 ### Deliberately allowing cash without a TSE {/* #allow-cash-without-tse */}
 

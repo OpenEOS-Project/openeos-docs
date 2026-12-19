@@ -79,6 +79,13 @@ Migrationen lassen sich nicht ohne Weiteres rückgängig machen.
 Nicht während einer laufenden Veranstaltung aktualisieren: Mit nur einer
 Instanz verlieren die Kassen kurz die Verbindung.
 
+:::warning[Update auf den Stand vom 19. Dezember 2026]
+Mit diesem Update entfällt „Alle Funktionen (Bestand)“. Organisationen in
+Deutschland ohne TSE nehmen danach kein Bargeld mehr an, es sei denn, du
+gibst es mit `ALLOW_CASH_WITHOUT_TSE=true` bewusst frei. Lies vorher den
+[Upgrade-Hinweis](./gehostet-oder-selbst.md#ende-bestand).
+:::
+
 ### Einen Stand festnageln (optional) {/* #stand-festnageln */}
 
 Mit `:latest` holt jedes `docker compose pull` den neuesten Stand. Statt

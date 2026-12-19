@@ -51,7 +51,7 @@ At the till every product has a small picture on its tile. There are two ways to
 - **Choose product icon** — opens the picker with colored product pictures: beer, shandy, wine and spritzers, soft drinks as glass or bottle, sausage, steak, burgers, fries, crêpes and more. Without a search they are grouped into drinks and food; the search finds them by English or German terms, for example "beer", "bratwurst" or "Pommes".
 - **Upload image** — a photo of the product. It fills the icon area.
 
-If the [assistant](./assistent.md) is switched on, there is also a **Suggest** button next to the icon field: enter the name first, then OpenEOS shows up to three matching product icons to tap.
+If the [assistant](./assistent.md) is switched on, there is also a **Suggest** button next to the icon field: enter the name first, then OpenEOS shows up to three matching product icons to tap. While it is off, a short line below the icon field points to the suggestions; admins switch it on there with **Turn on**.
 
 ![Icon suggestion in the product form](/img/screens/en/product-icon-suggestion.png)
 
@@ -87,7 +87,7 @@ Track stock primarily for products where the unit count matters (e.g. crates of 
 
 ## Importing products
 
-Instead of creating each product individually, the **Import** icon opens the **Import products** dialog. It has two tabs: **Menu** (photos, PDF or text, see [below](#importing-from-a-menu)) and **CSV**. If the [assistant](./assistent.md) is off, there is only the **CSV** tab.
+Instead of creating each product individually, the **Import** icon opens the **Import products** dialog. It has two tabs: **Menu** (photos, PDF or text, see [below](#importing-from-a-menu)) and **CSV**. If the [assistant](./assistent.md) is off, the **Menu** tab instead explains what the import does, and admins switch the assistant on there with **Turn on**. If no assistant is set up on the server, there is only the **CSV** tab.
 
 In the **CSV** tab:
 
@@ -116,7 +116,7 @@ Categories with the same name (on the same level) are merged, and so are [statio
 
 ## Importing from a menu
 
-If you already have your menu – as a poster, flyer or PDF – you do not have to type it in. In the **Menu** tab, OpenEOS reads it and turns it into a suggestion for categories and products that you review and then create in one step. This feature is part of the [assistant](./assistent.md); an admin switches it on under **Settings → Organization → Assistant**. While it is off, admins see the note *Want to import a menu? Switch on the assistant features first.* with the link **Go to settings** above the product list.
+If you already have your menu – as a poster, flyer or PDF – you do not have to type it in. In the **Menu** tab, OpenEOS reads it and turns it into a suggestion for categories and products that you review and then create in one step. This feature is part of the [assistant](./assistent.md); an admin switches it on with one click. While it is off, the product list shows *Import a menu? With the assistant features, a photo, PDF or text becomes a suggestion for categories and products.* – admins tap **Turn on**, other members ask an admin (see [Switching it on](./assistent.md#switching-it-on)).
 
 :::info[Suggestions can contain mistakes]
 The suggestion is a draft. Price, tax rate or category can be off – check the table before creating. Nothing is created that you have not selected.

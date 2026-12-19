@@ -12,7 +12,7 @@ Many clubs sell **tokens** (Wertmarken) at a central cash desk, and guests pay w
 <TseComingSoon />
 
 :::info[Only in "All features", in Germany only with the Cloud TSE]
-Accepting tokens "instead of money" is a till function – just like cash (AEAO zu § 146a Nr. 1.2). Tokens are therefore only available in the [operating mode](./betriebsarten.md) **All features**, and in Germany only with an active [Cloud TSE](./integrationen/cloud-tse.md). This also applies to **All features (existing)**: no active TSE, no tokens. In **Cashless** and **Orders only** the server rejects selling, accepting and buying back tokens, whichever till the request comes from. Outside Germany tokens work in "All features" like cash, also without a TSE.
+Accepting tokens "instead of money" is a till function – just like cash (AEAO zu § 146a Nr. 1.2). Tokens are therefore only available in the [operating mode](./betriebsarten.md) **All features**, and in Germany only with an active [Cloud TSE](./integrationen/cloud-tse.md). In **Cashless** and **Orders only** the server rejects selling, accepting and buying back tokens, whichever till the request comes from. Outside Germany tokens work in "All features" like cash, also without a TSE.
 :::
 
 :::note[Not tax advice]

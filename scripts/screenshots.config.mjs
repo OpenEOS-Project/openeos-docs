@@ -236,10 +236,10 @@ const karte = (de, en) => [de, en]
   .join(', ');
 
 /**
- * Hinweis „Bargeld braucht in Deutschland eine TSE“ ausblenden. Er steht nur
- * bei Organisationen im Bestand („Alle Funktionen (Bestand)“) — die
- * Beispielorganisation ist eine, damit Bargeld, Kassenbuch und Pfand-
- * Auszahlung echt zu sehen sind. Neue Organisationen sehen ihn nicht.
+ * Hinweise zur Betriebsart (`.mode-notice`) ausblenden. Früher stand hier
+ * der Bestand-Hinweis („Alle Funktionen (Bestand)“); den gibt es seit dem
+ * 19.12.2026 nicht mehr. Übrig ist nur die Warnung bei
+ * ALLOW_CASH_WITHOUT_TSE auf eigenen Installationen.
  */
 async function ohneBestandHinweis(seite) {
   await seite.addStyleTag({ content: '.mode-notice { display: none !important; }' });

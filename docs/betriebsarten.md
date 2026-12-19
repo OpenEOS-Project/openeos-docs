@@ -24,7 +24,7 @@ Wir beschreiben hier, wie OpenEOS technisch arbeitet und was wir über die Regel
 | **Bargeldlos** | Alle Funktionen mit Kartenzahlung (SumUp) und Online-Vorkasse. Bargeld gibt es in OpenEOS nicht. | Karte und online |
 | **Alle Funktionen** | Bargeld, Karte und Online-Zahlung. | Bar, Karte und online – Bargeld in Deutschland nur mit aktiver [Cloud-TSE](./integrationen/cloud-tse.md) |
 
-Neue Organisationen starten in **Alle Funktionen** – auch in Deutschland. Organisationen, die es schon vor den Betriebsarten gab, laufen als **Alle Funktionen (Bestand)** weiter, bis sie eine Betriebsart wählen. Mehr dazu unter [Bestehende Organisationen](#bestand).
+Neue Organisationen starten in **Alle Funktionen** – auch in Deutschland. Den früheren Sonderstatus **Alle Funktionen (Bestand)** gibt es seit dem 19. Dezember 2026 nicht mehr; was das für ältere Organisationen bedeutet, steht unter [Bestehende Organisationen](#bestand).
 
 ## Was in welcher Betriebsart geht {/* #vergleich */}
 
@@ -125,7 +125,7 @@ In **Alle Funktionen** nimmt die Kasse Bargeld, Karte und Online-Zahlung an: Bar
 - **In Deutschland** kannst du „Alle Funktionen“ jederzeit wählen, auch ohne aktive TSE. Bargeld nimmt die Kasse aber nur mit einer aktiven, zertifizierten **Cloud-TSE** an. Ohne TSE kassierst du mit Karte (SumUp oder externes Terminal) und online; die Einstellungen zeigen dann den Hinweis „Bargeld kommt mit der Cloud-TSE“. Die TSE nimmst du beim Kauf einer Veranstaltung ausdrücklich dazu (*Mit Cloud-TSE?* – vorausgewählt ist „Nein“, ohne „Ja“ keine TSE und kein Aufschlag); dann schaltet OpenEOS sie beim Freischalten ein und richtet sie zum ersten Veranstaltungstag ein – siehe [Cloud-TSE](./integrationen/cloud-tse.md#automatisch). Die Karte zeigt dann *Cloud-TSE wird am … automatisch eingerichtet*, und Bargeld geht ab diesem Tag. Ist die Cloud-TSE erst angekündigt ([Bald verfügbar](./integrationen/cloud-tse.md#bald-verfuegbar)), wartet Bargeld auf sie. Sobald die TSE aktiv ist, wird aus „Bargeldlos“ automatisch „Alle Funktionen“. Ist die TSE später nicht mehr aktiv, nimmt die Kasse kein Bargeld mehr an – der Server prüft das bei jeder Barzahlung –, und OpenEOS zeigt dir einen Hinweis. Im Testmodus probierst du die Kasse mit „Bar (Test)“ und „Karte (Test)“ aus, siehe [Testzahlungen im Testmodus](#testzahlungen).
 - **In allen anderen Ländern** kannst du „Alle Funktionen“ ohne TSE wählen. Welche Regeln dort gelten, steht unter [Österreich, Schweiz und andere Länder](#andere-laender).
 
-Nur in „Alle Funktionen“ gibt es außerdem [Wertmarken](./wertmarken.md): Marken verkaufen, beim Kassieren als Zahlung annehmen und zurücktauschen. Weil das Annehmen von Marken „an Geldes statt“ eine Kassenfunktion ist, gilt in Deutschland dieselbe Regel wie für Bargeld: nur mit aktiver Cloud-TSE – auch in **Alle Funktionen (Bestand)**. Außerhalb Deutschlands gehen Wertmarken wie Bargeld auch ohne TSE.
+Nur in „Alle Funktionen“ gibt es außerdem [Wertmarken](./wertmarken.md): Marken verkaufen, beim Kassieren als Zahlung annehmen und zurücktauschen. Weil das Annehmen von Marken „an Geldes statt“ eine Kassenfunktion ist, gilt in Deutschland dieselbe Regel wie für Bargeld: nur mit aktiver Cloud-TSE. Außerhalb Deutschlands gehen Wertmarken wie Bargeld auch ohne TSE.
 
 ## Testzahlungen im Testmodus {/* #testzahlungen */}
 
@@ -172,7 +172,7 @@ Hintergrund: Ein Webshop ohne Zahlung vor Ort braucht keine TSE – aber nur, so
 Eine elektronische Kasse, mit der sich Bargeld annehmen lässt, braucht in Deutschland eine zertifizierte TSE. Nach Auskunft des Bundesfinanzministeriums reicht dafür schon, dass dein Verein Bargeld selbst einschalten kann – ob er es tatsächlich tut, spielt keine Rolle.
 :::
 
-Deshalb lässt OpenEOS Bargeld in Deutschland nur mit aktiver TSE zu, in jeder Betriebsart (ausgenommen der [Bestand](#bestand), bis du eine Betriebsart wählst). Ohne TSE kassierst du in **Alle Funktionen** oder **Bargeldlos** mit Karte und online, oder du arbeitest in **Nur Bons** ganz ohne Zahlungen. Bargeld kann dein Verein ohne TSE nicht selbst einschalten: Auch in „Alle Funktionen“ nimmt die Kasse erst ab der Einrichtung der TSE Bargeld an, und der Server prüft das bei jeder Barzahlung. Auch im Testmodus gibt es ohne TSE kein Bargeld, nur die Simulation „Bar (Test)“ (siehe [Testzahlungen](#testzahlungen)). Zwischen den Betriebsarten wechselst du deshalb jederzeit selbst – an der TSE-Frage ändert das nichts.
+Deshalb lässt OpenEOS Bargeld in Deutschland nur mit aktiver TSE zu, in jeder Betriebsart. Ohne TSE kassierst du in **Alle Funktionen** oder **Bargeldlos** mit Karte und online, oder du arbeitest in **Nur Bons** ganz ohne Zahlungen. Bargeld kann dein Verein ohne TSE nicht selbst einschalten: Auch in „Alle Funktionen“ nimmt die Kasse erst ab der Einrichtung der TSE Bargeld an, und der Server prüft das bei jeder Barzahlung. Auch im Testmodus gibt es ohne TSE kein Bargeld, nur die Simulation „Bar (Test)“ (siehe [Testzahlungen](#testzahlungen)). Zwischen den Betriebsarten wechselst du deshalb jederzeit selbst – an der TSE-Frage ändert das nichts.
 
 Nach Auskunft des Bundesfinanzministeriums fallen Bestellsysteme ohne Kassenmodul nicht unter § 146a AO. Ohne TSE geht es aber nur, wenn dein Verein Bargeld nicht selbst einschalten kann und das in der Verfahrensdokumentation nachgewiesen ist, zum Beispiel durch eine [Bescheinigung des Herstellers](#bescheinigung). Für „Bargeldlos“ gelten zusätzlich die [Bedingungen oben](#bargeldlos-bedingungen). Eine [Vorlage für die Verfahrensdokumentation](./verfahrensdokumentation.md) findest du hier im Handbuch. Im Einzelfall entscheidet dein Finanzamt; bist du unsicher, sprich mit deiner Steuerberatung.
 
@@ -182,7 +182,7 @@ Wie du die TSE einrichtest, was auf dem Bon steht und was bei einem Ausfall pass
 
 1. Öffne **Einstellungen → Organisation → Betriebsart**.
 2. Wähle die neue Betriebsart und tippe auf **Zu „…“ wechseln**.
-3. Lies die Rückfrage: Sie zeigt, was sich durch den Wechsel ändert. Bestätige mit **Wechseln**. Läuft deine Organisation in Deutschland ohne TSE noch als „Alle Funktionen (Bestand)“, endet mit jeder Wahl das Bargeld ohne TSE – auch wenn du „Alle Funktionen“ bestätigst. Dann setzt du vorher ein Häkchen und bestätigst mit **Verbindlich wechseln** (beim Bestätigen von „Alle Funktionen“ mit **Bestätigen**).
+3. Lies die Rückfrage: Sie zeigt, was sich durch den Wechsel ändert. Bestätige mit **Wechseln**.
 
 ![Einstellungen → Organisation → Betriebsart](/img/screens/de/settings-operating-mode.png)
 
@@ -194,11 +194,11 @@ Auch unser Support kann die Betriebsart wechseln, zum Beispiel auf deine Bitte h
 
 ### Verlauf {/* #verlauf */}
 
-Unter der Auswahl steht, seit wann die aktuelle Betriebsart gilt, und darunter der **Verlauf**: jeder Wechsel mit Zeitpunkt, der Person, die gewechselt hat, und alter und neuer Betriebsart (zum Beispiel „Alle Funktionen (Bestand) → Bargeldlos“). Wechsel durch unseren Support stehen dort als „OpenEOS-Support“ mit dem Grund. Den Verlauf kann niemand bearbeiten. So kannst du belegen, welche Betriebsart wann galt.
+Unter der Auswahl steht, seit wann die aktuelle Betriebsart gilt, und darunter der **Verlauf**: jeder Wechsel mit Zeitpunkt, der Person, die gewechselt hat, und alter und neuer Betriebsart (zum Beispiel „Alle Funktionen → Bargeldlos“). Wechsel durch unseren Support stehen dort als „OpenEOS-Support“ mit dem Grund. Den Verlauf kann niemand bearbeiten. So kannst du belegen, welche Betriebsart wann galt.
 
 ## Herstellerbescheinigung {/* #bescheinigung */}
 
-Solange OpenEOS für deine Organisation in Deutschland kein Bargeld erfassen kann, finden Admins unter **Einstellungen → Organisation → Betriebsart** den Knopf **Bescheinigung herunterladen**: in **Nur Bons**, in **Bargeldlos** und in **Alle Funktionen** ohne aktive TSE (nicht im Bestand). Die Herstellerbescheinigung ist ein PDF für deine Verfahrensdokumentation. Sie bestätigt, dass Bargeld in deiner Organisation nicht erfasst werden kann und in OpenEOS ausschließlich mit aktiver zertifizierter TSE möglich ist, und enthält den Verlauf der Betriebsarten. Außerdem hält sie fest, dass [Testzahlungen](#testzahlungen) Simulationen ohne Geld sind.
+Solange OpenEOS für deine Organisation in Deutschland kein Bargeld erfassen kann, finden Admins unter **Einstellungen → Organisation → Betriebsart** den Knopf **Bescheinigung herunterladen**: in **Nur Bons**, in **Bargeldlos** und in **Alle Funktionen** ohne aktive TSE. Die Herstellerbescheinigung ist ein PDF für deine Verfahrensdokumentation. Sie bestätigt, dass Bargeld in deiner Organisation nicht erfasst werden kann und in OpenEOS ausschließlich mit aktiver zertifizierter TSE möglich ist, und enthält den Verlauf der Betriebsarten. Außerdem hält sie fest, dass [Testzahlungen](#testzahlungen) Simulationen ohne Geld sind.
 
 In „Alle Funktionen“ gilt die Bescheinigung nur für den Zeitraum ohne aktive TSE: Ab der Aktivierung der TSE werden Barzahlungen TSE-gesichert erfasst.
 
@@ -209,7 +209,7 @@ Lege die Bescheinigung zu deiner [Verfahrensdokumentation](./verfahrensdokumenta
 Jede Organisation hat in OpenEOS ein **Land**. Es ist Pflicht, denn davon hängt ab, welche Kassenregeln gelten – in Deutschland etwa, dass Bargeld eine TSE braucht.
 
 - **Neue Organisationen** wählen das Land bei der [Registrierung](./registrierung-login.md) bzw. unter **Neue Organisation**. Oben in der Liste stehen Deutschland, Österreich und die Schweiz, darunter alle anderen Länder.
-- **Bestehende Organisationen ohne Land** bittet OpenEOS einmal darum, im [Dashboard](./dashboard.md) und in den Einstellungen. Ein Admin wählt das Land und bestätigt.
+- **Bestehende Organisationen ohne Land:** Meldet sich ein Admin an, fragt OpenEOS einmal nach dem Land – in einem Fenster, das erst nach der Wahl verschwindet (abmelden geht immer). Der Admin wählt das Land und bestätigt mit **„…“ festlegen**. Andere Mitglieder werden nicht unterbrochen. Bis das Land hinterlegt ist, gelten die Regeln wie [außerhalb Deutschlands](#andere-laender), und unter **Einstellungen → Organisation → Betriebsart** steht ebenfalls ein Hinweis.
 
 Das Land legst du **einmal** fest. Danach kann es nur noch unser Support ändern, mit Angabe eines Grundes. So bleibt nachvollziehbar, welche Regel wann galt. Unter **Einstellungen → Organisation → Kontakt** siehst du das Land zur Ansicht.
 
@@ -220,21 +220,17 @@ Das Land legst du **einmal** fest. Danach kann es nur noch unser Support ändern
 | Nur Bons | wählbar | wählbar |
 | Bargeldlos | wählbar | wählbar |
 | Alle Funktionen | wählbar – Karte und online; Bargeld erst mit Cloud-TSE | wählbar |
-| Alle Funktionen (Bestand) | bleibt, bis du eine Betriebsart wählst oder beim Freischalten „Mit Cloud-TSE“ wählst | – |
 
 Für „Nur Bons“, „Bargeldlos“ und „Alle Funktionen“ ohne TSE bekommst du die [Herstellerbescheinigung](#bescheinigung). Neue Organisationen starten in „Alle Funktionen“.
 
-## Bestehende Organisationen: Alle Funktionen (Bestand) {/* #bestand */}
+## Bestehende Organisationen: „Bestand“ entfällt {/* #bestand */}
 
-Organisationen, die es vor den Betriebsarten (November 2026) gab, arbeiten als **Alle Funktionen (Bestand)** wie bisher weiter – auch in Deutschland und auch ohne TSE –, bis du eine Betriebsart wählst. Niemand stellt deine Organisation mitten in der Saison automatisch um.
+Organisationen, die es vor den Betriebsarten (November 2026) gab, liefen übergangsweise als **Alle Funktionen (Bestand)** – in Deutschland auch ohne TSE mit Bargeld. Diesen Sonderstatus gibt es seit dem **19. Dezember 2026** nicht mehr. Seitdem gelten für alle Organisationen dieselben Regeln:
 
-Liegt deine Organisation in Deutschland, erklärt ein Hinweis im Dashboard und in den Einstellungen die TSE-Pflicht und bittet dich, das Land zu bestätigen und eine Betriebsart zu wählen. Beim Freischalten einer Veranstaltung fragt der Bezahldialog *Mit Cloud-TSE (Bargeld rechtssicher)?* – mit **Ja** wird deine Betriebsart zu „Alle Funktionen“ und die Cloud-TSE wird automatisch eingerichtet; mit **Nein** bleibt alles, wie es ist. Ob du bis dahin Bargeld ohne TSE in OpenEOS erfasst, verantwortest du selbst; stimm dich am besten mit deiner Steuerberatung ab.
-
-:::warning[In Deutschland ohne TSE kein Weg zurück zum Bestand]
-Wählst du in Deutschland ohne aktive TSE eine Betriebsart, endet der Bestand – auch wenn du „Alle Funktionen“ bestätigst. Bargeld nimmt die Kasse danach erst wieder mit aktiver TSE an; Karte und online gehen weiter. „Alle Funktionen“ selbst kannst du jederzeit wieder wählen. Den Bestand kann auch unser Support nicht wiederherstellen.
-:::
-
-Außerhalb Deutschlands und mit aktiver TSE ändert sich beim ausdrücklichen Wählen (**„Alle Funktionen“ bestätigen**, dann **Bestätigen**) nichts an den Funktionen; nur der Zusatz „(Bestand)“ entfällt.
+- Deine Betriebsart bleibt **Alle Funktionen**, nur der Zusatz „(Bestand)“ entfällt. Im [Verlauf](#verlauf) steht dazu ein Eintrag „Alle Funktionen (Bestand) → Alle Funktionen“.
+- **In Deutschland** nimmt die Kasse Bargeld nur noch mit aktiver [Cloud-TSE](./integrationen/cloud-tse.md) an. Karte und online gehen ohne TSE weiter. Die Cloud-TSE nimmst du beim Kauf deiner nächsten Veranstaltung dazu (*Mit Cloud-TSE*), oder du wählst [Bargeldlos](#bargeldlos) bzw. [Nur Bons](#nur-bons).
+- **Außerhalb Deutschlands** ändert sich nichts.
+- **Ohne hinterlegtes Land** fragt OpenEOS beim nächsten Anmelden eines Admins einmal nach dem Land (siehe [Land der Organisation](#land)). Bis dahin gelten die Regeln wie außerhalb Deutschlands.
 
 Hattest du vorher schon etwas umgestellt, hat OpenEOS das übernommen: Der frühere bargeldlose Modus und „Deutschland ohne Bargeld“ wurden zu **Bargeldlos**, „Nur Bestellen“ wurde zu **Nur Bons**. Im Verlauf steht dazu ein Eintrag „Umstellung auf Betriebsarten“.
 
@@ -260,7 +256,7 @@ Viele Länder haben eigene Kassenvorschriften (z. B. Italien, Frankreich, Polen,
 
 ## Eigene Installation {/* #selbst-betreiben */}
 
-Betreibst du OpenEOS [selbst](./selbst-betreiben/intro.md), bist du selbst Betreiber des Systems. Neue Organisationen starten dort seit Dezember 2026 wie gehostet in **Alle Funktionen**: In Deutschland nimmt die Kasse ohne aktive TSE kein Bargeld an. Die Cloud-TSE von OpenEOS gibt es dort nicht – ohne eigene TSE nutzt du **Bargeldlos** oder **Nur Bons**. Organisationen, die vorher angelegt wurden, laufen als „Alle Funktionen (Bestand)“ weiter, bekommen aber den Hinweis auf die TSE. Nur der Betreiber kann Bargeld ohne TSE mit `ALLOW_CASH_WITHOUT_TSE=true` bewusst freigeben – das verstößt in Deutschland gegen § 146a AO (siehe [Bargeld und TSE](./selbst-betreiben/gehostet-oder-selbst.md#bargeld-und-tse)). Die Herstellerbescheinigung gibt es dort nicht. Ein festgelegtes Land ändert dort nicht unser Support, sondern das Konto aus der Ersteinrichtung (siehe [Ersteinrichtung](./selbst-betreiben/ersteinrichtung.md#land-und-betriebsart)).
+Betreibst du OpenEOS [selbst](./selbst-betreiben/intro.md), bist du selbst Betreiber des Systems. Neue Organisationen starten dort seit Dezember 2026 wie gehostet in **Alle Funktionen**: In Deutschland nimmt die Kasse ohne aktive TSE kein Bargeld an. Die Cloud-TSE von OpenEOS gibt es dort nicht – ohne eigene TSE nutzt du **Bargeldlos** oder **Nur Bons**. Das gilt seit dem 19. Dezember 2026 auch für Organisationen, die vorher als „Alle Funktionen (Bestand)“ liefen (siehe [Upgrade-Hinweis](./selbst-betreiben/gehostet-oder-selbst.md#ende-bestand)). Nur der Betreiber kann Bargeld ohne TSE mit `ALLOW_CASH_WITHOUT_TSE=true` bewusst freigeben – das verstößt in Deutschland gegen § 146a AO (siehe [Bargeld und TSE](./selbst-betreiben/gehostet-oder-selbst.md#bargeld-und-tse)). Die Herstellerbescheinigung gibt es dort nicht. Ein festgelegtes Land ändert dort nicht unser Support, sondern das Konto aus der Ersteinrichtung (siehe [Ersteinrichtung](./selbst-betreiben/ersteinrichtung.md#land-und-betriebsart)).
 
 ## Siehe auch
 

@@ -10,6 +10,10 @@ Eine eigene Installation hat **alle Funktionen der Software – ohne Cloud-TSE
 und ohne automatische Kassenmeldung ans Finanzamt**. Assistent, SumUp und
 E-Mail laufen dort mit deinen eigenen Zugangsdaten.
 
+:::warning[Update vom 19. Dezember 2026]
+„Alle Funktionen (Bestand)“ entfällt: Organisationen in Deutschland ohne TSE nehmen nach dem Update kein Bargeld mehr an. Lies vor dem Update den [Upgrade-Hinweis](#ende-bestand).
+:::
+
 ## Der Vergleich
 
 | | Gehostet ([app.openeos.de](https://app.openeos.de)) | Eigene Installation |
@@ -79,11 +83,26 @@ bzw. dein Verein. Das ist keine Steuerberatung.
 Bargeld an; Karte und Online-Zahlung (beides über SumUp) und im Testmodus die
 Testzahlungen gehen.
 
-**Bestehende Organisationen**, die vor Dezember 2026 auf einer eigenen
-Installation angelegt wurden, laufen als **Alle Funktionen (Bestand)** weiter –
-mit Bargeld, auch ohne TSE. Dashboard und Betriebsart weisen Admins aber
-darauf hin, dass Bargeld in Deutschland eine TSE braucht. Wählst du eine
-Betriebsart, endet der Bestand.
+### Upgrade-Hinweis: „Alle Funktionen (Bestand)“ entfällt {/* #ende-bestand */}
+
+:::danger[Bargeld in Deutschland nach dem Update nur noch mit TSE]
+Ab der Version vom **19. Dezember 2026** gibt es den Sonderstatus **Alle
+Funktionen (Bestand)** nicht mehr. Beim Update stellt eine
+Datenbank-Migration alle Organisationen, die vorher so liefen, auf die
+normalen Regeln um: Die Betriebsart bleibt **Alle Funktionen**, im Verlauf
+steht „Alle Funktionen (Bestand) → Alle Funktionen“.
+
+**Für Organisationen in Deutschland heißt das: Ohne aktive TSE nimmt die
+Kasse nach dem Update kein Bargeld mehr an.** Karte und Online-Zahlung gehen
+weiter. Brauchst du Bargeld ohne TSE, musst du es als Betreiber vor dem
+Update ausdrücklich mit `ALLOW_CASH_WITHOUT_TSE=true` freigeben (siehe
+[unten](#allow-cash-without-tse)) – das verstößt in Deutschland gegen
+§ 146a AO. Außerhalb Deutschlands ändert sich nichts.
+
+Organisationen **ohne hinterlegtes Land** gelten weiter wie außerhalb
+Deutschlands. Admins werden beim nächsten Anmelden einmal nach dem Land
+gefragt; wählen sie Deutschland, gilt ab dann die TSE-Regel.
+:::
 
 ### Bargeld ohne TSE bewusst freigeben {/* #allow-cash-without-tse */}
 

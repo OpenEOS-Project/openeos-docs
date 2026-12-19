@@ -227,11 +227,12 @@ jedem Lauf ausführen; es räumt auch die Sitzungen der Anlage-Skripte weg
 Der Reihe nach ausführen (`node scripts/beispieldaten/01-account.mjs` usw.,
 `DOKU_API` zeigt auf die lokale API). Sie legen über die API an und
 korrigieren, wo die API es nicht anbietet, direkt in der Datenbank
-(E-Mail bestätigt, Freischaltung „bezahlt“, Betriebsart „Bestand“):
+(E-Mail bestätigt, Freischaltung „bezahlt“, Betriebsart „Alle Funktionen“):
 
-- Organisation **TSV Musterstadt e. V.** (DE, „Alle Funktionen
-  (Bestand)“, damit Bargeld, Kassenbuch und Pfand-Auszahlung echt zu sehen
-  sind; der Bestand-Hinweis wird in `dashboard` ausgeblendet),
+- Organisation **TSV Musterstadt e. V.** (DE, „Alle Funktionen“; den
+  früheren Bestand, mit dem Bargeld ohne TSE zu sehen war, gibt es seit dem
+  19.12.2026 nicht mehr – Bargeld, Kassenbuch und Pfand-Auszahlung gibt es
+  in Deutschland nur noch mit aktiver Cloud-TSE),
   umsatzsteuerpflichtig, Admin **Lena Hoffmann**, Steuernummer,
   Anschrift, Impressum/Datenschutz als Link, SumUp aktiv mit Demo-Zugang,
   Assistent an.
@@ -260,7 +261,7 @@ korrigieren, wo die API es nicht anbietet, direkt in der Datenbank
 
 `settings-operating-mode` wird für eine neue Organisation aufgenommen
 (Betriebsart **Bargeldlos**): dafür die Beispielorganisation für diese eine
-Aufnahme auf `cashless` (ohne Bestand) stellen und danach zurück.
+Aufnahme auf `cashless` stellen und danach zurück.
 
 ### Cloud-TSE
 

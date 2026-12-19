@@ -67,7 +67,7 @@ Under **Operating mode** you choose how your organization works: **Orders only**
 
 ### Assistant
 
-Under **Assistant** you switch the **Assistant features** on or off (admins only): menu import and icon suggestions. Below it you see the daily quota. What the assistant does and what happens to your data is described under [Assistant](./assistent.md).
+Under **Assistant** you switch the **Assistant features** on or off (admins only): menu import and icon suggestions. You can also switch them on directly on the products page, in the **Import** window and in the product form (see [Switching it on](./assistent.md#switching-it-on)). Below it you see the daily quota. What the assistant does and what happens to your data is described under [Assistant](./assistent.md).
 
 ### Access
 

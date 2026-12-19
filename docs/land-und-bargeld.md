@@ -9,5 +9,5 @@ displayed_sidebar: handbookSidebar
 Was je nach Land deiner Organisation gilt, steht jetzt auf der Seite **[Betriebsarten](./betriebsarten.md)**. Die frühere Regel „Deutschland ohne Bargeld“ ist dort in den Betriebsarten „Nur Bons“ und „Bargeldlos“ aufgegangen.
 
 - [Land der Organisation](./betriebsarten.md#land)
-- [Deutschland](./betriebsarten.md#deutschland) und [bestehende Organisationen](./betriebsarten.md#bestand)
+- [Deutschland](./betriebsarten.md#deutschland) und [das Ende von „Alle Funktionen (Bestand)“](./betriebsarten.md#bestand)
 - [Österreich](./betriebsarten.md#oesterreich), [Schweiz](./betriebsarten.md#schweiz) und [andere Länder](./betriebsarten.md#weitere-laender)

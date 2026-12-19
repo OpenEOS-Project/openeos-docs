@@ -11,7 +11,7 @@ await call('PATCH', `/organizations/${org}`, { settings: {
   vatExempt: false,
   legal: { imprintUrl: 'https://www.tsv-musterstadt.example/impressum', privacyUrl: 'https://www.tsv-musterstadt.example/datenschutz', contactEmail: 'vorstand@tsv-musterstadt.example', withdrawalRight: false },
 } });
-sql(`UPDATE organizations SET operating_mode = 'full', operating_mode_legacy = true WHERE id = '${org}'`);
+sql(`UPDATE organizations SET operating_mode = 'full' WHERE id = '${org}'`);
 for (const id of ['sumup']) await call('PATCH', `/organizations/${org}/integrations/${id}`, { enabled: true });
 await call('PATCH', `/organizations/${org}`, { settings: { sumup: { apiKey: 'sup_sk_DokuDemo0000000000000000000000', merchantCode: 'MDOKU2026' } } });
 await call('PATCH', `/organizations/${org}/assistant`, { enabled: true }).catch((e) => console.log('assistant', e.message));

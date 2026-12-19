@@ -94,6 +94,7 @@ The page then shows **Setup failed** with the error. **Try again** starts it onc
 
 ![Cloud TSE active](/img/screens/en/integrations-tse.png)
 
+- **Inspection folder** (Nachschau-Mappe): everything for a cash register inspection at a glance, with a ZIP download and the prefilled procedure documentation – see [Inspection folder](../kassen-nachschau.md#nachschau-mappe).
 - **Cloud TSE**: status (**Active** or **Disrupted**), serial number (shortened, with copy button), the till (client ID `OEOS-…`), product, the **automatic deactivation** at the end of the month, storage, signatures this month, certificate expiry and the last export.
 - **Outage log**: periods in which the TSE did not sign.
 - **Transactions**: all signed, failed and training transactions. Click one to see the TSE data with QR code, just like on the receipt.

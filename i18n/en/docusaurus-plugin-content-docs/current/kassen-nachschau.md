@@ -21,11 +21,45 @@ Cash point closings and the DSFinV-K export are available for organizations with
 |---|---|---|
 | **DSFinV-K export** (ZIP) | All transactions of the till in the tax authority's standard format for cash registers (DSFinV-K 2.4): receipts with line items, tax rates and payment types, cash point closings, master data, TSE data. 20 CSV files with an `index.xml` that the inspector loads directly into the audit software. | **Cloud TSE → Cash audit (Kassen-Nachschau) → Export DSFinV-K** |
 | **TSE export** (TAR) | The signed logs of the TSE according to TR-03153. The tax office uses them to verify that the data is genuine. | **Cloud TSE → Cash audit (Kassen-Nachschau) → TSE export (ZIP with TAR)** |
-| **Procedure documentation** (Verfahrensdokumentation) | How your till is set up and how you work with it (devices, processes, responsibilities, cash handling instructions). | Written by your club, ideally with our [template](./verfahrensdokumentation.md); OpenEOS provides the technical details (till `OEOS-…`, TSE, outage log) on the Cloud TSE page. |
+| **Procedure documentation** (Verfahrensdokumentation) | How your till is set up and how you work with it (devices, processes, responsibilities, cash handling instructions). | Written by your club. OpenEOS provides it as a [prefilled PDF](./verfahrensdokumentation.md#aus-openeos) with the technical details (till `OEOS-…`, TSE, establishments, outages); you add your rules. |
 
 On request, the receipts themselves complete the picture — every receipt carries a QR code that the inspector can scan with a verification app. If that check succeeds, the inspection is often already over.
 
 If you work with [servers](./bedienungen.md), the [live cash check](./bedienungen.md#live-kassensturz) shows the inspector how much cash every server should have right now. The [cash book](./kassenbuch.md) shows the balance of the drawers.
+
+## Inspection folder {/* #nachschau-mappe */}
+
+At the very top of the **Cloud TSE** page you find the **Inspection folder** (Nachschau-Mappe): everything the inspector wants to know first, at a glance. Simply show it on your tablet:
+
+- **Register ID** (`OEOS-…`): serial number of the till and client ID of the TSE, as printed on every receipt.
+- **TSE**: manufacturer (from the TSE certificate) and model, serial number, BSI certification, in service since, state. Earlier TSEs are listed below in the history.
+- **Establishments**: the club's address and the venues of your events with their periods.
+- **Notification to the tax office**: type, status, date and transfer ticket of every [register notification](./integrationen/cloud-tse.md#mitteilung), with the transmission log as PDF.
+- **Operating mode** with its history, a summary of TSE **outages**, the **OpenEOS version** and the **contacts** (the organization's contact address and the admins).
+
+You see the folder as soon as your organization has or had a Cloud TSE; only **administrators** see and download it.
+
+### Download the folder {/* #mappe-download */}
+
+Under **Download**, choose the period (**This year** or **Since TSE start**, or freely with **From** and **To**) and click **Download folder (ZIP)**. The ZIP contains:
+
+| File | Contents |
+|---|---|
+| `00_README.txt` | What the folder contains, for whom and for which period; if something is missing, it says why. |
+| `01_Verfahrensdokumentation_….pdf` | The [prefilled procedure documentation](./verfahrensdokumentation.md#aus-openeos). |
+| `02_Herstellerbescheinigung_….pdf` | The [manufacturer's certificate](./betriebsarten.md#bescheinigung), if your organization has one. |
+| `03_DSFinV-K/` | The DSFinV-K export of the period, one file per calendar year. |
+| `04_TSE-Export/` | The TSE exports (TAR) of the period. |
+| `05_Mitteilungen-Finanzamt/` | The transmission logs of your register notifications and a list of all notifications. |
+| `06_Betriebsarten-Verlauf.csv` | When you changed the operating mode. |
+| `07_Ausfallprotokoll.csv` | All TSE outages with reason and the number of transactions without a signature. |
+| `SHA256SUMS.txt` | Checksums of all files. |
+
+The file names and contents are in German, as the tax office expects. If today is part of the period, OpenEOS first closes the open transactions, just like the DSFinV-K export. The folder does not start new TSE exports: if today is not yet covered by a TSE export, start one with **Start export now** in the **Cash audit (Kassen-Nachschau)** section and download the folder a few minutes later.
+
+Every download is recorded in your organization's log. So that large downloads don't slow down the till, you can do this only a few times per hour.
+
+**Procedural documentation (PDF)** downloads just the procedure documentation. That also works without a TSE, e.g. to prepare it before your first festival.
 
 ## How to export {/* #export */}
 
@@ -78,3 +112,4 @@ This is not tax advice. Your tax office decides in individual cases; if you are 
 - [Cloud TSE](./integrationen/cloud-tse.md)
 - [Cash book](./kassenbuch.md)
 - [Procedure documentation – template](./verfahrensdokumentation.md)
+- [Notification to the tax office](./integrationen/cloud-tse.md#mitteilung)

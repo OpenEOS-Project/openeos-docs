@@ -94,6 +94,7 @@ Dann steht auf der Seite **Einrichtung fehlgeschlagen** mit dem Fehler. Mit **Er
 
 ![Cloud-TSE aktiv](/img/screens/de/integrations-tse.png)
 
+- **Nachschau-Mappe**: alles für eine Kassen-Nachschau auf einen Blick, mit Download als ZIP und der vorausgefüllten Verfahrensdokumentation – siehe [Nachschau-Mappe](../kassen-nachschau.md#nachschau-mappe).
 - **Cloud-TSE**: Zustand (**Aktiv** oder **Gestört**), Seriennummer (gekürzt, mit Kopierknopf), die Kasse (Client-ID `OEOS-…`), Produkt, die **automatische Abmeldung** zum Monatsende, Speicher, Signaturen im Monat, Ablauf des Zertifikats und der letzte Export.
 - **Ausfallprotokoll**: Zeiträume, in denen die TSE nicht signiert hat.
 - **Vorgänge**: alle signierten, ausgefallenen und Trainingsbuchungen. Ein Klick zeigt die TSE-Angaben mit QR-Code, so wie auf dem Bon.

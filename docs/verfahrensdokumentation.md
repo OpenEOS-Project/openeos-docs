@@ -11,6 +11,18 @@ Wer eine elektronische Kasse führt, muss beschreiben können, wie sie aufgebaut
 Die Vorlage beruht auf einer steuerlichen Einschätzung vom November 2026 zu OpenEOS. Sie ersetzt keine individuelle Steuer- oder Rechtsberatung. Stimm deine Verfahrensdokumentation mit deiner Steuerberatung ab, vor allem die Abschnitte zur Betriebsart ohne TSE, zu Online-Bestellungen, zum Pfand-Übergang und zu Wertmarken. Das ist keine Steuerberatung.
 :::
 
+## Vorausgefüllt aus OpenEOS {/* #aus-openeos */}
+
+Hast du in OpenEOS eine Organisation, musst du nicht bei null anfangen: Auf der Seite **Cloud-TSE** lädst du in der [Nachschau-Mappe](./kassen-nachschau.md#nachschau-mappe) mit **Verfahrensdokumentation (PDF)** diese Vorlage als PDF herunter, schon ausgefüllt mit dem, was OpenEOS über deine Kasse weiß:
+
+- Name, Anschrift und Steuernummer des Vereins, die Kassen-ID `OEOS-…` und die OpenEOS-Version,
+- die TSE mit Hersteller, Seriennummer, BSI-Zertifizierung und Zeitraum, Betriebsart mit Verlauf und die Ausfälle,
+- Betriebsstätten und Festorte, die Mitteilungen an das Finanzamt, deine Geräte, Pfand, Trinkgeld, Wertmarken und Umsatzsteuerstatus, soweit eingestellt.
+
+Was nur dein Verein festlegen kann, bleibt im PDF als **farbig markiertes Feld in eckigen Klammern** stehen: vor allem die **Verantwortlichkeiten**, der Umgang mit **Bargeld und Kassensturz** und die **Kassenanweisung**. Dazu kommen eine Änderungshistorie und ein Unterschriftsblock. Druck das PDF aus, füll die Felder aus, unterschreib es und leg es mit den Anlagen ab.
+
+Das PDF trägt in Kopf- und Fußzeile den Hinweis, dass es eine mit OpenEOS erstellte Vorlage ist und wann es erstellt wurde. Es ist keine Steuerberatung – prüf und ergänze es. Die PDF gibt es auch ohne Cloud-TSE, etwa um die Verfahrensdokumentation vor dem ersten Fest vorzubereiten. Lädst du die ganze Nachschau-Mappe herunter, liegt die PDF darin.
+
 ## So nutzt du die Vorlage {/* #nutzen */}
 
 1. Kopiere den Text ab **[Vereinsname] – Verfahrensdokumentation der Kasse** in dein Textprogramm. Als Markdown findest du ihn im [Quelltext dieser Seite auf GitHub](https://github.com/OpenEOS-Project/openeos-docs/blob/main/docs/verfahrensdokumentation.md).

@@ -68,7 +68,7 @@ Alle Angaben lassen sich später über **Bearbeiten** ändern. Änderst du Kassi
 
 ### Karte aus einer anderen Veranstaltung {/* #uebernehmen */}
 
-Beim Anlegen übernimmt OpenEOS **Kategorien, Produkte und Standorte** aus einer früheren Veranstaltung – voreingestellt ist die mit dem jüngsten Beginn. Im Dialog steht zum Beispiel *Karte, Kategorien und Standorte werden aus „Sommerfest 2026“ übernommen*; daneben wählst du eine andere Veranstaltung oder **Nichts übernehmen**.
+Beim Anlegen kannst du **Kategorien, Produkte und Standorte** aus einer früheren Veranstaltung übernehmen. Voreingestellt ist **Nichts übernehmen**; wählst du eine Veranstaltung aus, steht im Dialog zum Beispiel *Karte, Kategorien und Standorte werden aus „Sommerfest 2026“ übernommen*.
 
 Mit dabei sind Preise, Steuersätze, Pfand, Optionen, Bilder, Favoriten, Druckeinstellungen und die Zuordnung zu den Standorten samt deren Druckern. Der **Bestand** beginnt bei 0. Bestellungen, Zahlungen und Auswertungen bleiben bei der alten Veranstaltung. Nachträglich einzelne Produkte holst du auf der Seite [Produkte](./produkte.md#aus-veranstaltung).
 

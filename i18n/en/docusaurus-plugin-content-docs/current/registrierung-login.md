@@ -39,7 +39,7 @@ Review your details. Below them there are two required checkboxes:
 - You confirm that you are acting for a company, a public body, an association (registered or not), a foundation or another organization – not as a consumer – and that you are authorized to represent it.
 - You accept the [terms and conditions (AGB)](https://openeos.de/en/agb) and the [data processing agreement (AVV)](https://openeos.de/en/avv).
 
-How we process your data is described in our [privacy policy](https://openeos.de/en/datenschutz); you don't need to tick anything for it. The legal texts are available in German only; the German version is binding. Optionally you can sign up for occasional news by email. Then click **Create account**.
+How we process your data is described in our [privacy policy](https://openeos.de/en/datenschutz); you don't need to tick anything for it. The legal texts are available in German only; the German version is binding. Optionally you can pick [newsletter](./daten-und-loeschung.md#newsletter) topics. Then click **Create account**.
 
 ![Registration step 4 – Confirmation](/img/screens/en/reg-step4-confirm.png)
 

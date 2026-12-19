@@ -20,12 +20,13 @@ Jeder Unterreiter besteht aus Karten mit demselben Kopf: einem Symbol, dem Titel
 Der Reiter **Persönlich** ist in mehrere Unterbereiche gegliedert:
 
 - **Profil** – Profilbild, Vorname und Nachname pflegen. Die E-Mail-Adresse steht hier nur zur Ansicht.
-- **Konto** – die Karten **E-Mail ändern** und **Passwort ändern** (beide mit deinem aktuellen Passwort). Meldest du dich nur per Anmeldelink an, fragt keine der beiden nach einem Passwort, und statt **Passwort ändern** steht **Passwort festlegen**. Eine neue E-Mail-Adresse gilt erst, wenn du den Bestätigungslink in der Mail an diese Adresse öffnest; bis dahin meldest du dich mit der bisherigen an. Außerdem: [Neuigkeiten per E-Mail](./daten-und-loeschung.md#newsletter) an- oder abbestellen und [Konto löschen](./daten-und-loeschung.md#konto-loeschen).
+- **Konto** – die Karten **E-Mail ändern** und **Passwort ändern** (beide mit deinem aktuellen Passwort). Meldest du dich nur per Anmeldelink an, fragt keine der beiden nach einem Passwort, und statt **Passwort ändern** steht **Passwort festlegen**. Eine neue E-Mail-Adresse gilt erst, wenn du den Bestätigungslink in der Mail an diese Adresse öffnest; bis dahin meldest du dich mit der bisherigen an. Außerdem: [Konto löschen](./daten-und-loeschung.md#konto-loeschen).
 - **Sicherheit** – **Zwei-Faktor-Authentifizierung**, **Vertrauenswürdige Geräte** und **Aktive Sitzungen**.
-- **Einstellungen** – **Erscheinungsbild** (**Hell**, **Dunkel** oder **System**), **Sprache**, **Benachrichtigungen** (**E-Mail-Benachrichtigungen**, **Push-Benachrichtigungen**) und der **Rundgang** durch die Oberfläche, den du mit **Erneut starten** noch einmal ansiehst.
+- **Benachrichtigungen** – welche Mails du bekommst: [Erinnerungen zu Veranstaltungen](#benachrichtigungen) je Mail und die Themen des [Newsletters](./daten-und-loeschung.md#newsletter).
+- **Einstellungen** – **Erscheinungsbild** (**Hell**, **Dunkel** oder **System**), **Sprache** und der **Rundgang** durch die Oberfläche, den du mit **Erneut starten** noch einmal ansiehst.
 - **Über OpenEOS** – Version, Lizenz und ein Link zum Quellcode dieser Installation.
 
-In **Profil** und **Konto** übernimmst du Änderungen über den Knopf der jeweiligen Karte, etwa **Änderungen speichern**. Unter **Einstellungen** wirkt eine Auswahl sofort.
+In **Profil** und **Konto** übernimmst du Änderungen über den Knopf der jeweiligen Karte, etwa **Änderungen speichern**. Unter **Benachrichtigungen** und **Einstellungen** wirkt eine Auswahl sofort.
 
 ### Sicherheit {/* #sicherheit */}
 
@@ -35,9 +36,24 @@ Dein Passwort änderst du unter **Konto**. Danach bleibt nur das Gerät angemeld
 
 ![Einstellungen – Sicherheit](/img/screens/de/settings-security.png)
 
+### Benachrichtigungen {/* #benachrichtigungen */}
+
+Unter **Persönlich → Benachrichtigungen** stellst du an einem Ort ein, welche Mails du von OpenEOS bekommst. Alles hier gilt nur für dich.
+
+**Erinnerungen zu Veranstaltungen** bekommen nur Admins einer Organisation. Jede Mail hat einen eigenen Schalter, anfangs sind alle an; die anderen Admins deiner Organisation entscheiden selbst:
+
+- **Eine Woche vorher – „Dein Fest rückt näher“:** eine Checkliste aus deinen echten Daten, jeder Punkt mit ✓ oder ✗ und einem Link an die richtige Stelle: Kassen verbunden, Drucker online und Testdruck, Bedienungen und PIN-Zettel, Produkte und Preise, Impressum und Datenschutzhinweis (wenn Shop oder QR-Bestellung genutzt werden), Betriebsart und Land, Cloud-TSE. Dazu der Hinweis, dass bis zum Verkaufsstart alles im Testbetrieb läuft.
+- **Am Vortag – „Morgen geht's los“:** ab wann echt verkauft wird, dass die Testbestellungen dann gelöscht werden, die Nummer des [Notfall-Supports](./support.md) und der Stand der Cloud-TSE.
+- **Nach dem Fest – „Danke! So lief dein Fest“:** Bestellungen, Umsatz (bei „Nur Bons“ nur Mengen) und die drei meistverkauften Produkte, ohne Testbestellungen, mit Links zu Berichten, CSV-Export und Kellnerabrechnungen.
+- **Noch nicht freigeschaltet:** 10 Tage vorher, wenn die Veranstaltung noch im Testmodus ist, mit Link zum Freischalten und der Stornofrist. So früh, dass du nach dem Buchen noch kostenlos stornieren kannst (bis 7 Tage vor Beginn); nachgeholt wird sie nur bis 8 Tage vorher.
+
+Die Mails gehen zu festen Zeiten (meist 9 Uhr) und werden nachgeholt, solange sie noch passen. Verschiebst du eine Veranstaltung auf einen anderen Tag, kommen die Erinnerungen für den neuen Termin noch einmal. Jede Erinnerung verlinkt unten auf diese Seite. Auf einer eigenen Installation gibt es die Mails nur mit eingerichtetem E-Mail-Versand und ohne „Noch nicht freigeschaltet“; für Veranstaltungen im [Dauerbetrieb](./selbst-betreiben/dauerbetrieb.md#benachrichtigungen) gibt es weder Erinnerungen noch den Rückblick.
+
+Darunter wählst du die Themen des [Newsletters](./daten-und-loeschung.md#newsletter). Mails zu Abrechnung, Sicherheit, TSE und Rechtstexten sowie zu deinem Konto bekommst du immer – sie sind kein Newsletter und lassen sich nicht abschalten.
+
 ## Organisation
 
-Im Reiter **Organisation** verwaltest du die Stammdaten deiner Organisation. Er hat die Unterreiter **Allgemein**, **Kontakt**, **Steuerangaben**, **Betriebsart**, **Assistent**, **Zugänge**, **Webhooks**, **Benachrichtigungen** und **Rechtliche Angaben**. Ändern können die Angaben nur Admins der Organisation; andere Mitglieder sehen Allgemein, Kontakt, Steuerangaben und Rechtliche Angaben nur zum Nachlesen (mit Hinweis, ohne **Speichern**).
+Im Reiter **Organisation** verwaltest du die Stammdaten deiner Organisation. Er hat die Unterreiter **Allgemein**, **Kontakt**, **Steuerangaben**, **Betriebsart**, **Assistent**, **Zugänge**, **Webhooks** und **Rechtliche Angaben**. Ändern können die Angaben nur Admins der Organisation; andere Mitglieder sehen Allgemein, Kontakt, Steuerangaben und Rechtliche Angaben nur zum Nachlesen (mit Hinweis, ohne **Speichern**).
 
 ### Allgemein {/* #allgemein */}
 
@@ -76,17 +92,6 @@ Unter **Zugänge** legen Admins API-Tokens für Skripte, Automatisierungen und K
 ### Webhooks
 
 Unter **Webhooks** richten Admins Adressen ein, an die OpenEOS bei Bestellungen, Zahlungen und anderen Ereignissen sofort eine Nachricht schickt (**Webhook anlegen**). Alles dazu unter [Webhooks](./integrationen/webhooks.md).
-
-### Benachrichtigungen {/* #benachrichtigungen */}
-
-Unter **Benachrichtigungen** legst du fest, welche **Erinnerungen zu Veranstaltungen** OpenEOS an alle Admins deiner Organisation schickt (nur Admins können das ändern, alles ist anfangs an):
-
-- **Eine Woche vorher – „Dein Fest rückt näher“:** eine Checkliste aus deinen echten Daten, jeder Punkt mit ✓ oder ✗ und einem Link an die richtige Stelle: Kassen verbunden, Drucker online und Testdruck, Bedienungen und PIN-Zettel, Produkte und Preise, Impressum und Datenschutzhinweis (wenn Shop oder QR-Bestellung genutzt werden), Betriebsart und Land, Cloud-TSE. Dazu der Hinweis, dass bis zum Verkaufsstart alles im Testbetrieb läuft.
-- **Am Vortag – „Morgen geht's los“:** ab wann echt verkauft wird, dass die Testbestellungen dann gelöscht werden, die Nummer des [Notfall-Supports](./support.md) und der Stand der Cloud-TSE.
-- **Nach dem Fest – „Danke! So lief dein Fest“:** Bestellungen, Umsatz (bei „Nur Bons“ nur Mengen) und die drei meistverkauften Produkte, ohne Testbestellungen, mit Links zu Berichten, CSV-Export und Kellnerabrechnungen.
-- **Noch nicht freigeschaltet:** 10 Tage vorher, wenn die Veranstaltung noch im Testmodus ist, mit Link zum Freischalten und der Stornofrist. So früh, dass du nach dem Buchen noch kostenlos stornieren kannst (bis 7 Tage vor Beginn); nachgeholt wird sie nur bis 8 Tage vorher.
-
-Die Mails gehen zu festen Zeiten (meist 9 Uhr) und werden nachgeholt, solange sie noch passen. Verschiebst du eine Veranstaltung auf einen anderen Tag, kommen die Erinnerungen für den neuen Termin noch einmal. Nur für dich schaltest du sie unter **Persönlich → Einstellungen → Erinnerungen zu Veranstaltungen** ab; ist dort **E-Mail-Benachrichtigungen** aus, bekommst du sie ebenfalls nicht. Auf einer eigenen Installation gibt es die Mails nur mit eingerichtetem E-Mail-Versand und ohne „Noch nicht freigeschaltet“; für Veranstaltungen im [Dauerbetrieb](./selbst-betreiben/dauerbetrieb.md#benachrichtigungen) gibt es weder Erinnerungen noch den Rückblick.
 
 ### Rechtliche Angaben {/* #rechtliche-angaben */}
 

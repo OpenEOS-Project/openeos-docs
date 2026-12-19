@@ -1,18 +1,18 @@
 ---
 sidebar_position: 19
 title: Konto, Newsletter und Löschung
-description: Konto löschen, Neuigkeiten per E-Mail abbestellen und was passiert, wenn eine Organisation gelöscht wird.
+description: Konto löschen, Newsletter abbestellen und was passiert, wenn eine Organisation gelöscht wird.
 ---
 
 # Konto, Newsletter und Löschung
 
-Hier steht, wie du dein Konto löschst, Neuigkeiten per E-Mail an- oder abbestellst, was mit den Daten passiert, wenn eine Organisation gelöscht wird, und welche Daten OpenEOS [von selbst löscht](#fristen). Die rechtlichen Grundlagen findest du in den [AGB](https://openeos.de/agb) (Ziffer 10.4 und 15.10), im [Auftragsverarbeitungsvertrag](https://openeos.de/avv) (Ziffer 10) und in der [Datenschutzerklärung](https://openeos.de/datenschutz).
+Hier steht, wie du dein Konto löschst, den Newsletter an- oder abbestellst, was mit den Daten passiert, wenn eine Organisation gelöscht wird, und welche Daten OpenEOS [von selbst löscht](#fristen). Die rechtlichen Grundlagen findest du in den [AGB](https://openeos.de/agb) (Ziffer 10.4 und 15.10), im [Auftragsverarbeitungsvertrag](https://openeos.de/avv) (Ziffer 10) und in der [Datenschutzerklärung](https://openeos.de/datenschutz).
 
-## Neuigkeiten per E-Mail {/* #newsletter */}
+## Newsletter {/* #newsletter */}
 
-Bei der Registrierung kannst du freiwillig ankreuzen, dass du gelegentlich Neuigkeiten zu OpenEOS bekommen möchtest. Im Menü unter deinem Namen unten links unter **Persönliche Einstellungen → Konto → Neuigkeiten per E-Mail** gibst du diese Einwilligung jederzeit oder widerrufst sie mit dem Schalter. Darunter siehst du, wann du eingewilligt bzw. widerrufen hast; beide Zeitpunkte speichern wir als Nachweis.
+Ob und worüber wir dir ab und zu schreiben, entscheidest du je Thema: **Neue Funktionen & Releases**, **Tipps & Ratgeber** (neue Ratgeber-Artikel und Anleitungen) und **Saison-Erinnerungen** (etwa vor der Festsaison oder zum Jahresende). Nichts davon ist vorausgewählt. Wählen kannst du bei der Registrierung, einmalig über einen Hinweis auf dem Dashboard („Nicht jetzt“ reicht, dann kommt er nicht wieder) und jederzeit im Menü unter deinem Namen unten links unter **Persönliche Einstellungen → Benachrichtigungen → Newsletter**. Dort siehst du je Thema auch, wann und wo du eingewilligt bzw. widerrufen hast; beides speichern wir als Nachweis. Ohne Konto meldest du dich auf [openeos.de/newsletter](https://openeos.de/newsletter) an und bestätigst die Anmeldung über den Link in einer E-Mail.
 
-Jede Neuigkeiten-Mail enthält außerdem einen Abmeldelink. Er führt auf eine Seite, auf der du mit **Abmelden** widerrufst – auch ohne Anmeldung. E-Mails zu deinem Konto (zum Beispiel Anmeldelinks, Rechnungen oder Löschankündigungen) bekommst du weiterhin.
+Jede Newsletter-Mail enthält außerdem einen Abmeldelink. Er führt auf eine Seite, auf der du einzelne Themen oder alles abbestellst – auch ohne Anmeldung. Mails zu deinem Konto, zur Abrechnung, zur Sicherheit, zur TSE und zu Änderungen der Rechtstexte (zum Beispiel Anmeldelinks, Rechnungen oder Löschankündigungen) sind kein Newsletter und kommen weiterhin. Welche [Erinnerungen zu Veranstaltungen](./einstellungen.md#benachrichtigungen) du bekommst, stellst du auf derselben Seite ein.
 
 ## Konto löschen {/* #konto-loeschen */}
 

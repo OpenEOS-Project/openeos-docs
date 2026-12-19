@@ -4,8 +4,6 @@ sidebar_label: Überblick
 description: Anbindungen an andere Dienste aktivieren, einrichten und wieder abschalten.
 ---
 
-import TseComingSoon from '@site/src/components/TseComingSoon';
-
 # Integrationen
 
 Über **Integrationen** bindest du OpenEOS an andere Dienste an, zum Beispiel an SumUp für Kartenzahlungen an der Kasse. Jede Integration ist zunächst aus. Du schaltest nur ein, was du wirklich brauchst.
@@ -38,11 +36,10 @@ Jede Karte im Katalog zeigt, wie es um die Integration steht:
 |---|---|
 | **Aktiv** | eingeschaltet und betriebsbereit |
 | **Inaktiv** | verfügbar, aber nicht eingeschaltet |
-| **Nicht eingerichtet** / **Wird eingerichtet** | eingeschaltet, aber noch nicht fertig, etwa eine Cloud-TSE, die noch angelegt wird |
 | **Bald verfügbar** | in Vorbereitung. Das Fenster zeigt statt **Aktivieren** einen Hinweis und **Schließen**. |
 | **Nur für Deutschland** | im Land deiner Organisation nicht verfügbar |
 | **Land fehlt** | lege zuerst das [Land deiner Organisation](../betriebsarten.md#land) fest |
-| **Nicht verfügbar** | auf diesem Server nicht eingerichtet, etwa auf einer eigenen Installation ohne Cloud-TSE |
+| **Nicht verfügbar** | auf diesem Server nicht eingerichtet |
 
 ## Verfügbare Integrationen
 
@@ -50,9 +47,8 @@ Jede Karte im Katalog zeigt, wie es um die Integration steht:
 |---|---|---|
 | [SumUp](./sumup.md) | Kartenzahlung mit SumUp-Kartenlesern an der Kasse, Online-Zahlung im Shop und bei der QR-Bestellung | verfügbar |
 | Stripe | Online-Zahlungen im Shop | Bald verfügbar |
-| [Cloud-TSE](./cloud-tse.md) | Kassensicherung nach KassenSichV – Voraussetzung für Bargeld in Deutschland | nur Deutschland; solange sie eingeführt wird, steht sie als **Bald verfügbar** im Katalog (siehe [Bald verfügbar](./cloud-tse.md#bald-verfuegbar)) |
 
-<TseComingSoon />
+Die [Cloud-TSE](./cloud-tse.md) für Bargeld in Deutschland steht nicht im Katalog: Sie kommt mit dem Kauf einer Veranstaltung und hat in der Seitenleiste einen eigenen Eintrag **Cloud-TSE** (siehe [Wo du die Cloud-TSE findest](./cloud-tse.md#seite)).
 
 ## Eigene Anbindungen {/* #eigene-anbindungen */}
 

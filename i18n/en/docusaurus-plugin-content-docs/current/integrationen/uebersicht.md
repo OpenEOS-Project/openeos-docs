@@ -4,8 +4,6 @@ sidebar_label: Overview
 description: Turn connections to other services on, set them up and switch them off again.
 ---
 
-import TseComingSoon from '@site/src/components/TseComingSoon';
-
 # Integrations
 
 **Integrations** connect OpenEOS to other services, for example SumUp for card payments at the till. Every integration starts switched off; you only turn on what you actually need.
@@ -38,11 +36,10 @@ Every card in the catalog shows the state of the integration:
 |---|---|
 | **Active** | switched on and ready |
 | **Inactive** | available, but not switched on |
-| **Not set up** / **Setting up** | switched on, but not ready yet, for example a Cloud TSE that is still being created |
 | **Coming soon** | in preparation. Instead of **Activate**, the window shows a note and **Close**. |
 | **Germany only** | not available in your organization's country |
 | **Country missing** | first set your [organization's country](../betriebsarten.md#land) |
-| **Not available** | not set up on this server, for example on a self-hosted installation without a Cloud TSE |
+| **Not available** | not set up on this server |
 
 ## Available integrations
 
@@ -50,9 +47,8 @@ Every card in the catalog shows the state of the integration:
 |---|---|---|
 | [SumUp](./sumup.md) | Card payment with SumUp card readers at the till, online payment in the shop and for QR ordering | available |
 | Stripe | Online payments in the shop | Coming soon |
-| [Cloud TSE](./cloud-tse.md) | Fiscal security under the German KassenSichV – required for cash in Germany | Germany only; while it is being rolled out, the catalog lists it as **Coming soon** (see [Coming soon](./cloud-tse.md#bald-verfuegbar)) |
 
-<TseComingSoon />
+The [Cloud TSE](./cloud-tse.md) for cash in Germany is not in the catalog: it comes with buying an event and has its own **Cloud TSE** entry in the sidebar (see [Where to find the Cloud TSE](./cloud-tse.md#seite)).
 
 ## Your own connections {/* #eigene-anbindungen */}
 

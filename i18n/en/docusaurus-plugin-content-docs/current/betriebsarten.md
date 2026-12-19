@@ -12,7 +12,7 @@ Every organization works in one of three **operating modes** (Betriebsarten). Th
 
 Not to be confused with a device's **service mode** (Counter or Table Service), see [Devices](./geraete.md#betriebsmodus).
 
-The German names in the app are „Nur Bons“ (Orders only), „Bargeldlos“ (Cashless), „Alle Funktionen“ (All features) and „Alle Funktionen (Bestand)“ (All features, existing).
+The German names in the app are „Nur Bons“ (Orders only), „Bargeldlos“ (Cashless) and „Alle Funktionen“ (All features). Until 19 December 2026 there was also „Alle Funktionen (Bestand)“ (All features, existing).
 
 :::note[Not tax advice]
 We describe how OpenEOS works technically and what we know about the rules. This is not tax advice. Check the rules for your club yourself or with your tax advisor.
@@ -26,7 +26,7 @@ We describe how OpenEOS works technically and what we know about the rules. This
 | **Cashless** (Bargeldlos) | All features with card payments (SumUp) and online prepayment. There is no cash in OpenEOS. | Card and online |
 | **All features** (Alle Funktionen) | Cash, card and online payment. | Cash, card and online – cash in Germany only with an active [cloud TSE](./integrationen/cloud-tse.md) |
 
-New organizations start in **All features** – also in Germany. Organizations that existed before the operating modes keep running as **All features (existing)** until they pick a mode. More under [Existing organizations](#bestand).
+New organizations start in **All features** – also in Germany. The former special status **All features (existing)** no longer exists since 19 December 2026; what this means for older organizations is described under [Existing organizations](#bestand).
 
 ## What works in which mode {/* #vergleich */}
 
@@ -127,7 +127,7 @@ In **All features** the till accepts cash, card and online payments: cash is the
 - **In Germany** you can choose “All features” at any time, also without an active TSE. The till only accepts cash with an active, certified **cloud TSE**, though. Without a TSE you take card (SumUp or external terminal) and online payments; the settings then show the notice “Cash comes with the cloud TSE”. You add the TSE explicitly when you buy an event (*With cloud TSE?* – “No” is preselected; without a yes there is no TSE and no surcharge); OpenEOS then switches it on at activation and sets it up for the first event day – see [Cloud TSE](./integrationen/cloud-tse.md#automatisch). The card then shows *The cloud TSE will be set up automatically on …*, and cash works from that day on. Once the TSE is active, “Cashless” automatically becomes “All features”. If the TSE is no longer active later on, the till stops accepting cash – the server checks this on every cash payment – and OpenEOS shows you a notice. In test mode you try the till with “Cash (test)” and “Card (test)”, see [Test payments in test mode](#testzahlungen).
 - **In all other countries** you can choose “All features” without a TSE. Which rules apply there is described under [Austria, Switzerland and other countries](#andere-laender).
 
-Only “All features” also offers [tokens](./wertmarken.md): selling tokens, accepting them as payment and buying them back. Because accepting tokens “instead of money” is a till function, the same rule as for cash applies in Germany: only with an active Cloud TSE – also in **All features (existing)**. Outside Germany tokens work like cash, also without a TSE.
+Only “All features” also offers [tokens](./wertmarken.md): selling tokens, accepting them as payment and buying them back. Because accepting tokens “instead of money” is a till function, the same rule as for cash applies in Germany: only with an active Cloud TSE. Outside Germany tokens work like cash, also without a TSE.
 
 ## Test payments in test mode {/* #testzahlungen */}
 
@@ -174,7 +174,7 @@ Background: a web shop without payment on site does not need a TSE – but only 
 In Germany, an electronic till that can accept cash needs a certified TSE (technical security system). According to the German Federal Ministry of Finance, it is enough that your club can switch cash on itself – whether it actually does so makes no difference.
 :::
 
-That is why OpenEOS only allows cash in Germany with an active TSE, in every operating mode (except the [existing status](#bestand) until you pick a mode). Without a TSE you take card and online payments in **All features** or **Cashless**, or you work in **Orders only** without any payments. Your club cannot switch cash on itself without a TSE: in “All features” too, the till only accepts cash once the TSE is set up, and the server checks this on every cash payment. In test mode there is no cash without a TSE either, only the simulation “Cash (test)” (see [Test payments](#testzahlungen)). You can therefore switch between the operating modes yourself at any time – it makes no difference to the TSE question.
+That is why OpenEOS only allows cash in Germany with an active TSE, in every operating mode. Without a TSE you take card and online payments in **All features** or **Cashless**, or you work in **Orders only** without any payments. Your club cannot switch cash on itself without a TSE: in “All features” too, the till only accepts cash once the TSE is set up, and the server checks this on every cash payment. In test mode there is no cash without a TSE either, only the simulation “Cash (test)” (see [Test payments](#testzahlungen)). You can therefore switch between the operating modes yourself at any time – it makes no difference to the TSE question.
 
 According to the ministry, ordering systems without a till module are not covered by § 146a AO. You can only do without a TSE, however, if your club cannot switch cash on itself and this is proven in the procedure documentation (Verfahrensdokumentation), for example by a [certificate from the manufacturer](#bescheinigung). For "Cashless" the [conditions above](#bargeldlos-bedingungen) apply as well. You'll find a [procedure documentation template](./verfahrensdokumentation.md) in this manual. In individual cases your tax office decides; if you are unsure, talk to your tax advisor.
 
@@ -184,7 +184,7 @@ How to set up the TSE, what is on the receipt and what happens during an outage 
 
 1. Open **Settings → Organization → Operating mode**.
 2. Choose the new operating mode and tap **Switch to “…”**.
-3. Read the confirmation: it shows what the switch changes. Confirm with **Switch**. If your organization in Germany still runs as “All features (existing)” without a TSE, any choice ends cash without a TSE – even if you confirm “All features”. Then tick the checkbox first and confirm with **Switch for good** (when confirming “All features”, with **Confirm**).
+3. Read the confirmation: it shows what the switch changes. Confirm with **Switch**.
 
 ![Settings → Organization → Operating mode](/img/screens/en/settings-operating-mode.png)
 
@@ -196,11 +196,11 @@ Our support can also switch the operating mode, for example at your request. Sup
 
 ### History {/* #verlauf */}
 
-Below the selection you see since when the current mode applies, and below that the **History**: every switch with its time, the person who made it and the old and new mode (for example “All features (existing) → Cashless”). Switches by our support are listed as “OpenEOS-Support” with the reason. Nobody can edit the history. This lets you show which mode applied when.
+Below the selection you see since when the current mode applies, and below that the **History**: every switch with its time, the person who made it and the old and new mode (for example “All features → Cashless”). Switches by our support are listed as “OpenEOS-Support” with the reason. Nobody can edit the history. This lets you show which mode applied when.
 
 ## Manufacturer's certificate {/* #bescheinigung */}
 
-As long as OpenEOS cannot record cash for your organization in Germany, admins find the **Download certificate** button under **Settings → Organization → Operating mode**: in **Orders only**, in **Cashless** and in **All features** without an active TSE (not in the existing status). The manufacturer's certificate is a PDF (in German) for your procedure documentation. It confirms that cash cannot be recorded in your organization and is only possible in OpenEOS with an active certified TSE, and it contains the history of operating modes. It also states that [test payments](#testzahlungen) are simulations without money.
+As long as OpenEOS cannot record cash for your organization in Germany, admins find the **Download certificate** button under **Settings → Organization → Operating mode**: in **Orders only**, in **Cashless** and in **All features** without an active TSE. The manufacturer's certificate is a PDF (in German) for your procedure documentation. It confirms that cash cannot be recorded in your organization and is only possible in OpenEOS with an active certified TSE, and it contains the history of operating modes. It also states that [test payments](#testzahlungen) are simulations without money.
 
 In “All features” the certificate only covers the period without an active TSE: from the activation of the TSE on, cash payments are recorded TSE-secured.
 
@@ -211,7 +211,7 @@ Add the certificate to your [procedure documentation](./verfahrensdokumentation.
 Every organization in OpenEOS has a **country**. It is required, because it decides which till rules apply – in Germany, for example, that cash needs a TSE.
 
 - **New organizations** choose the country when [registering](./registrierung-login.md) or under **New organization**. Germany, Austria and Switzerland are at the top of the list, followed by all other countries.
-- **Existing organizations without a country** are asked once, in the [dashboard](./dashboard.md) and in the settings. An admin picks the country and confirms.
+- **Existing organizations without a country:** when an admin signs in, OpenEOS asks once for the country – in a window that only closes once a country is chosen (signing out always works). The admin picks the country and confirms with **Set “…”**. Other members are not interrupted. Until the country is set, the rules [outside Germany](#andere-laender) apply, and **Settings → Organization → Operating mode** shows a notice as well.
 
 You set the country **once**. Afterwards only our support can change it, with a reason. That way it stays traceable which rule applied when. Under **Settings → Organization → Contact** you see the country read-only.
 
@@ -222,21 +222,17 @@ You set the country **once**. Afterwards only our support can change it, with a 
 | Orders only | available | available |
 | Cashless | available | available |
 | All features | available – card and online; cash only with the cloud TSE | available |
-| All features (existing) | stays until you pick a mode or choose “with cloud TSE” when activating an event | – |
 
 For “Orders only”, “Cashless” and “All features” without a TSE you get the [manufacturer's certificate](#bescheinigung). New organizations start in “All features”.
 
-## Existing organizations: All features (existing) {/* #bestand */}
+## Existing organizations: “existing” status ends {/* #bestand */}
 
-Organizations that existed before the operating modes (November 2026) keep working as **All features (existing)** as before – also in Germany and also without a TSE – until you pick a mode. Nobody switches your organization automatically in the middle of the season.
+Organizations that existed before the operating modes (November 2026) temporarily ran as **All features (existing)** – in Germany with cash even without a TSE. This special status no longer exists since **19 December 2026**. Since then the same rules apply to all organizations:
 
-If your organization is in Germany, a notice in the dashboard and in the settings explains the TSE requirement and asks you to confirm the country and pick an operating mode. When you activate an event, the payment dialog asks *With cloud TSE (legally compliant cash)?* – with **Yes** your operating mode becomes “All features” and the cloud TSE is set up automatically; with **No** nothing changes. Whether you record cash in OpenEOS without a TSE until then is your own responsibility; ideally check with your tax advisor.
-
-:::warning[In Germany without a TSE, no way back to the existing status]
-If you pick an operating mode in Germany without an active TSE, the existing status ends – even if you confirm “All features”. The till then only accepts cash again with an active TSE; card and online keep working. You can choose “All features” itself again at any time. Our support cannot restore the existing status either.
-:::
-
-Outside Germany and with an active TSE, choosing it explicitly (**Confirm “All features”**, then **Confirm**) changes nothing about the features; only the “(existing)” label disappears.
+- Your operating mode stays **All features**; only the “(existing)” label disappears. The [history](#verlauf) shows an entry “All features (existing) → All features”.
+- **In Germany** the till only accepts cash with an active [cloud TSE](./integrationen/cloud-tse.md). Card and online keep working without a TSE. Add the cloud TSE when you buy your next event (*With cloud TSE*), or choose [Cashless](#bargeldlos) or [Orders only](#nur-bons).
+- **Outside Germany** nothing changes.
+- **Without a country on file**, OpenEOS asks an admin once for the country at the next sign-in (see [Country of the organization](#land)). Until then the rules outside Germany apply.
 
 If you had already changed something before, OpenEOS carried it over: the former cashless mode and “Germany without cash” became **Cashless**, “Order only” became **Orders only**. The history shows an entry “Umstellung auf Betriebsarten” (switch to operating modes) for this.
 
@@ -262,7 +258,7 @@ Many countries have their own rules for tills (e.g. Italy, France, Poland, Czech
 
 ## Self-hosted {/* #selbst-betreiben */}
 
-If you run OpenEOS [yourself](./selbst-betreiben/intro.md), you are the operator of the system. Since December 2026 new organizations start there like hosted ones in **All features**: in Germany the till accepts no cash without an active TSE. The OpenEOS cloud TSE is not available there – without your own TSE, use **Cashless** or **Orders only**. Organizations created before keep running as “All features (existing)”, but now see the TSE notice. Only the operator can deliberately allow cash without a TSE with `ALLOW_CASH_WITHOUT_TSE=true` – which violates § 146a AO in Germany (see [Cash and TSE](./selbst-betreiben/gehostet-oder-selbst.md#bargeld-und-tse)). The manufacturer's certificate does not exist there. A country that has been set is changed there not by our support but by the account from the first-run setup (see [First-run setup](./selbst-betreiben/ersteinrichtung.md#country-and-operating-mode)).
+If you run OpenEOS [yourself](./selbst-betreiben/intro.md), you are the operator of the system. Since December 2026 new organizations start there like hosted ones in **All features**: in Germany the till accepts no cash without an active TSE. The OpenEOS cloud TSE is not available there – without your own TSE, use **Cashless** or **Orders only**. Since 19 December 2026 this also applies to organizations that ran as “All features (existing)” before (see [upgrade note](./selbst-betreiben/gehostet-oder-selbst.md#ende-bestand)). Only the operator can deliberately allow cash without a TSE with `ALLOW_CASH_WITHOUT_TSE=true` – which violates § 146a AO in Germany (see [Cash and TSE](./selbst-betreiben/gehostet-oder-selbst.md#bargeld-und-tse)). The manufacturer's certificate does not exist there. A country that has been set is changed there not by our support but by the account from the first-run setup (see [First-run setup](./selbst-betreiben/ersteinrichtung.md#country-and-operating-mode)).
 
 ## See also
 

@@ -29,12 +29,16 @@ Alles, was der Assistent mit dem Sprachmodell erzeugt, trägt bis zur Übernahme
 
 ## Einschalten
 
-1. Öffne **Einstellungen → Organisation → Assistent**.
-2. Schalte **Assistent-Funktionen** ein.
+Der Assistent ist ausgeschaltet, bis ein Admin ihn einschaltet. Das geht mit einem Klick direkt dort, wo du ihn brauchst – oder in den Einstellungen:
 
-Ein- und ausschalten können nur **Admins** der Organisation; der Schalter wird im Protokoll festgehalten. Danach sehen alle, die Produkte bearbeiten dürfen, auf der Produktseite im Fenster **Importieren** den Reiter **Speisekarte** (neben **CSV**) und im Produktformular den Knopf **Vorschlag**.
+- **Produktseite:** Über der Produktliste (auch in der leeren Liste) steht „Speisekarte importieren? Mit den Assistent-Funktionen wird aus Foto, PDF oder Text ein Vorschlag für Kategorien und Produkte.“ mit dem Knopf **Einschalten**.
+- **Importieren:** Im Fenster **Importieren** gibt es den Reiter **Speisekarte** auch bei ausgeschaltetem Assistenten. Er erklärt kurz, was der Import macht, und bietet **Einschalten** an; danach kannst du sofort Fotos, PDF oder Text einlesen.
+- **Produktformular:** Unter dem Icon-Feld weist eine kleine Zeile auf die Icon-Vorschläge hin, ebenfalls mit **Einschalten**.
+- **Einstellungen:** Unter **Einstellungen → Organisation → Assistent** schaltest du **Assistent-Funktionen** ein oder wieder aus.
 
-Solange der Assistent aus ist, bietet **Importieren** nur den CSV-Import. Admins sehen auf der Produktseite dann den Hinweis „Speisekarte importieren? Schalte dafür die Assistent-Funktionen ein.“ mit dem Link **Zu den Einstellungen**.
+Neben jedem **Einschalten** steht in einem Satz, dass die Inhalte (Speisekarten, Produktnamen) an den Anbieter des Sprachmodells gehen, mit Link zur Datenschutzerklärung (siehe [Datenschutz](#datenschutz)). Ein- und ausschalten können nur **Admins** der Organisation; jeder Wechsel wird im Protokoll festgehalten, egal wo du ihn auslöst. Andere Mitglieder sehen an diesen Stellen statt des Knopfs „Frag eine Admin-Person deiner Organisation, ob sie die Assistent-Funktionen einschaltet.“
+
+Ist der Assistent an, sehen alle, die Produkte bearbeiten dürfen, im Fenster **Importieren** den Reiter **Speisekarte** (neben **CSV**) und im Produktformular den Knopf **Vorschlag**; die Hinweise zum Einschalten verschwinden. Ist auf dem Server kein Anbieter eingerichtet (siehe unten), erscheinen sie gar nicht.
 
 ![Einstellungen – Assistent mit Tageskontingent](/img/screens/de/settings-assistant.png)
 

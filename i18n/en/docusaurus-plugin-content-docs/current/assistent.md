@@ -29,12 +29,16 @@ Nothing is applied on its own: products are only created when you tap **Create �
 
 ## Switching it on
 
-1. Open **Settings → Organization → Assistant**.
-2. Switch on **Assistant features**.
+The assistant is off until an admin switches it on. That takes one click right where you need it – or in the settings:
 
-Only **admins** of the organization can switch it on or off; the change is recorded in the audit log. Afterwards everyone who may edit products sees the **Menu** tab (next to **CSV**) in the **Import** window on the products page and the **Suggest** button in the product form.
+- **Products page:** above the product list (also in the empty list) you see "Import a menu? With the assistant features, a photo, PDF or text becomes a suggestion for categories and products." with the button **Turn on**.
+- **Import:** the **Import** window shows the **Menu** tab even while the assistant is off. It briefly explains what the import does and offers **Turn on**; afterwards you can read in photos, a PDF or text right away.
+- **Product form:** below the icon field a short line points to the icon suggestions, also with **Turn on**.
+- **Settings:** under **Settings → Organization → Assistant** you switch **Assistant features** on or off again.
 
-While the assistant is off, **Import** only offers the CSV import. Admins then see the note "Want to import a menu? Switch on the assistant features first." with the link **Go to settings** on the products page.
+Next to every **Turn on** one sentence says that the content (menus, product names) is sent to the provider of the language model, with a link to the privacy policy (see [Privacy](#privacy)). Only **admins** of the organization can switch it on or off; every change is recorded in the audit log, wherever you trigger it. Other members see "Ask an admin of your organization to turn on the assistant features." instead of the button.
+
+Once the assistant is on, everyone who may edit products sees the **Menu** tab (next to **CSV**) in the **Import** window and the **Suggest** button in the product form; the hints for switching it on disappear. If no provider is configured on the server (see below), they do not appear at all.
 
 ![Settings – assistant with daily quota](/img/screens/en/settings-assistant.png)
 

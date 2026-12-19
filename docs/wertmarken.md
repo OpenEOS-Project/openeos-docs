@@ -12,7 +12,7 @@ Viele Vereine verkaufen an einer Zentralkasse **Wertmarken** und die Gäste beza
 <TseComingSoon />
 
 :::info[Nur in „Alle Funktionen“, in Deutschland nur mit Cloud-TSE]
-Wer Marken „an Geldes statt“ annimmt, hat eine Kassenfunktion – wie bei Bargeld (AEAO zu § 146a Nr. 1.2). Wertmarken gibt es deshalb nur in der [Betriebsart](./betriebsarten.md) **Alle Funktionen** und in Deutschland nur mit aktiver [Cloud-TSE](./integrationen/cloud-tse.md). Das gilt auch für **Alle Funktionen (Bestand)**: ohne aktive TSE keine Wertmarken. In **Bargeldlos** und **Nur Bons** weist der Server Verkauf, Annahme und Rücktausch ab, egal von welcher Kasse der Vorgang kommt. Außerhalb Deutschlands gehen Wertmarken in „Alle Funktionen“ wie Bargeld auch ohne TSE.
+Wer Marken „an Geldes statt“ annimmt, hat eine Kassenfunktion – wie bei Bargeld (AEAO zu § 146a Nr. 1.2). Wertmarken gibt es deshalb nur in der [Betriebsart](./betriebsarten.md) **Alle Funktionen** und in Deutschland nur mit aktiver [Cloud-TSE](./integrationen/cloud-tse.md). In **Bargeldlos** und **Nur Bons** weist der Server Verkauf, Annahme und Rücktausch ab, egal von welcher Kasse der Vorgang kommt. Außerhalb Deutschlands gehen Wertmarken in „Alle Funktionen“ wie Bargeld auch ohne TSE.
 :::
 
 :::note[Keine Steuerberatung]

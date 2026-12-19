@@ -19,7 +19,7 @@ The cloud TSE is only available for organizations in Germany. In other countries
 
 The Cloud TSE has its own entry **Cloud TSE** in the sidebar, in the **Organization** group right below **Legal**. It is no longer listed in the catalog under **Integrations**, and there is no switch to activate it: the Cloud TSE comes with buying an event (see [Add it when you buy an event](#automatisch)).
 
-**Administrators** of organizations in **Germany** in the operating mode **All features** – including **All features (existing)** – see the entry. If your organization has had a TSE before, it stays after a change of the operating mode, so you can still get to the exports. Members don't see it.
+**Administrators** of organizations in **Germany** in the operating mode **All features** see the entry. If your organization has had a TSE before, it stays after a change of the operating mode, so you can still get to the exports. Members don't see it.
 
 Old links to the previous page under **Integrations**, for example from an email, lead to the new page automatically.
 
@@ -38,7 +38,6 @@ The OpenEOS Cloud TSE is only available in the hosted version. On a [self-hosted
 
 You add the cloud TSE explicitly when you buy an event: in the operating mode **All features** the payment dialog asks *With cloud TSE (legally compliant cash)?* – **No, without cloud TSE** is preselected. Only with **Yes, with cloud TSE** does OpenEOS switch the Cloud TSE on for your organization by itself on activation (paid or waived by support); afterwards the **Cloud TSE** page says *Switched on automatically when you bought “…”*. Without a yes there is no TSE and no surcharge – your tills take card and online payments, but no cash. The TSE itself is set up for the first event day (see [Setup](#einrichtung)) – right away if the event is already running.
 
-- **All features (existing):** the same question. With **Yes** your operating mode becomes **All features** on activation and the TSE follows automatically. With **No** nothing changes.
 - **Cashless:** you can switch to **All features** at any time. If an event you bought **with the cloud TSE** is coming up, OpenEOS switches the Cloud TSE on by itself (see [Operating modes](../betriebsarten.md#alle-funktionen)).
 - **Orders only** and organizations outside Germany do not get a TSE.
 

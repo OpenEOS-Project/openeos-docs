@@ -78,6 +78,13 @@ migrations cannot easily be undone.
 Do not update during a running event: with a single instance, tills
 briefly lose their connection.
 
+:::warning[Updating to the version of 19 December 2026]
+This update ends “All features (existing)”. Organizations in Germany without
+a TSE no longer accept cash afterwards, unless you deliberately allow it with
+`ALLOW_CASH_WITHOUT_TSE=true`. Read the
+[upgrade note](./gehostet-oder-selbst.md#ende-bestand) first.
+:::
+
 ### Pinning a version (optional) {/* #stand-festnageln */}
 
 With `:latest`, every `docker compose pull` fetches the newest build. Instead

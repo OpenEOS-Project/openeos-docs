@@ -8,7 +8,7 @@ description: Record change money, cash deposits, skimming and cash counts at the
 The cash book records how much **cash** is in your till: the change money at the start, money that is added or taken to the safe, and the count at the end. Like a sale, every entry is its own receipt; with an active [Cloud TSE](./integrationen/cloud-tse.md) the TSE signs it. This way the cash balance in the [cash point closing](./kassen-nachschau.md#abschluss) matches what is really in the drawer.
 
 :::info[Only with cash]
-The cash book is only available if your organization may accept cash: in the [operating mode](./betriebsarten.md) **All features** (in Germany with an active Cloud TSE) or **All features (existing)**. In the modes **Cashless** and **Orders only** the menu item is hidden.
+The cash book is only available if your organization may accept cash: in the [operating mode](./betriebsarten.md) **All features** (in Germany with an active Cloud TSE). In the modes **Cashless** and **Orders only** the menu item is hidden.
 :::
 
 ## At the till {/* #kasse */}

@@ -51,7 +51,7 @@ An der Kasse hat jedes Produkt ein kleines Bild in der Kachel. Dafür gibt es zw
 - **Produkt-Icon wählen** — öffnet die Auswahl mit farbigen Produktbildern: Bier, Radler, Wein und Schorlen, Softdrinks als Glas oder Flasche, Wurst, Steak, Burger, Pommes, Crêpes und mehr. Ohne Suche stehen sie nach Getränken und Speisen geordnet; die Suche findet sie mit deutschen oder englischen Begriffen, zum Beispiel „Pils“, „Bratwurst“ oder „fries“.
 - **Bild hochladen** — ein Foto des Produkts. Es füllt die Fläche des Icons aus.
 
-Ist der [Assistent](./assistent.md) eingeschaltet, steht neben dem Icon-Feld zusätzlich **Vorschlag**: Gib zuerst den Namen ein, dann zeigt OpenEOS bis zu drei passende Produkt-Icons, die du antippst.
+Ist der [Assistent](./assistent.md) eingeschaltet, steht neben dem Icon-Feld zusätzlich **Vorschlag**: Gib zuerst den Namen ein, dann zeigt OpenEOS bis zu drei passende Produkt-Icons, die du antippst. Ist er aus, weist eine kleine Zeile unter dem Icon-Feld auf die Vorschläge hin; Admins schalten ihn dort mit **Einschalten** ein.
 
 ![Icon-Vorschlag im Produktformular](/img/screens/de/product-icon-suggestion.png)
 
@@ -87,7 +87,7 @@ Führe Bestände vor allem für Produkte, bei denen die Stückzahl wichtig ist (
 
 ## Produkte importieren
 
-Statt jedes Produkt einzeln anzulegen, öffnest du über das Symbol **Importieren** den Dialog **Produkte importieren**. Er hat zwei Reiter: **Speisekarte** (Fotos, PDF oder Text, siehe [unten](#aus-speisekarte-importieren)) und **CSV**. Ist der [Assistent](./assistent.md) aus, gibt es nur den Reiter **CSV**.
+Statt jedes Produkt einzeln anzulegen, öffnest du über das Symbol **Importieren** den Dialog **Produkte importieren**. Er hat zwei Reiter: **Speisekarte** (Fotos, PDF oder Text, siehe [unten](#aus-speisekarte-importieren)) und **CSV**. Ist der [Assistent](./assistent.md) aus, zeigt der Reiter **Speisekarte** stattdessen, was der Import macht, und Admins schalten den Assistenten dort mit **Einschalten** ein. Ist auf dem Server kein Assistent eingerichtet, gibt es nur den Reiter **CSV**.
 
 Im Reiter **CSV**:
 
@@ -116,7 +116,7 @@ Kategorien mit gleichem Namen (auf derselben Ebene) werden zusammengeführt, ebe
 
 ## Aus Speisekarte importieren
 
-Hast du deine Speisekarte schon – als Aushang, Flyer oder PDF –, musst du sie nicht abtippen. Im Reiter **Speisekarte** liest OpenEOS sie ein und macht daraus einen Vorschlag für Kategorien und Produkte, den du prüfst und dann in einem Schritt anlegst. Diese Funktion gehört zum [Assistenten](./assistent.md); ein Admin schaltet ihn unter **Einstellungen → Organisation → Assistent** ein. Solange er aus ist, sehen Admins über der Produktliste den Hinweis *Speisekarte importieren? Schalte dafür die Assistent-Funktionen ein.* mit dem Link **Zu den Einstellungen**.
+Hast du deine Speisekarte schon – als Aushang, Flyer oder PDF –, musst du sie nicht abtippen. Im Reiter **Speisekarte** liest OpenEOS sie ein und macht daraus einen Vorschlag für Kategorien und Produkte, den du prüfst und dann in einem Schritt anlegst. Diese Funktion gehört zum [Assistenten](./assistent.md); ein Admin schaltet ihn mit einem Klick ein. Solange er aus ist, steht über der Produktliste *Speisekarte importieren? Mit den Assistent-Funktionen wird aus Foto, PDF oder Text ein Vorschlag für Kategorien und Produkte.* – Admins tippen dort auf **Einschalten**, andere Mitglieder bitten eine Admin-Person darum (siehe [Einschalten](./assistent.md#einschalten)).
 
 :::info[Vorschläge können Fehler enthalten]
 Der Vorschlag ist ein Entwurf. Preis, Steuersatz oder Kategorie können danebenliegen – prüfe die Tabelle, bevor du anlegst. Es wird nichts angelegt, was du nicht ausgewählt hast.

@@ -83,7 +83,7 @@ Unter **Betriebsart** wählst du, wie deine Organisation arbeitet: **Nur Bons**,
 
 ### Assistent
 
-Unter **Assistent** schaltest du die **Assistent-Funktionen** ein oder aus (nur Admins): Speisekarte importieren und Icon-Vorschläge. Darunter siehst du das Tageskontingent. Was der Assistent kann und was mit deinen Daten passiert, steht unter [Assistent](./assistent.md).
+Unter **Assistent** schaltest du die **Assistent-Funktionen** ein oder aus (nur Admins): Speisekarte importieren und Icon-Vorschläge. Einschalten kannst du sie auch direkt auf der Produktseite, im Fenster **Importieren** und im Produktformular (siehe [Einschalten](./assistent.md#einschalten)). Darunter siehst du das Tageskontingent. Was der Assistent kann und was mit deinen Daten passiert, steht unter [Assistent](./assistent.md).
 
 ### Zugänge
 

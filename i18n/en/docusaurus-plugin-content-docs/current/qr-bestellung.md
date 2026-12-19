@@ -58,7 +58,7 @@ The QR code contains a random token, not the table number. Someone at table A07 
 ## 4. Print table cards {/* #drucken */}
 
 1. Under **Tables → QR codes**, click **Open print sheet**.
-2. Check the cards: the table number in large letters, the QR code below, the name of the event or your club at the top and "Scan · Order · Pay" at the bottom.
+2. Check the cards: the table number in large letters, the QR code below, the name of the event or your club at the top and "Scan · Order · Pay" at the bottom. At the very bottom there is a small "POS: OpenEOS · openeos.de".
 3. Click **Print / PDF**. One A4 sheet holds four A6 cards. In the print dialog you can also choose **Save as PDF**.
 4. Cut the cards along the dashed lines and put them on the tables.
 5. Scan one card with your own phone before the event starts.

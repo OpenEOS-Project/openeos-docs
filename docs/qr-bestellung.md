@@ -58,7 +58,7 @@ Im QR-Code steckt ein zufälliges Kürzel, nicht die Tischnummer. Wer an Tisch A
 ## 4. Tischkarten drucken {/* #drucken */}
 
 1. Klicke unter **Tische → QR-Codes** auf **Druckbogen öffnen**.
-2. Prüf die Karten: Tischnummer groß, darunter der QR-Code, oben der Name der Veranstaltung bzw. deines Vereins und unten „Scannen · Bestellen · Bezahlen“.
+2. Prüf die Karten: Tischnummer groß, darunter der QR-Code, oben der Name der Veranstaltung bzw. deines Vereins und unten „Scannen · Bestellen · Bezahlen“. Ganz unten steht klein „Kasse: OpenEOS · openeos.de“.
 3. Klicke auf **Drucken / PDF**. Ein A4-Blatt trägt vier Karten im Format A6. Im Druckdialog kannst du auch **Als PDF speichern** wählen.
 4. Schneid die Karten an den gestrichelten Linien aus und stell sie auf die Tische.
 5. Scann eine Karte mit dem eigenen Handy, bevor das Fest losgeht.

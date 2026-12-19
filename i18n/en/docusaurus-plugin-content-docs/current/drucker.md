@@ -279,6 +279,10 @@ While a ticket type is switched off, it reads **These tickets are not printed au
 
 **Save** applies the settings of a ticket type.
 
+### OpenEOS note on the receipt {/* #openeos-hinweis */}
+
+As the last line, OpenEOS prints a small “Kasse: OpenEOS - openeos.de” on receipts for guests: receipt, refund receipt, deposit and token receipts and the [hospitality receipt](./bewirtungsbeleg.md) – also with your own template. The printed receipt belongs to your club: in the **Receipt** card switch off **Print OpenEOS note on the receipt** and click **Save**; the line then disappears from all printed receipts. The preview under **Templates** shows whether it is printed. Kitchen and order tickets never carry the note. The digital receipt (link, PDF and email), the table cards and the customer display always show it.
+
 ![Printers – Print Workflows](/img/screens/en/printers-workflows.png)
 
 ## If something does not work

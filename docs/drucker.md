@@ -281,6 +281,10 @@ Ist eine Bon-Art ausgeschaltet, steht dort **Diese Bons werden nicht automatisch
 
 Mit **Speichern** übernimmst du die Einstellungen einer Bon-Art.
 
+### OpenEOS-Hinweis auf dem Bon {/* #openeos-hinweis */}
+
+Als letzte Zeile druckt OpenEOS klein „Kasse: OpenEOS - openeos.de“ auf Belege an Gäste: Kassenbon, Gegenbeleg, Pfand- und Wertmarkenbeleg sowie [Bewirtungsbeleg](./bewirtungsbeleg.md) – auch mit einer eigenen Vorlage. Der gedruckte Bon gehört deinem Verein: In der Karte **Kassenbon** schaltest du **OpenEOS-Hinweis auf dem Bon drucken** aus und tippst auf **Speichern**; dann fehlt die Zeile auf allen gedruckten Belegen. Die Vorschau unter **Vorlagen** zeigt, ob sie gedruckt wird. Küchen- und Bestellbons tragen den Hinweis nie. Auf dem digitalen Beleg (Link, PDF und Mail), auf den Tischkarten und auf der Kundenanzeige steht er immer.
+
 ![Drucker – Bon-Workflows](/img/screens/de/printers-workflows.png)
 
 ## Wenn etwas nicht klappt

@@ -167,8 +167,9 @@ EOF
 ```
 
 :::tip[Pinning a version]
-With `:latest`, every `docker compose pull` fetches the newest build. How to
-stay on a specific build instead is described under
+With `:latest`, every `docker compose pull` fetches the newest release. Every
+release also has a date tag such as `:2026.12.21`. How to stay on one instead
+is described under
 [Operation → Pinning a version](./betrieb.md#stand-festnageln).
 :::
 

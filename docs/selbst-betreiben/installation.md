@@ -168,8 +168,9 @@ EOF
 ```
 
 :::tip[Einen Stand festnageln]
-`:latest` holt bei jedem `docker compose pull` den neuesten Stand. Wie du
-stattdessen eine bestimmte Version festhältst, steht unter
+`:latest` holt bei jedem `docker compose pull` den neuesten Stand. Jede
+Veröffentlichung hat außerdem einen Datums-Tag wie `:2026.12.21`. Wie du
+stattdessen einen Stand festhältst, steht unter
 [Betrieb → Einen Stand festnageln](./betrieb.md#stand-festnageln).
 :::
 

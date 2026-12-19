@@ -87,16 +87,51 @@ a TSE no longer accept cash afterwards, unless you deliberately allow it with
 
 ### Pinning a version (optional) {/* #stand-festnageln */}
 
-With `:latest`, every `docker compose pull` fetches the newest build. Instead
-of `:latest` you can pin a specific build: every image is also tagged with the
-short commit hash, e.g. `ghcr.io/openeos-project/openeos-api:<hash>`. You find
-the hashes on GitHub in the `main` branch of the respective repository.
-Alternatively, pin the digest (`…@sha256:…`). Version numbers such as `:2.0`
-are not available as tags.
+With `:latest`, every `docker compose pull` fetches the newest release. OpenEOS
+ships as a rolling release – there are no version numbers like 2.0 any more
+since 18 December 2026. Instead, every release is named after its day: besides
+`:latest`, the images carry a date tag `:YYYY.MM.DD`, e.g.
+`ghcr.io/openeos-project/openeos-api:2026.12.21`. A second release on the same
+day is tagged `:2026.12.21.2` (then `.3` and so on). For every date tag there is
+a GitHub release `v2026.12.21` with notes on what changed.
 
-Take API, dashboard (`openeos-web`) and shop each from `main` on the same day
-so that they match. Updating then means deliberately changing the tags in
-`docker-compose.yml`, followed by `pull` and `up -d` as above.
+You find the newest tag
+- under [Releases of openeos-api](https://github.com/OpenEOS-Project/openeos-api/releases)
+  or
+- on the image's package page, e.g.
+  [openeos-api](https://github.com/OpenEOS-Project/openeos-api/pkgs/container/openeos-api)
+  (for dashboard and shop: `openeos-web` and `openeos-shop`).
+
+Put the tag into `docker-compose.yml` instead of `:latest`. Use the same date
+tag for API, dashboard (`openeos-web`) and shop so that they match:
+
+```yaml
+  api:
+    image: ghcr.io/openeos-project/openeos-api:2026.12.21
+  # …
+  web:
+    image: ghcr.io/openeos-project/openeos-web:2026.12.21
+  # …
+  shop:
+    image: ghcr.io/openeos-project/openeos-shop:2026.12.21
+```
+
+If a tag only exists for some of them (only the API was released that day, for
+example), use the newest earlier tag for the others.
+
+Updating then means:
+
+1. Read the release notes of every release between yours and the new one.
+2. **Back up the database** (see [Backups](#backups)).
+3. Change the tags in `docker-compose.yml`, then `pull` and `up -d` as above.
+
+Which release is running is shown by `/api/health` in the `version` field and
+in the dashboard under **Settings → About OpenEOS**.
+
+For exact pinning, every image is also tagged with the short commit hash
+(`…/openeos-api:<hash>`), or use the digest (`…@sha256:…`). Older images also
+carry tags like `:1.0.512` – these are no longer produced; use the date tag
+for new releases.
 
 ### Updating without interruption (optional)
 

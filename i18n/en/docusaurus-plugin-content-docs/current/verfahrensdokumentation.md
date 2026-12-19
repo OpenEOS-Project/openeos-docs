@@ -15,6 +15,18 @@ The template is based on a tax assessment of OpenEOS from November 2026. It does
 The tax office expects the procedure documentation in German. The **German version** of this page has the template in German (switch the language at the top). The English version below helps you understand the sections; the quoted receipt texts and DSFinV-K terms are kept in German.
 :::
 
+## Prefilled from OpenEOS {/* #aus-openeos */}
+
+If you have an organization in OpenEOS, you don't have to start from scratch: on the **Cloud TSE** page, the [inspection folder](./kassen-nachschau.md#nachschau-mappe) has a **Procedural documentation (PDF)** button that downloads this template as a PDF, already filled in with what OpenEOS knows about your till:
+
+- name, address and tax number of the club, the register ID `OEOS-…` and the OpenEOS version,
+- the TSE with manufacturer, serial number, BSI certification and period, the operating mode with its history, and the outages,
+- establishments and venues, the notifications to the tax office, your devices, deposits, tips, tokens and VAT status, as far as configured.
+
+Whatever only your club can decide stays in the PDF as a **coloured field in square brackets**: above all the **responsibilities**, how you handle **cash and cash counts**, and the **cash handling instructions**. A change history and a signature block are included. Print the PDF, fill in the fields, sign it and file it with the attachments.
+
+The PDF is in German, as the tax office expects. Its header and footer say that it is a template created with OpenEOS and when it was created. It is not tax advice – check and complete it. The PDF is also available without a Cloud TSE, e.g. to prepare your procedure documentation before your first festival. When you download the whole inspection folder, the PDF is included.
+
 ## How to use the template {/* #nutzen */}
 
 1. Copy the text from **[Club name] – procedure documentation of the till** into your word processor. As Markdown it is in the [source of the German page on GitHub](https://github.com/OpenEOS-Project/openeos-docs/blob/main/docs/verfahrensdokumentation.md).

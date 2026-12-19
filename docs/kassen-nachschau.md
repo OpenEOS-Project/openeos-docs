@@ -21,11 +21,45 @@ Kassenabschlüsse und DSFinV-K gibt es für Organisationen mit aktiver Cloud-TSE
 |---|---|---|
 | **DSFinV-K-Export** (ZIP) | Alle Vorgänge der Kasse in der „Digitalen Schnittstelle der Finanzverwaltung für Kassensysteme“ (DSFinV-K 2.4): Belege mit Positionen, Steuersätzen und Zahlarten, Kassenabschlüsse, Stammdaten, TSE-Angaben. 20 CSV-Dateien mit `index.xml`, die der Prüfer direkt in seine Prüfsoftware einliest. | **Cloud-TSE → Kassen-Nachschau → DSFinV-K exportieren** |
 | **TSE-Export** (TAR) | Die signierten Protokolle der TSE nach TR-03153. Damit prüft das Finanzamt, dass die Daten echt sind. | **Cloud-TSE → Kassen-Nachschau → TSE-Export (ZIP mit TAR)** |
-| **Verfahrensdokumentation** | Wie deine Kasse aufgebaut ist und wie ihr damit arbeitet (Geräte, Abläufe, Verantwortliche, Kassenanweisung). | Erstellst du als Verein, am besten mit unserer [Vorlage](./verfahrensdokumentation.md); OpenEOS liefert die technischen Angaben (Kasse `OEOS-…`, TSE, Ausfallprotokoll) auf der Seite Cloud-TSE. |
+| **Verfahrensdokumentation** | Wie deine Kasse aufgebaut ist und wie ihr damit arbeitet (Geräte, Abläufe, Verantwortliche, Kassenanweisung). | Erstellst du als Verein. OpenEOS liefert sie als [vorausgefülltes PDF](./verfahrensdokumentation.md#aus-openeos) mit den technischen Angaben (Kasse `OEOS-…`, TSE, Betriebsstätten, Ausfälle); eure Regeln ergänzt du. |
 
 Dazu kommen auf Nachfrage die Bons selbst – auf jedem Bon steht ein QR-Code, den der Prüfer mit einer Prüf-App einlesen kann. Funktioniert die Prüfung damit, ist die Nachschau oft schon beendet.
 
 Arbeitet ihr mit [Bedienungen](./bedienungen.md), zeigt der [Live-Kassensturz](./bedienungen.md#live-kassensturz) dem Prüfer, wie viel Bargeld jede Bedienung gerade haben muss. Den Bestand der Schubladen zeigt das [Kassenbuch](./kassenbuch.md).
+
+## Nachschau-Mappe {/* #nachschau-mappe */}
+
+Ganz oben auf der Seite **Cloud-TSE** steht die **Nachschau-Mappe**: alles, was der Prüfer zuerst wissen will, auf einen Blick. Zeig sie ihm einfach auf dem Tablet:
+
+- **Kassen-ID** (`OEOS-…`): Seriennummer der Kasse und Client-ID der TSE, so wie sie auf jedem Bon steht.
+- **TSE**: Hersteller (aus dem Zertifikat der TSE) und Modell, Seriennummer, BSI-Zertifizierung, in Betrieb seit, Zustand. Frühere TSEs stehen darunter im Verlauf.
+- **Betriebsstätten**: die Anschrift des Vereins und die Festorte deiner Veranstaltungen mit Zeitraum.
+- **Mitteilung an das Finanzamt**: Art, Stand, Datum und Transferticket jeder [Kassenmeldung](./integrationen/cloud-tse.md#mitteilung), mit dem Übertragungsprotokoll als PDF.
+- **Betriebsart** mit Verlauf, **Ausfälle** der TSE zusammengefasst, die **OpenEOS-Version** und die **Ansprechpartner** (Kontaktadresse der Organisation und die Admins).
+
+Die Mappe siehst du, sobald deine Organisation eine Cloud-TSE hat oder hatte; nur **Administratoren** sehen sie und laden sie herunter.
+
+### Mappe herunterladen {/* #mappe-download */}
+
+Unter **Herunterladen** wählst du den Zeitraum (**Dieses Jahr** oder **Seit TSE-Start**, oder frei mit **Von** und **Bis**) und klickst **Mappe herunterladen (ZIP)**. Das ZIP enthält:
+
+| Datei | Inhalt |
+|---|---|
+| `00_README.txt` | Was in der Mappe steht, für wen und für welchen Zeitraum; fehlt etwas, steht hier warum. |
+| `01_Verfahrensdokumentation_….pdf` | Die [vorausgefüllte Verfahrensdokumentation](./verfahrensdokumentation.md#aus-openeos). |
+| `02_Herstellerbescheinigung_….pdf` | Die [Herstellerbescheinigung](./betriebsarten.md#bescheinigung), falls es sie für deine Organisation gibt. |
+| `03_DSFinV-K/` | Der DSFinV-K-Export des Zeitraums, je Kalenderjahr eine Datei. |
+| `04_TSE-Export/` | Die TSE-Exporte (TAR) des Zeitraums. |
+| `05_Mitteilungen-Finanzamt/` | Die Übertragungsprotokolle deiner Kassenmeldungen und eine Liste aller Mitteilungen. |
+| `06_Betriebsarten-Verlauf.csv` | Wann ihr die Betriebsart gewechselt habt. |
+| `07_Ausfallprotokoll.csv` | Alle Ausfälle der TSE mit Grund und Zahl der Vorgänge ohne Signatur. |
+| `SHA256SUMS.txt` | Prüfsummen aller Dateien. |
+
+Gehört der heutige Tag zum Zeitraum, schließt OpenEOS die offenen Vorgänge vorher ab, wie beim DSFinV-K-Export. Neue TSE-Exporte startet die Mappe nicht: Fehlt der heutige Tag noch im TSE-Export, starte im Abschnitt **Kassen-Nachschau** mit **Export jetzt starten** einen neuen und lade die Mappe ein paar Minuten später.
+
+Jeder Download steht im Protokoll deiner Organisation. Damit niemand die Kasse mit großen Downloads ausbremst, geht das höchstens ein paar Mal pro Stunde.
+
+Mit **Verfahrensdokumentation (PDF)** lädst du nur die Verfahrensdokumentation. Das geht auch ohne TSE, etwa um sie vor dem ersten Fest vorzubereiten.
 
 ## So exportierst du {/* #export */}
 
@@ -78,3 +112,4 @@ Das ist keine Steuerberatung. Im Einzelfall entscheidet dein Finanzamt; bist du 
 - [Cloud-TSE](./integrationen/cloud-tse.md)
 - [Kassenbuch](./kassenbuch.md)
 - [Verfahrensdokumentation – Vorlage](./verfahrensdokumentation.md)
+- [Mitteilung ans Finanzamt](./integrationen/cloud-tse.md#mitteilung)

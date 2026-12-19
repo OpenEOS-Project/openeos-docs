@@ -88,16 +88,54 @@ gibst es mit `ALLOW_CASH_WITHOUT_TSE=true` bewusst frei. Lies vorher den
 
 ### Einen Stand festnageln (optional) {/* #stand-festnageln */}
 
-Mit `:latest` holt jedes `docker compose pull` den neuesten Stand. Statt
-`:latest` kannst du einen Stand festnageln: Jedes Abbild trägt zusätzlich den
-kurzen Commit-Hash als Tag, z. B. `ghcr.io/openeos-project/openeos-api:<hash>`.
-Die Hashes findest du auf GitHub im Branch `main` des jeweiligen Repositorys.
-Alternativ nagelst du den Digest fest (`…@sha256:…`). Versionsnummern wie
-`:2.0` gibt es als Tag nicht.
+Mit `:latest` holt jedes `docker compose pull` den neuesten Stand. OpenEOS wird
+fortlaufend veröffentlicht – Versionsnummern wie 2.0 gibt es seit dem
+18. Dezember 2026 nicht mehr. Stattdessen heißt jede Veröffentlichung nach
+ihrem Tag: Die Abbilder tragen neben `:latest` einen Datums-Tag `:JJJJ.MM.TT`,
+z. B. `ghcr.io/openeos-project/openeos-api:2026.12.21`. Kommt am selben Tag
+noch eine Veröffentlichung dazu, heißt sie `:2026.12.21.2` (dann `.3` usw.).
+Zu jedem Datums-Tag gibt es auf GitHub ein Release `v2026.12.21` mit Hinweisen,
+was sich geändert hat.
 
-Nimm für API, Dashboard (`openeos-web`) und Shop jeweils den Stand von `main`
-vom selben Tag, damit sie zueinander passen. Aktualisieren heißt dann: Tags in
-der `docker-compose.yml` bewusst ändern, danach wie oben `pull` und `up -d`.
+Den neuesten Tag findest du
+- unter [Releases von openeos-api](https://github.com/OpenEOS-Project/openeos-api/releases)
+  oder
+- auf der Paketseite des Abbilds, z. B.
+  [openeos-api](https://github.com/OpenEOS-Project/openeos-api/pkgs/container/openeos-api)
+  (für Dashboard und Shop entsprechend `openeos-web` und `openeos-shop`).
+
+Trag den Tag in der `docker-compose.yml` statt `:latest` ein. Nimm für API,
+Dashboard (`openeos-web`) und Shop denselben Datums-Tag, damit sie zueinander
+passen:
+
+```yaml
+  api:
+    image: ghcr.io/openeos-project/openeos-api:2026.12.21
+  # …
+  web:
+    image: ghcr.io/openeos-project/openeos-web:2026.12.21
+  # …
+  shop:
+    image: ghcr.io/openeos-project/openeos-shop:2026.12.21
+```
+
+Gibt es einen Tag nur bei einem Teil (an dem Tag wurde nur die API
+veröffentlicht, zum Beispiel), nimm für die anderen ihren jeweils neuesten Tag
+davor.
+
+Aktualisieren heißt dann:
+
+1. Release-Hinweise aller Stände zwischen deinem und dem neuen lesen.
+2. **Datenbank sichern** (siehe [Sicherung](#sicherung)).
+3. Tags in der `docker-compose.yml` ändern, danach wie oben `pull` und `up -d`.
+
+Welcher Stand läuft, zeigt `/api/health` im Feld `version` und im Dashboard
+**Einstellungen → Über OpenEOS**.
+
+Genauer geht es über den kurzen Commit-Hash, den jedes Abbild ebenfalls als
+Tag trägt (`…/openeos-api:<hash>`), oder den Digest (`…@sha256:…`). Ältere
+Abbilder tragen außerdem noch Tags wie `:1.0.512` – die werden nicht mehr
+erzeugt; nimm für neue Stände den Datums-Tag.
 
 ### Ohne Unterbrechung aktualisieren (optional)
 

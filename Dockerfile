@@ -46,8 +46,11 @@ RUN node ./node_modules/@docusaurus/core/bin/docusaurus.mjs build
 ############################################
 FROM nginx:1.30-alpine AS runtime
 
-# Drop the default site config and add ours
-RUN rm /etc/nginx/conf.d/default.conf
+# Security updates of the base image; drop the default site config and
+# add ours
+# hadolint ignore=DL3017
+RUN apk upgrade --no-cache \
+ && rm /etc/nginx/conf.d/default.conf
 COPY nginx.conf /etc/nginx/conf.d/openeos-docs.conf
 
 # Static output (de at /, en at /en/)

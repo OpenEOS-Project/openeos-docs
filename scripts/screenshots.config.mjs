@@ -450,8 +450,8 @@ export const AUFNAHMEN = [
           contentType: 'application/json',
           body: JSON.stringify({
             data: {
-              user: { id: 'doku', email: REGISTRIERUNG.email, firstName: 'Erika', lastName: 'Beispiel', emailVerified: false },
               requiresEmailVerification: true,
+              magicLinkSent: true,
               message: 'Registrierung erfolgreich',
             },
           }),

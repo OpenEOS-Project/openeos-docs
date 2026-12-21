@@ -6,7 +6,7 @@ displayed_sidebar: handbookSidebar
 
 # Cash and cashless mode
 
-Cashless mode no longer exists as a separate switch. It is now the **“Cashless”** operating mode (Bargeldlos), one of three operating modes of your organization.
+Cashless mode no longer exists as a separate switch. It is now the **“Cashless”** operating mode (Bargeldlos), one of three operating modes you choose per event.
 
 **Continue to [Operating modes](./betriebsarten.md)**, for example:
 

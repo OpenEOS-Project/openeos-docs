@@ -19,7 +19,7 @@ The cloud TSE is only available for organizations in Germany. In other countries
 
 The Cloud TSE has its own entry **Cloud TSE** in the sidebar, in the **Organization** group right below **Legal**. It is no longer listed in the catalog under **Integrations**, and there is no switch to activate it: the Cloud TSE comes with buying an event (see [Add it when you buy an event](#automatisch)).
 
-**Administrators** of organizations in **Germany** in the operating mode **All features** see the entry. If your organization has had a TSE before, it stays after a change of the operating mode, so you can still get to the exports. Members don't see it.
+**Administrators** of organizations in **Germany** with the operating mode **All features** – as default or in an event – see the entry. If your organization has had a TSE before, it stays after a change of the operating mode, so you can still get to the exports. Members don't see it.
 
 Old links to the previous page under **Integrations**, for example from an email, lead to the new page automatically.
 
@@ -36,9 +36,9 @@ The OpenEOS Cloud TSE is only available in the hosted version. On a [self-hosted
 
 ## Add it when you buy an event {/* #automatisch */}
 
-You add the cloud TSE explicitly when you buy an event: in the operating mode **All features** the payment dialog asks *With cloud TSE (legally compliant cash)?* – **No, without cloud TSE** is preselected. Only with **Yes, with cloud TSE** does OpenEOS switch the Cloud TSE on for your organization by itself on activation (paid or waived by support); afterwards the **Cloud TSE** page says *Switched on automatically when you bought “…”*. Without a yes there is no TSE and no surcharge – your tills take card and online payments, but no cash. The TSE itself is set up for the first event day (see [Setup](#einrichtung)) – right away if the event is already running.
+You add the cloud TSE explicitly when you buy an event: if the event has the operating mode **All features**, the payment dialog asks *With cloud TSE (legally compliant cash)?* – **No, without cloud TSE** is preselected. Only with **Yes, with cloud TSE** does OpenEOS switch the Cloud TSE on for your organization by itself on activation (paid or waived by support); afterwards the **Cloud TSE** page says *Switched on automatically when you bought “…”*. Without a yes there is no TSE and no surcharge – your tills take card and online payments, but no cash. The TSE itself is set up for the first event day (see [Setup](#einrichtung)) – right away if the event is already running.
 
-- **Cashless:** you can switch to **All features** at any time. If an event you bought **with the cloud TSE** is coming up, OpenEOS switches the Cloud TSE on by itself (see [Operating modes](../betriebsarten.md#alle-funktionen)).
+- **Cashless:** you can change an event to **All features** until its first real order. If an event you bought **with the cloud TSE** is coming up, OpenEOS switches the Cloud TSE on by itself (see [Operating modes](../betriebsarten.md#alle-funktionen)).
 - **Orders only** and organizations outside Germany do not get a TSE.
 
 **Cost:** the cloud TSE is currently **included** in the event price – there is no surcharge.
@@ -84,7 +84,7 @@ The **Cloud TSE** page shows which requirements are met: organization in Germany
 - **Automatic:** in good time before [sales start](../veranstaltungen.md#verkaufsstart) – about 12 hours ahead, never before the month of the event – OpenEOS sets up the TSE by itself. You don't need to do anything else.
 - **Yourself:** if you want to test beforehand, click **Set up now**. This works in the month of the event, at the earliest **7 days before it starts**, so only once you can no longer cancel the activation for free. Until then the button is disabled, and the page shows the date and time from which it works. That way there are no TSE costs for an event you cancel for free. If you bought the event within the last 7 days or support waived it, it works right away. Setup usually takes only a few seconds; the page updates by itself.
 
-Once the TSE is active, **Cashless** automatically becomes **All features**: your tills accept cash from now on. The change appears in the operating mode history.
+Once the TSE is active, your tills accept cash in events with **All features** from now on. If the default for new events was **Cashless**, it becomes **All features**; the change appears in the history. Existing events keep their mode – change a cashless one yourself if needed, as long as it has no real orders yet.
 
 :::tip[Setup failed?]
 The page then shows **Setup failed** with the error. **Try again** starts it once more. If that doesn't help, contact support.

@@ -164,7 +164,7 @@ When the kitchen or bar marks items of a table as **ready**, the table turns yel
 
 **Check out** opens the checkout sheet. On the left is the **amount due** (with the deposit it includes), below it the **payment method**.
 
-Which payment methods exist depends on your organization's [operating mode](./betriebsarten.md). In **Orders only** there is no checkout: the till shows no prices, and you complete orders with **Picked up** or **Close table**, see [Completing orders](./betriebsarten.md#abschliessen).
+Which payment methods exist depends on the running event's [operating mode](./betriebsarten.md). In **Orders only** there is no checkout: the till shows no prices, and you complete orders with **Picked up** or **Close table**, see [Completing orders](./betriebsarten.md#abschliessen).
 
 ### Cash
 

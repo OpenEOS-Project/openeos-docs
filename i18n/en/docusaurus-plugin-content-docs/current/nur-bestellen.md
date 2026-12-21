@@ -6,7 +6,7 @@ displayed_sidebar: handbookSidebar
 
 # Order only (without a till)
 
-“Order only” is now called **“Orders only”** (Nur Bons) and is one of three operating modes of your organization. You no longer need to request it from support: as an admin you choose it yourself under **Settings → Organization → Operating mode**.
+“Order only” is now called **“Orders only”** (Nur Bons) and is one of three operating modes you choose per event. You no longer need to request it from support: as an admin you choose it yourself in the dialog of the [event](./veranstaltungen.md#betriebsart) or as the default under **Settings → Organization → Operating mode**.
 
 **Continue to [Operating modes](./betriebsarten.md)**, for example:
 

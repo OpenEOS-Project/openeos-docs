@@ -1,14 +1,16 @@
 ---
 sidebar_position: 3
 title: Operating modes
-description: The three operating modes of an organization – Orders only, Cashless and All features –, what works in each, how to switch and what applies per country.
+description: The three operating modes of an event – Orders only, Cashless and All features –, what works in each, how to choose one and what applies per country.
 ---
 
 import TseComingSoon from '@site/src/components/TseComingSoon';
 
 # Operating modes
 
-Every organization works in one of three **operating modes** (Betriebsarten). The mode decides whether and how money flows through OpenEOS: not at all, only by card and online, or in cash as well. You find it under **Settings → Organization → Operating mode** (Einstellungen → Organisation → Betriebsart); as an admin you also switch it there yourself.
+Every **event** runs in one of three **operating modes** (Betriebsarten). The mode decides whether and how money flows through OpenEOS: not at all, only by card and online, or in cash as well. As an admin you choose it when creating or editing the [event](./veranstaltungen.md#betriebsart). **Settings → Organization → Operating mode** (Einstellungen → Organisation → Betriebsart) holds the **default** new events start with.
+
+That way your club can, for example, run the summer fest in “All features” and the general meeting in “Orders only”.
 
 Not to be confused with a device's **service mode** (Counter or Table Service), see [Devices](./geraete.md#betriebsmodus).
 
@@ -26,7 +28,7 @@ We describe how OpenEOS works technically and what we know about the rules. This
 | **Cashless** (Bargeldlos) | All features with card payments (SumUp) and online prepayment. There is no cash in OpenEOS. | Card and online |
 | **All features** (Alle Funktionen) | Cash, card and online payment. | Cash, card and online – cash in Germany only with an active [cloud TSE](./integrationen/cloud-tse.md) |
 
-New organizations start in **All features** – also in Germany. The former special status **All features (existing)** no longer exists since 19 December 2026; what this means for older organizations is described under [Existing organizations](#bestand).
+New organizations have **All features** as their default – also in Germany. The former special status **All features (existing)** no longer exists since 19 December 2026; what this means for older organizations is described under [Existing organizations](#bestand).
 
 ## What works in which mode {/* #vergleich */}
 
@@ -180,27 +182,36 @@ According to the ministry, ordering systems without a till module are not covere
 
 How to set up the TSE, what is on the receipt and what happens during an outage is described under [Cloud TSE](./integrationen/cloud-tse.md). More in the [FAQ on openeos.de](https://openeos.de/en/faq#tse).
 
-## Switching the operating mode {/* #wechseln */}
+## Choosing and changing the operating mode {/* #wechseln */}
+
+### For an event {/* #veranstaltung */}
+
+The event dialog has the field **Operating mode**. When you create an event, your organization's default is selected, or the template's mode if you use one. Duplicating an event keeps its mode.
+
+- **Who:** only admins of the organization.
+- **How long:** until the first real order. After that the event's mode is fixed, and also once the event has ended. Test orders do not count.
+- **What happens:** if the event is in test mode or active, the tills switch immediately, no reload needed. Tills, shop, tickets and reports always follow the event.
+- **Cash in Germany:** country and cloud TSE still belong to the organization. Even in an event with “All features”, cash and tokens only work with an active cloud TSE.
+
+Your organization's [country](#land) must be set first.
+
+### Default for new events {/* #vorgabe */}
 
 1. Open **Settings → Organization → Operating mode**.
-2. Choose the new operating mode and tap **Switch to “…”**.
-3. Read the confirmation: it shows what the switch changes. Confirm with **Switch**.
+2. Choose the new default and tap **Change default to “…”**.
+3. Read the confirmation and confirm with **Change default**.
 
-![Settings → Organization → Operating mode](/img/screens/en/settings-operating-mode.png)
+**Existing events keep their operating mode**, even when you change the default. Events created before this feature took over the mode your organization had at the time.
 
-Only admins of the organization can do this. The tills switch immediately, no reload needed. Your organization's [country](#land) must be set first.
-
-Ideally switch between two events and not while sales are running.
-
-Our support can also switch the operating mode, for example at your request. Support always gives a reason. The same rules apply to support: it can choose “All features” in Germany without an active TSE as well, but cash is only available with an active TSE, even through support.
+Our support can also change the default, for example at your request. Support always gives a reason. The same rules apply to support: in Germany cash is only available with an active TSE, even through support.
 
 ### History {/* #verlauf */}
 
-Below the selection you see since when the current mode applies, and below that the **History**: every switch with its time, the person who made it and the old and new mode (for example “All features → Cashless”). Switches by our support are listed as “OpenEOS-Support” with the reason. Nobody can edit the history. This lets you show which mode applied when.
+Every change is recorded with its time, the person who made it and the old and new mode (for example “All features → Cashless”). You find the history of the default in the settings below the selection, and that of an event in its dialog. Changes by our support are listed as “OpenEOS-Support” with the reason in the history of the default. Nobody can edit the history. This lets you show which mode applied when.
 
 ## Manufacturer's certificate {/* #bescheinigung */}
 
-As long as OpenEOS cannot record cash for your organization in Germany, admins find the **Download certificate** button under **Settings → Organization → Operating mode**: in **Orders only**, in **Cashless** and in **All features** without an active TSE. The manufacturer's certificate is a PDF (in German) for your procedure documentation. It confirms that cash cannot be recorded in your organization and is only possible in OpenEOS with an active certified TSE, and it contains the history of operating modes. It also states that [test payments](#testzahlungen) are simulations without money.
+As long as OpenEOS cannot record cash for your organization in Germany, admins find the **Download certificate** button under **Settings → Organization → Operating mode**: in **Orders only**, in **Cashless** and in **All features** without an active TSE. This must be true for the default **and** for all your events, including ended ones: with an active TSE, a single event in “All features” is enough and there is no certificate any more. The manufacturer's certificate is a PDF (in German) for your procedure documentation. It confirms that cash cannot be recorded in your organization and is only possible in OpenEOS with an active certified TSE, and it contains the operating mode per event and the history. It also states that [test payments](#testzahlungen) are simulations without money.
 
 In “All features” the certificate only covers the period without an active TSE: from the activation of the TSE on, cash payments are recorded TSE-secured.
 
@@ -223,7 +234,7 @@ You set the country **once**. Afterwards only our support can change it, with a 
 | Cashless | available | available |
 | All features | available – card and online; cash only with the cloud TSE | available |
 
-For “Orders only”, “Cashless” and “All features” without a TSE you get the [manufacturer's certificate](#bescheinigung). New organizations start in “All features”.
+For “Orders only”, “Cashless” and “All features” without a TSE you get the [manufacturer's certificate](#bescheinigung). The default of new organizations is “All features”.
 
 ## Existing organizations: “existing” status ends {/* #bestand */}
 

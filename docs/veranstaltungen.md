@@ -81,12 +81,18 @@ Für ein Fest, das sich wiederholt, wählst du im Menü **⋯** der Zeile **Vera
 | Kommt mit | Bleibt bei der alten Veranstaltung |
 |---|---|
 | Kategorien, Produkte und Standorte | Bestand (außer du wählst **Bestand der Produkte übernehmen**) |
-| Einstellungen: Kassiermodus, Tische und Bereiche, Vorverkauf, Shop – die Öffnungstage um denselben Abstand verschoben | Freischaltung und Bezahlung, TSE |
+| Einstellungen: Betriebsart, Kassiermodus, Tische und Bereiche, Vorverkauf, Shop – die Öffnungstage um denselben Abstand verschoben | Freischaltung und Bezahlung, TSE |
 | Schichtpläne als **Entwurf**, Aufgaben und Schichten verschoben | Anmeldungen und Helfer |
 | Wertmarken nur für diese Veranstaltung | Verkaufte und eingelöste Marken |
 | Bedienungen nur für diese Veranstaltung – mit **neuen PINs** | Bestellungen, Zahlungen, Abrechnungen, Inventuren |
 
 Gibt es Bedienungen, zeigt OpenEOS ihre neuen PINs direkt danach **einmalig** an; von dort druckst du den PIN-Zettel. Schichtpläne und Bedienungen kommen nur mit, wenn du das jeweilige Recht hast. Liegt ein Öffnungstag des Shops nicht im neuen Zeitraum, fällt er weg – prüfe die Zeiten, wenn das neue Fest länger oder kürzer ist.
+
+## Betriebsart {/* #betriebsart */}
+
+Unter **Betriebsart** wählst du, wie bei dieser Veranstaltung Geld fließt: **Nur Bons**, **Bargeldlos** oder **Alle Funktionen**. Ausgewählt ist die Vorgabe deiner Organisation, mit einer Vorlage deren Betriebsart. Die Liste der Veranstaltungen zeigt die Betriebsart in einer eigenen Spalte.
+
+Wählen dürfen nur Admins, und nur bis zur ersten echten Bestellung; danach steht sie fest. In Deutschland bleibt Bargeld auch in „Alle Funktionen“ gesperrt, bis deine Cloud-TSE aktiv ist – der Dialog weist darauf hin. Alles dazu unter [Betriebsarten](./betriebsarten.md#wechseln).
 
 ## Kassiermodus {/* #kassiermodus */}
 

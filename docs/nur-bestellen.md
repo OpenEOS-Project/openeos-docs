@@ -6,7 +6,7 @@ displayed_sidebar: handbookSidebar
 
 # Nur Bestellen (ohne Kasse)
 
-„Nur Bestellen“ heißt jetzt **„Nur Bons“** und ist eine von drei Betriebsarten deiner Organisation. Du musst sie nicht mehr beim Support beantragen: Als Admin wählst du sie selbst unter **Einstellungen → Organisation → Betriebsart**.
+„Nur Bestellen“ heißt jetzt **„Nur Bons“** und ist eine von drei Betriebsarten, die du je Veranstaltung wählst. Du musst sie nicht mehr beim Support beantragen: Als Admin wählst du sie selbst im Dialog der [Veranstaltung](./veranstaltungen.md#betriebsart) oder als Vorgabe unter **Einstellungen → Organisation → Betriebsart**.
 
 **Weiter zur Seite [Betriebsarten](./betriebsarten.md)**, dort zum Beispiel:
 

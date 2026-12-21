@@ -35,7 +35,7 @@ Ganz oben auf der Seite **Cloud-TSE** steht die **Nachschau-Mappe**: alles, was 
 - **TSE**: Hersteller (aus dem Zertifikat der TSE) und Modell, Seriennummer, BSI-Zertifizierung, in Betrieb seit, Zustand. Frühere TSEs stehen darunter im Verlauf.
 - **Betriebsstätten**: die Anschrift des Vereins und die Festorte deiner Veranstaltungen mit Zeitraum.
 - **Mitteilung an das Finanzamt**: Art, Stand, Datum und Transferticket jeder [Kassenmeldung](./integrationen/cloud-tse.md#mitteilung), mit dem Übertragungsprotokoll als PDF.
-- **Betriebsart** mit Verlauf, **Ausfälle** der TSE zusammengefasst, die **OpenEOS-Version** und die **Ansprechpartner** (Kontaktadresse der Organisation und die Admins).
+- **Betriebsart** als Vorgabe und je Veranstaltung, mit Verlauf, **Ausfälle** der TSE zusammengefasst, die **OpenEOS-Version** und die **Ansprechpartner** (Kontaktadresse der Organisation und die Admins).
 
 Die Mappe siehst du, sobald deine Organisation eine Cloud-TSE hat oder hatte; nur **Administratoren** sehen sie und laden sie herunter.
 
@@ -51,7 +51,8 @@ Unter **Herunterladen** wählst du den Zeitraum (**Dieses Jahr** oder **Seit TSE
 | `03_DSFinV-K/` | Der DSFinV-K-Export des Zeitraums, je Kalenderjahr eine Datei. |
 | `04_TSE-Export/` | Die TSE-Exporte (TAR) des Zeitraums. |
 | `05_Mitteilungen-Finanzamt/` | Die Übertragungsprotokolle deiner Kassenmeldungen und eine Liste aller Mitteilungen. |
-| `06_Betriebsarten-Verlauf.csv` | Wann ihr die Betriebsart gewechselt habt. |
+| `06_Betriebsarten-Verlauf.csv` | Wann ihr die Betriebsart gewechselt habt; die Spalte „Gilt für“ nennt die Veranstaltung oder die Vorgabe. |
+| `06_Betriebsarten-Veranstaltungen.csv` | Welche Betriebsart jede Veranstaltung hat. |
 | `07_Ausfallprotokoll.csv` | Alle Ausfälle der TSE mit Grund und Zahl der Vorgänge ohne Signatur. |
 | `SHA256SUMS.txt` | Prüfsummen aller Dateien. |
 

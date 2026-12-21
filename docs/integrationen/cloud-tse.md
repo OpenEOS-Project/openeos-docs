@@ -19,7 +19,7 @@ Die Cloud-TSE gibt es nur für Organisationen in Deutschland. In anderen Länder
 
 Die Cloud-TSE hat in der Seitenleiste einen eigenen Eintrag **Cloud-TSE** in der Gruppe **Organisation**, gleich unter **Rechtliches**. Im Katalog unter **Integrationen** steht sie nicht mehr, und einen Schalter zum Aktivieren gibt es nicht: Die Cloud-TSE kommt mit dem Kauf einer Veranstaltung (siehe [Beim Kauf einer Veranstaltung dazunehmen](#automatisch)).
 
-Den Eintrag sehen **Administratoren** von Organisationen in **Deutschland** in der Betriebsart **Alle Funktionen**. Gab es in deiner Organisation schon einmal eine TSE, bleibt er auch nach einem Wechsel der Betriebsart, damit du an die Exporte kommst. Mitglieder sehen ihn nicht.
+Den Eintrag sehen **Administratoren** von Organisationen in **Deutschland** mit der Betriebsart **Alle Funktionen** – als Vorgabe oder in einer Veranstaltung. Gab es in deiner Organisation schon einmal eine TSE, bleibt er auch nach einem Wechsel der Betriebsart, damit du an die Exporte kommst. Mitglieder sehen ihn nicht.
 
 Alte Links auf die frühere Seite unter **Integrationen**, etwa aus einer E-Mail, führen automatisch zur neuen Seite.
 
@@ -36,9 +36,9 @@ Die Cloud-TSE von OpenEOS gibt es nur in der gehosteten Version. Auf einer [eige
 
 ## Beim Kauf einer Veranstaltung dazunehmen {/* #automatisch */}
 
-Die Cloud-TSE nimmst du beim Kauf einer Veranstaltung ausdrücklich dazu: In der Betriebsart **Alle Funktionen** fragt der Bezahldialog *Mit Cloud-TSE (Bargeld rechtssicher)?* – vorausgewählt ist **Nein, ohne Cloud-TSE**. Nur mit **Ja, mit Cloud-TSE** schaltet OpenEOS beim Freischalten (bezahlt oder vom Support erlassen) die Cloud-TSE für deine Organisation selbst ein; auf der Seite **Cloud-TSE** steht danach *Automatisch eingeschaltet beim Kauf von „…“*. Ohne „Ja“ gibt es keine TSE und keinen Aufschlag – deine Kassen nehmen dann Karte und online, aber kein Bargeld. Die TSE selbst wird zum ersten Veranstaltungstag eingerichtet (siehe [Einrichtung](#einrichtung)) – sofort, wenn die Veranstaltung schon läuft.
+Die Cloud-TSE nimmst du beim Kauf einer Veranstaltung ausdrücklich dazu: Hat die Veranstaltung die Betriebsart **Alle Funktionen**, fragt der Bezahldialog *Mit Cloud-TSE (Bargeld rechtssicher)?* – vorausgewählt ist **Nein, ohne Cloud-TSE**. Nur mit **Ja, mit Cloud-TSE** schaltet OpenEOS beim Freischalten (bezahlt oder vom Support erlassen) die Cloud-TSE für deine Organisation selbst ein; auf der Seite **Cloud-TSE** steht danach *Automatisch eingeschaltet beim Kauf von „…“*. Ohne „Ja“ gibt es keine TSE und keinen Aufschlag – deine Kassen nehmen dann Karte und online, aber kein Bargeld. Die TSE selbst wird zum ersten Veranstaltungstag eingerichtet (siehe [Einrichtung](#einrichtung)) – sofort, wenn die Veranstaltung schon läuft.
 
-- **Bargeldlos:** Zu **Alle Funktionen** wechselst du jederzeit. Steht eine Veranstaltung an, die du **mit Cloud-TSE** gekauft hast, schaltet OpenEOS die Cloud-TSE dabei selbst ein (siehe [Betriebsarten](../betriebsarten.md#alle-funktionen)).
+- **Bargeldlos:** Eine Veranstaltung stellst du bis zur ersten echten Bestellung auf **Alle Funktionen** um. Steht eine Veranstaltung an, die du **mit Cloud-TSE** gekauft hast, schaltet OpenEOS die Cloud-TSE dabei selbst ein (siehe [Betriebsarten](../betriebsarten.md#alle-funktionen)).
 - **Nur Bons** und Organisationen außerhalb Deutschlands bekommen keine TSE.
 
 **Kosten:** Die Cloud-TSE ist derzeit im Preis der Veranstaltung **inklusive** – es gibt keinen Aufschlag.
@@ -84,7 +84,7 @@ Auf der Seite **Cloud-TSE** siehst du, welche Voraussetzungen erfüllt sind: Org
 - **Automatisch:** Rechtzeitig vor dem [Verkaufsstart](../veranstaltungen.md#verkaufsstart) – etwa 12 Stunden vorher, nie vor dem Monat der Veranstaltung – richtet OpenEOS die TSE selbst ein. Du musst nichts weiter tun.
 - **Selbst:** Willst du vorher testen, klickst du auf **Jetzt einrichten**. Das geht im Monat der Veranstaltung, frühestens **7 Tage vor Beginn**, also erst, wenn du die Freischaltung nicht mehr kostenlos stornieren kannst. Bis dahin ist der Knopf gesperrt, und die Seite zeigt Datum und Uhrzeit, ab wann es geht. So entstehen keine TSE-Kosten für eine Veranstaltung, die du kostenlos stornierst. Hast du die Veranstaltung erst in den letzten 7 Tagen gekauft oder hat der Support sie erlassen, geht es sofort. Das Einrichten dauert meist nur wenige Sekunden; die Seite aktualisiert sich von selbst.
 
-Ist die TSE aktiv, wird aus **Bargeldlos** automatisch **Alle Funktionen**: Deine Kassen nehmen ab sofort Bargeld an. Der Wechsel steht im Verlauf der Betriebsart.
+Ist die TSE aktiv, nehmen deine Kassen in Veranstaltungen mit **Alle Funktionen** ab sofort Bargeld an. Stand die Vorgabe für neue Veranstaltungen auf **Bargeldlos**, wird sie zu **Alle Funktionen**; der Wechsel steht im Verlauf. Bestehende Veranstaltungen behalten ihre Betriebsart – eine bargeldlose stellst du bei Bedarf selbst um, solange sie noch keine echten Bestellungen hat.
 
 :::tip[Die Einrichtung ist fehlgeschlagen?]
 Dann steht auf der Seite **Einrichtung fehlgeschlagen** mit dem Fehler. Mit **Erneut versuchen** startest du sie noch einmal. Hilft das nicht, melde dich beim Support.

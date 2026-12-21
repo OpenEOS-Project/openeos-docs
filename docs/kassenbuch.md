@@ -8,7 +8,7 @@ description: Wechselgeld, Einlagen, Abschöpfen und Kassensturz an der Kasse ein
 Mit dem Kassenbuch hältst du fest, wie viel **Bargeld** in deiner Kasse liegt: das Wechselgeld zu Beginn, Geld, das dazukommt oder in den Tresor geht, und das Zählen am Ende. Jede Buchung ist – wie ein Verkauf – ein eigener Beleg; mit aktiver [Cloud-TSE](./integrationen/cloud-tse.md) signiert die TSE ihn. So passt der Bargeldbestand im [Kassenabschluss](./kassen-nachschau.md#abschluss) zu dem, was wirklich in der Kasse liegt.
 
 :::info[Nur mit Bargeld]
-Das Kassenbuch gibt es nur, wenn deine Organisation Bargeld annehmen darf: in der [Betriebsart](./betriebsarten.md) **Alle Funktionen** (in Deutschland mit aktiver Cloud-TSE). In den Betriebsarten **Bargeldlos** und **Nur Bons** ist der Menüpunkt ausgeblendet.
+Das Kassenbuch gibt es nur, wenn die laufende Veranstaltung Bargeld annehmen darf: in der [Betriebsart](./betriebsarten.md) **Alle Funktionen** (in Deutschland mit aktiver Cloud-TSE). In den Betriebsarten **Bargeldlos** und **Nur Bons** ist der Menüpunkt ausgeblendet.
 :::
 
 ## An der Kasse {/* #kasse */}

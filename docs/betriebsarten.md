@@ -1,14 +1,16 @@
 ---
 sidebar_position: 3
 title: Betriebsarten
-description: Die drei Betriebsarten einer Organisation – Nur Bons, Bargeldlos und Alle Funktionen –, was in jeder geht, wie du wechselst und was je nach Land gilt.
+description: Die drei Betriebsarten einer Veranstaltung – Nur Bons, Bargeldlos und Alle Funktionen –, was in jeder geht, wie du sie wählst und was je nach Land gilt.
 ---
 
 import TseComingSoon from '@site/src/components/TseComingSoon';
 
 # Betriebsarten
 
-Jede Organisation arbeitet in einer von drei **Betriebsarten**. Sie legt fest, ob und wie in OpenEOS Geld fließt: gar nicht, nur per Karte und online oder auch bar. Du findest sie unter **Einstellungen → Organisation → Betriebsart**; dort wechselst du sie als Admin auch selbst.
+Jede **Veranstaltung** läuft in einer von drei **Betriebsarten**. Sie legt fest, ob und wie in OpenEOS Geld fließt: gar nicht, nur per Karte und online oder auch bar. Du wählst sie als Admin beim Anlegen oder Bearbeiten der [Veranstaltung](./veranstaltungen.md#betriebsart). Unter **Einstellungen → Organisation → Betriebsart** steht die **Vorgabe**, mit der neue Veranstaltungen starten.
+
+So kann dein Verein zum Beispiel das Sommerfest in „Alle Funktionen“ und die Mitgliederversammlung in „Nur Bons“ führen.
 
 Nicht zu verwechseln mit dem **Betriebsmodus** eines Geräts (Feste Kasse oder Bedienung), siehe [Geräte](./geraete.md#betriebsmodus).
 
@@ -24,7 +26,7 @@ Wir beschreiben hier, wie OpenEOS technisch arbeitet und was wir über die Regel
 | **Bargeldlos** | Alle Funktionen mit Kartenzahlung (SumUp) und Online-Vorkasse. Bargeld gibt es in OpenEOS nicht. | Karte und online |
 | **Alle Funktionen** | Bargeld, Karte und Online-Zahlung. | Bar, Karte und online – Bargeld in Deutschland nur mit aktiver [Cloud-TSE](./integrationen/cloud-tse.md) |
 
-Neue Organisationen starten in **Alle Funktionen** – auch in Deutschland. Den früheren Sonderstatus **Alle Funktionen (Bestand)** gibt es seit dem 19. Dezember 2026 nicht mehr; was das für ältere Organisationen bedeutet, steht unter [Bestehende Organisationen](#bestand).
+Bei neuen Organisationen ist **Alle Funktionen** die Vorgabe – auch in Deutschland. Den früheren Sonderstatus **Alle Funktionen (Bestand)** gibt es seit dem 19. Dezember 2026 nicht mehr; was das für ältere Organisationen bedeutet, steht unter [Bestehende Organisationen](#bestand).
 
 ## Was in welcher Betriebsart geht {/* #vergleich */}
 
@@ -178,27 +180,36 @@ Nach Auskunft des Bundesfinanzministeriums fallen Bestellsysteme ohne Kassenmodu
 
 Wie du die TSE einrichtest, was auf dem Bon steht und was bei einem Ausfall passiert, steht unter [Cloud-TSE](./integrationen/cloud-tse.md). Mehr dazu in den [FAQ auf openeos.de](https://openeos.de/faq#tse).
 
-## Betriebsart wechseln {/* #wechseln */}
+## Betriebsart wählen und wechseln {/* #wechseln */}
+
+### Für eine Veranstaltung {/* #veranstaltung */}
+
+Im Dialog der Veranstaltung steht das Feld **Betriebsart**. Beim Anlegen ist die Vorgabe deiner Organisation ausgewählt, mit einer Vorlage deren Betriebsart. Beim Duplizieren kommt die Betriebsart mit.
+
+- **Wer:** nur Admins der Organisation.
+- **Wie lange:** bis zur ersten echten Bestellung. Danach steht die Betriebsart der Veranstaltung fest, ebenso nach ihrem Ende. Testbestellungen zählen nicht.
+- **Was passiert:** Läuft die Veranstaltung gerade im Testmodus oder ist sie aktiv, stellen sich die Kassen sofort um, ein Neuladen ist nicht nötig. Kassen, Shop, Bons und Auswertung richten sich immer nach der Veranstaltung.
+- **Bargeld in Deutschland:** Land und Cloud-TSE gehören weiter zur Organisation. Auch in einer Veranstaltung mit „Alle Funktionen“ gibt es Bargeld und Wertmarken erst mit aktiver Cloud-TSE.
+
+Vorher muss das [Land](#land) deiner Organisation hinterlegt sein.
+
+### Vorgabe für neue Veranstaltungen {/* #vorgabe */}
 
 1. Öffne **Einstellungen → Organisation → Betriebsart**.
-2. Wähle die neue Betriebsart und tippe auf **Zu „…“ wechseln**.
-3. Lies die Rückfrage: Sie zeigt, was sich durch den Wechsel ändert. Bestätige mit **Wechseln**.
+2. Wähle die neue Vorgabe und tippe auf **Vorgabe auf „…“ ändern**.
+3. Lies die Rückfrage und bestätige mit **Vorgabe ändern**.
 
-![Einstellungen → Organisation → Betriebsart](/img/screens/de/settings-operating-mode.png)
+**Bestehende Veranstaltungen behalten ihre Betriebsart**, auch wenn du die Vorgabe änderst. Veranstaltungen, die es schon vor dieser Funktion gab, haben die Betriebsart übernommen, die deine Organisation damals hatte.
 
-Das dürfen nur Admins der Organisation. Die Kassen stellen sich sofort um, ein Neuladen ist nicht nötig. Vorher muss das [Land](#land) deiner Organisation hinterlegt sein.
-
-Wechsle am besten zwischen zwei Veranstaltungen und nicht, während der Verkauf läuft.
-
-Auch unser Support kann die Betriebsart wechseln, zum Beispiel auf deine Bitte hin. Er gibt dabei immer einen Grund an. Für den Support gelten dieselben Regeln: Er kann auch in Deutschland ohne aktive TSE „Alle Funktionen“ wählen, Bargeld gibt es aber auch über ihn nur mit aktiver TSE.
+Auch unser Support kann die Vorgabe ändern, zum Beispiel auf deine Bitte hin. Er gibt dabei immer einen Grund an. Für den Support gelten dieselben Regeln: Bargeld gibt es in Deutschland auch über ihn nur mit aktiver TSE.
 
 ### Verlauf {/* #verlauf */}
 
-Unter der Auswahl steht, seit wann die aktuelle Betriebsart gilt, und darunter der **Verlauf**: jeder Wechsel mit Zeitpunkt, der Person, die gewechselt hat, und alter und neuer Betriebsart (zum Beispiel „Alle Funktionen → Bargeldlos“). Wechsel durch unseren Support stehen dort als „OpenEOS-Support“ mit dem Grund. Den Verlauf kann niemand bearbeiten. So kannst du belegen, welche Betriebsart wann galt.
+Jeder Wechsel wird festgehalten: mit Zeitpunkt, der Person, die gewechselt hat, und alter und neuer Betriebsart (zum Beispiel „Alle Funktionen → Bargeldlos“). Den Verlauf der Vorgabe findest du in den Einstellungen unter der Auswahl, den einer Veranstaltung in ihrem Dialog. Wechsel durch unseren Support stehen als „OpenEOS-Support“ mit dem Grund im Verlauf der Vorgabe. Den Verlauf kann niemand bearbeiten. So kannst du belegen, welche Betriebsart wann galt.
 
 ## Herstellerbescheinigung {/* #bescheinigung */}
 
-Solange OpenEOS für deine Organisation in Deutschland kein Bargeld erfassen kann, finden Admins unter **Einstellungen → Organisation → Betriebsart** den Knopf **Bescheinigung herunterladen**: in **Nur Bons**, in **Bargeldlos** und in **Alle Funktionen** ohne aktive TSE. Die Herstellerbescheinigung ist ein PDF für deine Verfahrensdokumentation. Sie bestätigt, dass Bargeld in deiner Organisation nicht erfasst werden kann und in OpenEOS ausschließlich mit aktiver zertifizierter TSE möglich ist, und enthält den Verlauf der Betriebsarten. Außerdem hält sie fest, dass [Testzahlungen](#testzahlungen) Simulationen ohne Geld sind.
+Solange OpenEOS für deine Organisation in Deutschland kein Bargeld erfassen kann, finden Admins unter **Einstellungen → Organisation → Betriebsart** den Knopf **Bescheinigung herunterladen**: in **Nur Bons**, in **Bargeldlos** und in **Alle Funktionen** ohne aktive TSE. Das muss für die Vorgabe **und** für alle deine Veranstaltungen gelten, auch für beendete: Mit aktiver TSE reicht eine einzige Veranstaltung in „Alle Funktionen“, und es gibt keine Bescheinigung mehr. Die Herstellerbescheinigung ist ein PDF für deine Verfahrensdokumentation. Sie bestätigt, dass Bargeld in deiner Organisation nicht erfasst werden kann und in OpenEOS ausschließlich mit aktiver zertifizierter TSE möglich ist, und enthält die Betriebsart je Veranstaltung und den Verlauf. Außerdem hält sie fest, dass [Testzahlungen](#testzahlungen) Simulationen ohne Geld sind.
 
 In „Alle Funktionen“ gilt die Bescheinigung nur für den Zeitraum ohne aktive TSE: Ab der Aktivierung der TSE werden Barzahlungen TSE-gesichert erfasst.
 
@@ -221,7 +232,7 @@ Das Land legst du **einmal** fest. Danach kann es nur noch unser Support ändern
 | Bargeldlos | wählbar | wählbar |
 | Alle Funktionen | wählbar – Karte und online; Bargeld erst mit Cloud-TSE | wählbar |
 
-Für „Nur Bons“, „Bargeldlos“ und „Alle Funktionen“ ohne TSE bekommst du die [Herstellerbescheinigung](#bescheinigung). Neue Organisationen starten in „Alle Funktionen“.
+Für „Nur Bons“, „Bargeldlos“ und „Alle Funktionen“ ohne TSE bekommst du die [Herstellerbescheinigung](#bescheinigung). Die Vorgabe neuer Organisationen ist „Alle Funktionen“.
 
 ## Bestehende Organisationen: „Bestand“ entfällt {/* #bestand */}
 

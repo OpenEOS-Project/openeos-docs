@@ -164,7 +164,7 @@ Meldet die Küche oder die Theke Positionen eines Tisches als **fertig**, wird d
 
 **Kassieren** öffnet das Kassieren-Blatt. Links steht, was **zu zahlen** ist (mit dem enthaltenen Pfand), darunter die **Zahlart**.
 
-Welche Zahlarten es gibt, hängt von der [Betriebsart](./betriebsarten.md) deiner Organisation ab. In **Nur Bons** gibt es kein Kassieren: Die Kasse zeigt keine Preise, und du schließt Bestellungen mit **Abgeholt** bzw. **Tisch abschließen** ab, siehe [Bestellungen abschließen](./betriebsarten.md#abschliessen).
+Welche Zahlarten es gibt, hängt von der [Betriebsart](./betriebsarten.md) der laufenden Veranstaltung ab. In **Nur Bons** gibt es kein Kassieren: Die Kasse zeigt keine Preise, und du schließt Bestellungen mit **Abgeholt** bzw. **Tisch abschließen** ab, siehe [Bestellungen abschließen](./betriebsarten.md#abschliessen).
 
 ### Bar
 
@@ -310,7 +310,7 @@ Ohne Cloud-TSE druckt die Kasse Kassen- und Küchenbons wie gewohnt sofort.
 
 ## Kassenbuch {/* #kassenbuch */}
 
-Nimmt deine Organisation Bargeld an, öffnet **Kassenbuch** im Menü das Bargeld dieser Kasse: **Anfangsbestand**, **Einlage**, **Entnahme** und **Kassensturz**, dazu der Soll-Bestand der Kassenlade. Wie das geht, steht unter [Kassenbuch](./kassenbuch.md). In den Betriebsarten „Nur Bons“ und „Bargeldlos“ fehlt der Menüpunkt.
+Nimmt die laufende Veranstaltung Bargeld an, öffnet **Kassenbuch** im Menü das Bargeld dieser Kasse: **Anfangsbestand**, **Einlage**, **Entnahme** und **Kassensturz**, dazu der Soll-Bestand der Kassenlade. Wie das geht, steht unter [Kassenbuch](./kassenbuch.md). In den Betriebsarten „Nur Bons“ und „Bargeldlos“ fehlt der Menüpunkt.
 
 ## Notfall-Support {/* #notfall-support */}
 

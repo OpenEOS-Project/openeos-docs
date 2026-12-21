@@ -77,7 +77,7 @@ Alle Geräte sind Eingabegeräte **einer** Kasse mit **einer** TSE (AEAO zu § 1
 
 ### 4. Betriebsart {/* #betriebsart */}
 
-Der Verein arbeitet in der Betriebsart: ☐ **Nur Bons** · ☐ **Bargeldlos** · ☐ **Alle Funktionen ohne aktive TSE** (Karte und online, Bargeld gesperrt) · ☐ **Alle Funktionen** (mit Cloud-TSE). Seit: [Datum]. Der Verlauf der Betriebsarten aus OpenEOS liegt als Anlage bei.
+Die Betriebsart gilt je Veranstaltung (bei mehreren je Veranstaltung ausfüllen). Der Verein arbeitet in der Betriebsart: ☐ **Nur Bons** · ☐ **Bargeldlos** · ☐ **Alle Funktionen ohne aktive TSE** (Karte und online, Bargeld gesperrt) · ☐ **Alle Funktionen** (mit Cloud-TSE). Seit: [Datum]. Der Verlauf der Betriebsarten aus OpenEOS liegt als Anlage bei.
 
 *Streiche die Absätze, die nicht zutreffen.*
 
@@ -86,7 +86,7 @@ Der Verein arbeitet in der Betriebsart: ☐ **Nur Bons** · ☐ **Bargeldlos** �
 **Bargeldlos.** OpenEOS nimmt nur bargeldlose Zahlungen an; eine TSE wird nicht eingesetzt. Grundlage: Das System kann keine baren Zahlungsvorgänge vor Ort erfassen (BMF-FAQ; AEAO zu § 146a Nr. 1.2). Die Herstellerbescheinigung liegt bei. Es gilt:
 
 - **Positivliste der Zahlarten:** Karte über [SumUp-Kartenleser / externes Terminal], Online-Zahlung über [SumUp Online / Google Pay / Apple Pay]. Andere Zahlarten weist OpenEOS serverseitig ab.
-- **Technische Sperre:** Bargeld lässt sich ohne aktive Cloud-TSE in keiner Betriebsart einschalten; der Server prüft das bei jeder Barzahlung. Die Betriebsart ändern dürfen nur Admins der Organisation ([Namen]); jeder Wechsel wird mit Zeit und Person protokolliert.
+- **Technische Sperre:** Bargeld lässt sich ohne aktive Cloud-TSE in keiner Betriebsart einschalten; der Server prüft das bei jeder Barzahlung. Die Betriebsart einer Veranstaltung ändern dürfen nur Admins der Organisation ([Namen]) und nur vor der ersten echten Bestellung; jeder Wechsel wird mit Zeit und Person protokolliert.
 - **Keine Wertmarken, Gutscheine, Guthabenkarten oder Kundenkonten** als Zahlung, weder in OpenEOS noch am selben Stand außerhalb von OpenEOS.
 - **Trennung von anderen Kassen:** Die OpenEOS-Kasse hat eine eigene Kassen-ID. Bons und Bestellungen werden nicht an Kassen mit Bargeld übergeben, dort nicht nachbezahlt und nicht erstattet, und umgekehrt. Weitere Kassen beim Fest: [keine / Beschreibung].
 - **Abgleich mit den Abrechnungen** des Zahlungsdienstleisters: [wöchentlich / nach jeder Veranstaltung] durch [Name], anhand des Bestellexports mit Zahlungs- und Erstattungsreferenz.

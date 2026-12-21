@@ -361,7 +361,7 @@ The start of sales: the event changes from planned to active.
 
 ## "Orders only" operating mode {/* #nur-bons */}
 
-If your organization runs in the **Orders only** (Nur Bons) [operating mode](../betriebsarten.md#nur-bons), there are no prices and no payments in OpenEOS. Webhooks reflect that:
+If an event runs in the **Orders only** (Nur Bons) [operating mode](../betriebsarten.md#nur-bons), it has no prices and no payments in OpenEOS. Webhooks reflect that:
 
 - In orders, `amounts` is `null`, and the items have no `unitPrice`, `optionsPrice`, `totalPrice` and `taxRate`.
 - `product.updated` comes without `price` and `taxRate`.

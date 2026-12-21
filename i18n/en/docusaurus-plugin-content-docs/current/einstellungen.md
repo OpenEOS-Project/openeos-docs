@@ -79,7 +79,7 @@ Under **Tax details** you enter the **Official name** (if it differs from the or
 
 ### Operating mode {/* #betriebsart */}
 
-Under **Operating mode** you choose how your organization works: **Orders only**, **Cashless** or **All features** (admins only). Below it you see the history of all switches and – in Germany with “Orders only”, “Cashless” and “All features” without an active TSE – the button for the manufacturer's certificate. Everything about it is under [Operating modes](./betriebsarten.md).
+Under **Operating mode** you choose the default for new events: **Orders only**, **Cashless** or **All features** (admins only). Existing events keep their mode; you change it in the [event dialog](./veranstaltungen.md#betriebsart). Below it you see the history of all switches and – in Germany with “Orders only”, “Cashless” and “All features” without an active TSE – the button for the manufacturer's certificate. Everything about it is under [Operating modes](./betriebsarten.md).
 
 ### Assistant
 

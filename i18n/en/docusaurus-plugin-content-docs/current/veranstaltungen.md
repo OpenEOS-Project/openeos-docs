@@ -81,12 +81,18 @@ For a festival that takes place again, choose **Duplicate event** in the row's *
 | Taken over | Stays with the old event |
 |---|---|
 | Categories, products and stations | Stock (unless you choose **Take over product stock**) |
-| Settings: checkout mode, tables and areas, pre-sale, shop – opening days moved by the same number of days | Activation and payment, TSE |
+| Settings: operating mode, checkout mode, tables and areas, pre-sale, shop – opening days moved by the same number of days | Activation and payment, TSE |
 | Shift plans as **drafts**, jobs and shifts moved | Sign-ups and helpers |
 | Tokens that belong only to this event | Tokens sold and redeemed |
 | Servers that belong only to this event – with **new PINs** | Orders, payments, settlements, stocktakes |
 
 If there are servers, OpenEOS shows their new PINs right afterwards, **once only**; you can print the PIN sheet from there. Shift plans and servers come along only if you have the respective permission. Shop opening days outside the new dates are dropped – check the times if the new event is longer or shorter.
+
+## Operating mode {/* #betriebsart */}
+
+Under **Operating mode** you choose how money flows at this event: **Orders only**, **Cashless** or **All features**. Your organization's default is selected, or the template's mode if you use one. The list of events shows the mode in its own column.
+
+Only admins can choose it, and only until the first real order; after that it is fixed. In Germany cash stays blocked even in “All features” until your cloud TSE is active – the dialog points this out. Everything about it is under [Operating modes](./betriebsarten.md#wechseln).
 
 ## Checkout mode {/* #kassiermodus */}
 

@@ -35,7 +35,7 @@ At the very top of the **Cloud TSE** page you find the **Inspection folder** (Na
 - **TSE**: manufacturer (from the TSE certificate) and model, serial number, BSI certification, in service since, state. Earlier TSEs are listed below in the history.
 - **Establishments**: the club's address and the venues of your events with their periods.
 - **Notification to the tax office**: type, status, date and transfer ticket of every [register notification](./integrationen/cloud-tse.md#mitteilung), with the transmission log as PDF.
-- **Operating mode** with its history, a summary of TSE **outages**, the **OpenEOS version** and the **contacts** (the organization's contact address and the admins).
+- **Operating mode** as default and per event, with its history, a summary of TSE **outages**, the **OpenEOS version** and the **contacts** (the organization's contact address and the admins).
 
 You see the folder as soon as your organization has or had a Cloud TSE; only **administrators** see and download it.
 
@@ -51,7 +51,8 @@ Under **Download**, choose the period (**This year** or **Since TSE start**, or 
 | `03_DSFinV-K/` | The DSFinV-K export of the period, one file per calendar year. |
 | `04_TSE-Export/` | The TSE exports (TAR) of the period. |
 | `05_Mitteilungen-Finanzamt/` | The transmission logs of your register notifications and a list of all notifications. |
-| `06_Betriebsarten-Verlauf.csv` | When you changed the operating mode. |
+| `06_Betriebsarten-Verlauf.csv` | When you changed the operating mode; the column “Gilt für” names the event or the default. |
+| `06_Betriebsarten-Veranstaltungen.csv` | The operating mode of each event. |
 | `07_Ausfallprotokoll.csv` | All TSE outages with reason and the number of transactions without a signature. |
 | `SHA256SUMS.txt` | Checksums of all files. |
 

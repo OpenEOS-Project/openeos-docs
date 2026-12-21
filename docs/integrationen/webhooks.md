@@ -361,7 +361,7 @@ Der Verkaufsstart: Die Veranstaltung wechselt von Geplant zu Aktiv.
 
 ## Betriebsart „Nur Bons“ {/* #nur-bons */}
 
-Arbeitet deine Organisation in der [Betriebsart](../betriebsarten.md#nur-bons) **Nur Bons**, gibt es in OpenEOS keine Preise und keine Zahlungen. Das sieht man auch an den Webhooks:
+Läuft eine Veranstaltung in der [Betriebsart](../betriebsarten.md#nur-bons) **Nur Bons**, gibt es bei ihr in OpenEOS keine Preise und keine Zahlungen. Das sieht man auch an den Webhooks:
 
 - In Bestellungen ist `amounts` `null`, und die Positionen haben kein `unitPrice`, `optionsPrice`, `totalPrice` und `taxRate`.
 - `product.updated` kommt ohne `price` und `taxRate`.

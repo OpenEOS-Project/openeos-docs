@@ -50,6 +50,8 @@ Nach dem Absenden steht **Fast geschafft!** da, und OpenEOS schickt dir eine E-M
 - **Ohne Passwort** bekommst du einen **Anmeldelink**. Ein Klick darauf bestätigt deine Adresse und meldet dich direkt an.
 - **Mit Passwort** bekommst du eine **Bestätigungs-E-Mail**. Klicke auf den Link darin, um dein Konto zu aktivieren, und melde dich danach über **Zur Anmeldung** an.
 
+Gibt es zu der Adresse schon ein Konto, zeigt dir die E-Mail stattdessen den Weg zur Anmeldung. Dein bestehendes Konto bleibt unverändert.
+
 Ist keine E-Mail angekommen, schau im Spam-Ordner nach oder klicke auf **Bestätigungs-E-Mail erneut senden**.
 
 ![Konto erstellt – E-Mail-Bestätigung](/img/screens/de/reg-after-submit.png)

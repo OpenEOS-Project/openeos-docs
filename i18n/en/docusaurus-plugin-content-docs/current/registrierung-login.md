@@ -50,6 +50,8 @@ After you submit, **Almost there!** appears and OpenEOS sends you an email:
 - **Without a password** you receive a **sign-in link**. One click confirms your address and signs you in straight away.
 - **With a password** you receive a **confirmation email**. Click the link in it to activate your account, then sign in via **Go to login**.
 
+If the address already has an account, the email shows you how to sign in instead. Your existing account stays unchanged.
+
 If no email arrives, check your spam folder or click **Resend confirmation email**.
 
 ![Account created – email confirmation](/img/screens/en/reg-after-submit.png)

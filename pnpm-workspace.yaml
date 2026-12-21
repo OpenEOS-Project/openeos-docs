@@ -18,6 +18,8 @@ overrides:
   'cross-spawn@>=7.0.0 <7.1.1': ^7.1.2
   'websocket-driver@<0.8.3': ^0.8.3
   'dompurify@<3.5.0': ^3.5.1
+  # cheerio below @docusaurus/plugin-content-blog
+  'parse5@>=7.0.0 <8.1.1': ^8.1.1
 allowBuilds:
   '@swc/core': set this to true or false
   core-js: set this to true or false

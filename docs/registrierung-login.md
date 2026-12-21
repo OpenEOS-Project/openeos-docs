@@ -57,7 +57,7 @@ Ist keine E-Mail angekommen, schau im Spam-Ordner nach oder klicke auf **Bestät
 ![Konto erstellt – E-Mail-Bestätigung](/img/screens/de/reg-after-submit.png)
 
 :::info
-Bestätige deine E-Mail-Adresse zeitnah. Solange das Konto nicht aktiviert ist, kannst du dich nicht mit Passwort anmelden.
+Bestätige deine E-Mail-Adresse zeitnah. Solange das Konto nicht aktiviert ist, kannst du dich nicht mit Passwort anmelden. Versuchst du es trotzdem, schicken wir dir die Bestätigungs-E-Mail noch einmal; es gilt dann der Link aus der neuesten E-Mail.
 :::
 
 ## Anmelden
@@ -92,7 +92,7 @@ Hast du die [Zwei-Faktor-Authentifizierung](./einstellungen.md#sicherheit) einge
 
 ### Nach falschen Passwörtern {/* #fehlversuche */}
 
-Nach fünf falschen Passwörtern von derselben Verbindung pausiert die Anmeldung mit Passwort dort für 15 Minuten, bei weiteren Fehlversuchen jeweils doppelt so lange (höchstens einen Tag). Nach sehr vielen Fehlversuchen von verschiedenen Orten pausiert sie für 15 Minuten ganz. Die Anmeldeseite sagt dir, wie lange.
+Nach fünf falschen Passwörtern von derselben Verbindung pausiert die Anmeldung mit Passwort dort für 15 Minuten, bei weiteren Fehlversuchen jeweils doppelt so lange (höchstens einen Tag). Nach sehr vielen Fehlversuchen von verschiedenen Orten pausiert sie für 15 Minuten ganz. Solange lehnt die Anmeldeseite auch das richtige Passwort ab. Sie zeigt bei jeder fehlgeschlagenen Anmeldung dieselbe Meldung und nennt den Grund nicht.
 
 - Geräte, auf denen du schon angemeldet bist, bleiben angemeldet.
 - Mit dem **Anmeldelink** per E-Mail kommst du jederzeit rein.

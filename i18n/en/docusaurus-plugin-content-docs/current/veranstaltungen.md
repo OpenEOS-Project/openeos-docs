@@ -206,6 +206,7 @@ How it is calculated:
 - **Per calendar month.** What counts are the [event days](#veranstaltungstag) (6:00 to 6:00) in your organization's time zone. A New Year's Eve night until 2:00 still belongs to December. If an event spans the turn of a month, each month counts on its own – 28 November to 12 December are 3 days in November (€75) and 12 in December (€149).
 - **All events together.** The cap covers all paid and invoiced events of your organization in the same month. If you already booked 5 days in December for €125, further days in December cost only €24 in total. Waived activations and demo events don't count; cancelled ones release their share (see [cancelling and the monthly cap](#stornieren)).
 - **Starter bonus afterwards.** The starter bonus (20% on your first event) applies to the capped amount: 12 days in December then cost €119.20.
+- **Discount from a promotion link.** If you got a discount through a partner's link, it applies to all bookings up to the end date shown. It isn't added to the starter bonus – the higher one applies.
 - **Cloud TSE included.** The cloud TSE is part of the day price and therefore also of the monthly cap – nothing is added.
 
 The **Activate event** dialog and **Your booking** show the split per month, for example *December: 12 days → €149.00 (monthly cap)* or *December: 3 days → €24.00 (monthly cap, €125.00 already paid with other events)*. On the invoice the cap is a separate line per month.

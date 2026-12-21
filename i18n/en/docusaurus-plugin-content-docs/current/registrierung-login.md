@@ -57,7 +57,7 @@ If no email arrives, check your spam folder or click **Resend confirmation email
 ![Account created – email confirmation](/img/screens/en/reg-after-submit.png)
 
 :::info
-Confirm your email address promptly. Until the account is activated, you cannot sign in with a password.
+Confirm your email address promptly. Until the account is activated, you cannot sign in with a password. If you try anyway, we send you the confirmation email again; the link in the newest email is the valid one.
 :::
 
 ## Signing in
@@ -92,7 +92,7 @@ If you have turned on [two-factor authentication](./einstellungen.md#sicherheit)
 
 ### After wrong passwords {/* #fehlversuche */}
 
-After five wrong passwords from the same connection, password sign-in pauses there for 15 minutes, twice as long after each further round (at most one day). After a great many failures from different places it pauses everywhere for 15 minutes. The sign-in page tells you how long.
+After five wrong passwords from the same connection, password sign-in pauses there for 15 minutes, twice as long after each further round (at most one day). After a great many failures from different places it pauses everywhere for 15 minutes. During that time the sign-in page also refuses the correct password. It shows the same message for every failed sign-in and does not give the reason.
 
 - Devices you are already signed in on stay signed in.
 - The **sign-in link** by email always gets you in.

@@ -109,6 +109,7 @@ On [app.openeos.de](https://app.openeos.de) OpenEOS deletes some data on its own
 - **Menu imports** of the [assistant](./assistent.md#privacy): uploaded files after 24 hours at the latest, the recognized suggestion after 30 days.
 - **Delivery log** of [webhooks](./integrationen/webhooks.md#protokoll): after 30 days.
 - **Earlier support chat** (under **Support → Earlier**): 12 months after the last message and the end of use.
+- **Accounts with an unconfirmed email address** that nobody has ever signed in to: 7 days after registration and 6 days after a [reminder by email](./registrierung-login.md#confirming-your-email-address) at the earliest, together with the empty organization.
 - **Accounts without an organization** that have not been used for 24 months: we announce this by email and anonymize the account 30 days later at the earliest. If you sign in before then, it is kept.
 
 OpenEOS closes organizations without a booking after 24 months, as described under [Delete an organization](#organisation-loeschen). Anything else you want to keep, export in good time. If you run OpenEOS yourself, you set the periods yourself.

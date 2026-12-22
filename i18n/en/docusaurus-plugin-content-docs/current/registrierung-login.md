@@ -43,6 +43,11 @@ How we process your data is described in our [privacy policy](https://openeos.de
 
 ![Registration step 4 – Confirmation](/img/screens/en/reg-step4-confirm.png)
 
+:::tip[Can't continue?]
+- **This domain doesn't accept email:** check the spelling after the @. It must be possible to deliver email to the address.
+- **That was very quick:** just send the form again. The check keeps automated registrations out.
+:::
+
 ## Confirming your email address
 
 After you submit, **Almost there!** appears and OpenEOS sends you an email:
@@ -58,6 +63,8 @@ If no email arrives, check your spam folder or click **Resend confirmation email
 
 :::info
 Confirm your email address promptly. Until the account is activated, you cannot sign in with a password. If you try anyway, we send you the confirmation email again; the link in the newest email is the valid one.
+
+If you don't confirm your address, we remind you once by email after about a day, with a new link and the day on which we delete the account. That is 7 days after registration and 6 days after the reminder at the earliest. You can register again at any time.
 :::
 
 ## Signing in
@@ -72,6 +79,10 @@ This is particularly handy on the day: anyone who cannot recall their password i
 
 :::note[An account with no password at all]
 A password is not required. You can run an account entirely on sign-in links and set a password later in the [settings](./einstellungen.md) under **Account → Set password**, or via **Forgot password?** on the sign-in page.
+:::
+
+:::note[Please set a new password]
+Do you see this notice at the top of the dashboard? Then you chose a password during registration, but signed in with a sign-in link before confirming your address through the confirmation email. The password no longer works, so that nobody else can put their password on your account. The link in the notice takes you to where you set a new one. The **×** hides the notice, and you keep signing in with sign-in links.
 :::
 
 ### With a password

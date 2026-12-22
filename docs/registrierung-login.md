@@ -43,6 +43,11 @@ Wie wir deine Daten verarbeiten, steht in der [Datenschutzerklärung](https://op
 
 ![Registrierung Schritt 4 – Bestätigung](/img/screens/de/reg-step4-confirm.png)
 
+:::tip[Es geht nicht weiter?]
+- **Unter dieser Domain kommen keine E-Mails an:** Prüfe die Schreibweise nach dem @. An die Adresse muss eine E-Mail zugestellt werden können.
+- **Das ging sehr schnell:** Schick das Formular einfach noch einmal ab. Die Prüfung hält automatische Registrierungen fern.
+:::
+
 ## E-Mail bestätigen
 
 Nach dem Absenden steht **Fast geschafft!** da, und OpenEOS schickt dir eine E-Mail:
@@ -58,6 +63,8 @@ Ist keine E-Mail angekommen, schau im Spam-Ordner nach oder klicke auf **Bestät
 
 :::info
 Bestätige deine E-Mail-Adresse zeitnah. Solange das Konto nicht aktiviert ist, kannst du dich nicht mit Passwort anmelden. Versuchst du es trotzdem, schicken wir dir die Bestätigungs-E-Mail noch einmal; es gilt dann der Link aus der neuesten E-Mail.
+
+Bestätigst du deine Adresse nicht, erinnern wir dich nach etwa einem Tag einmal per E-Mail, mit einem neuen Link und dem Tag, an dem wir das Konto löschen. Das ist frühestens 7 Tage nach der Registrierung und 6 Tage nach der Erinnerung. Du kannst dich danach jederzeit neu registrieren.
 :::
 
 ## Anmelden
@@ -72,6 +79,10 @@ Das ist besonders praktisch am Festtag: Wer sein Passwort gerade nicht parat hat
 
 :::note[Konto ganz ohne Passwort]
 Ein Passwort ist nicht zwingend. Du kannst ein Konto ausschließlich über Anmeldelinks nutzen und ein Passwort später jederzeit in den [Einstellungen](./einstellungen.md) unter **Konto → Passwort festlegen** setzen oder über **Passwort vergessen?** auf der Anmeldeseite.
+:::
+
+:::note[Bitte lege ein neues Passwort fest]
+Steht dieser Hinweis oben im Dashboard? Dann hast du bei der Registrierung ein Passwort gewählt, deine Adresse aber nicht über die Bestätigungs-E-Mail bestätigt, sondern dich zuerst per Anmeldelink angemeldet. Das Passwort gilt dann nicht mehr, damit niemand ein fremdes Passwort auf dein Konto setzen kann. Über den Link im Hinweis legst du ein neues fest. Mit dem **×** blendest du ihn aus und meldest dich weiter per Anmeldelink an.
 :::
 
 ### Mit Passwort

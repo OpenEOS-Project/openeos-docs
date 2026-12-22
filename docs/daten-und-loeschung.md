@@ -109,6 +109,7 @@ Manche Daten löscht OpenEOS auf [app.openeos.de](https://app.openeos.de) nach f
 - **Speisekarten-Importe** des [Assistenten](./assistent.md#datenschutz): hochgeladene Dateien nach spätestens 24 Stunden, der erkannte Vorschlag nach 30 Tagen.
 - **Zustellprotokoll** der [Webhooks](./integrationen/webhooks.md#protokoll): nach 30 Tagen.
 - **Früherer Support-Chat** (unter **Support → Früher**): 12 Monate nach der letzten Nachricht und dem Ende der Nutzung.
+- **Konten mit unbestätigter E-Mail-Adresse**, mit denen sich nie jemand angemeldet hat: frühestens 7 Tage nach der Registrierung und 6 Tage nach einer [Erinnerung per E-Mail](./registrierung-login.md#e-mail-bestätigen), zusammen mit der leeren Organisation.
 - **Konten ohne Organisation**, die 24 Monate nicht genutzt wurden: Wir kündigen das per E-Mail an und anonymisieren das Konto frühestens 30 Tage später. Meldest du dich vorher an, bleibt es bestehen.
 
 Organisationen ohne Buchung schließt OpenEOS nach 24 Monaten, wie unter [Organisation löschen](#organisation-loeschen) beschrieben. Was du darüber hinaus selbst exportieren willst, exportiere rechtzeitig. Wer OpenEOS selbst betreibt, legt die Fristen selbst fest.

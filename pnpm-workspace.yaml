@@ -23,3 +23,12 @@ overrides:
 allowBuilds:
   '@swc/core': set this to true or false
   core-js: set this to true or false
+# domutils < 4.1.0 below css-select and cheerio (svgo, html-webpack-plugin,
+# blog plugin): slow on hostile HTML. It only runs while building the site, on
+# our own pages; the published image is static files. domutils 4 dropped
+# functions these packages still use, so an override breaks the build. Remove
+# once Docusaurus ships newer versions.
+auditConfig:
+  ignoreGhsas:
+    - GHSA-42h4-gpjh-8xhf
+    - GHSA-67qx-9g9r-35qr
